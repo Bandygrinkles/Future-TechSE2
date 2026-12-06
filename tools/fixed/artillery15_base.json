@@ -1,0 +1,254 @@
+{
+ "stem": "Artillery15",
+ "head": "Artillery15Gun",
+ "size": "large",
+ "half": 2.5,
+ "front": 7.5,
+ "pivot": [
+  0.0,
+  -5.0,
+  0.7
+ ],
+ "limits": [
+  -9,
+  45
+ ],
+ "large_ports": {
+  "ConveyorBottom": [
+   -1.25,
+   -6.25,
+   -1.7273
+  ]
+ },
+ "particles": [
+  0.0,
+  -5.0,
+  0.7
+ ],
+ "construction": [
+  0.0,
+  -5.0,
+  -0.25
+ ],
+ "intact_group": "Fracture_03",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_02"
+ ],
+ "cells": 1812,
+ "collider_points": 40,
+ "unlocked": [
+  "base"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_03-AtlasDecal_Parts02",
+   "Fracture_03-AtlasDecal_Stickers01",
+   "Fracture_03-AtlasDecal_Stickers02",
+   "Fracture_03-Chrome",
+   "Fracture_03-ConveyorsAtlas",
+   "Fracture_03-PaintedMetalColorable",
+   "Fracture_03-PaintedMetalDarker"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-Chrome",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_02-AtlasDecal_Parts02",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-Chrome",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-Chrome",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_02-AtlasDecal_Parts02",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-Chrome",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "4": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "PaintedMetalColorable"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   3536,
+   874,
+   618,
+   168,
+   36
+  ],
+  "fractured": [
+   3536,
+   874,
+   36
+  ],
+  "deformed": [
+   3536,
+   874,
+   36
+  ]
+ },
+ "plans": {
+  "base": {
+   "surface": 136.19,
+   "limits": [
+    5631,
+    750,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    3536,
+    874,
+    618,
+    168,
+    36
+   ],
+   "size": [
+    5.0022,
+    6.9022,
+    2.82
+   ]
+  },
+  "fractured": {
+   "surface": 136.19,
+   "limits": [
+    10328,
+    1375,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    4
+   ],
+   "counts": [
+    3536,
+    874,
+    618,
+    168,
+    36
+   ],
+   "size": [
+    5.0022,
+    6.9022,
+    2.82
+   ]
+  },
+  "deformed": {
+   "surface": 136.19,
+   "limits": [
+    10328,
+    1375,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    4
+   ],
+   "counts": [
+    3536,
+    874,
+    618,
+    168,
+    36
+   ],
+   "size": [
+    5.0022,
+    6.9022,
+    2.82
+   ]
+  }
+ }
+}

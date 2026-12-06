@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "65d60042-d607-902e-3482-dd0764c2c66e",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "/cBV7nm+V7lHkTV8FlQGlQ=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "SBjApa/u9iZGclgQ/+vAxg==",
+            "FileName": "BattleshipTurret_Deformed.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "238f4aa1-acb2-992f-333b-743152da5d33",
+            "Hash": "25W4AM4xGoZaw8u2NO+Whw=="
+          },
+          {
+            "Guid": "42621207-0a89-250f-708f-c521a7851268",
+            "Hash": "ezd0AG1QzClfHr9Bw9TeoQ=="
+          },
+          {
+            "Guid": "4f5bf088-ac27-39bd-230a-072b7ab372dc",
+            "Hash": "TklHUZo8fYNZed+genLRRQ=="
+          },
+          {
+            "Guid": "7c5bf7a5-a043-d96e-3290-de69d9f18898",
+            "Hash": "TA4VciMd1DO8FCeKWjlItg=="
+          },
+          {
+            "Guid": "c0a31e59-e4d6-4969-dd93-7f63e06e8053",
+            "Hash": "T9PYRdDMCzSxhGmEJ8GW9w=="
+          },
+          {
+            "Guid": "c11abca0-c9c5-6623-d870-f490fef18eda",
+            "Hash": "HLmYjmEdCQwm5d0JW42+Cg=="
+          }
+        ],
+        "AssetHash": "/cBV7nm+V7lHkTV8FlQGlQ==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

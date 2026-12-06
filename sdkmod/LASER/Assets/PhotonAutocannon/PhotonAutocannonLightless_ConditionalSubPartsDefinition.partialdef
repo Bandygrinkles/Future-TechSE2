@@ -1,0 +1,131 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1e5145c2-18e9-bed9-fb16-fc0c76cd36c1",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "b97060fc-49f2-c6cf-1082-3f212660b540"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "9338cc42-cf16-fe62-b2fa-b5fed25cdb9c",
+          "47f6c655-f0ca-9834-9d7d-9b68c7a27b8d",
+          "4031326a-be1a-18fe-eccf-558d7df6760b",
+          "54475b5b-db86-978c-9ef1-ff356a024d8f",
+          "33dccad2-a449-8fc0-08c3-a53189ae0b79",
+          "6fbacfa8-4120-6b54-1796-a3b73644d009",
+          "f595c283-b3de-fb40-c6f4-a6fd263cc25d",
+          "8966fab6-373e-95a5-2e80-2c9f23097e14",
+          "04b16af2-cc8c-472a-4354-9c0ecbf82b9e",
+          "0559bc14-d8a8-e266-6a9c-76d08ff86af4",
+          "960f7bcd-8cce-d4ea-e711-61f855cd3b03",
+          "0679be7c-7cf5-aa78-2dbe-f136249a2004",
+          "99264a25-0ba8-d01e-75cd-4f1b992c76a4",
+          "727967e5-8812-ce12-d43f-0ef68fd20df5",
+          "a473d9a8-3e51-6318-cee0-bf4839453fd3",
+          "0d32e000-6184-7c6e-f71b-a7c8d0e94405"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_03-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_03-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_03-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_03-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": "Fracture_04-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": "Fracture_04-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": "Fracture_04-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": "Fracture_04-CameraGlass_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": "Fracture_04-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": "Fracture_04-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": "Fracture_04-Copper_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": "Fracture_04-EmissiveWhite_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": "Fracture_04-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": "Fracture_04-PaintedMetalDarker_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

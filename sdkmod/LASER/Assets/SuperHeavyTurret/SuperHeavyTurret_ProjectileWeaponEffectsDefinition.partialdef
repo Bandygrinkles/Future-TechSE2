@@ -1,0 +1,38 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2606",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2606"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "9351f0a6-6fc4-48e4-9718-afae9d7ca7de",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "19b505a6-cbca-1e92-fc65-fc02e724e636",
+      "BarrelOrientationOffsetEuler": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "OnFireParticle": {
+        "ParticleEffect": "88baeba2-9244-faee-030a-78004c7a4332"
+      },
+      "BarrelOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "BarrelOrientationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "MaxMuzzleEffectsAtTheSameTime": 7,
+      "AlwaysSpawnEffectAtDummy": false
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponEffectsDefinition",
+    "PriorityOverride": false
+  }
+}

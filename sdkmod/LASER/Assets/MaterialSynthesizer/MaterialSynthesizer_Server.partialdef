@@ -1,0 +1,68 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1631",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b8357841-95db-45cc-8b41-8b2e0f5aa079",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "5281e71b-f613-4713-fe97-db7f4c4050ff",
+      "_entity": {
+        "Definition": "3a1107b2-27ea-3ecd-f287-56d0529a632c",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "621275c3-edea-4fbc-a513-3c7f0e1dd740",
+            "1dd7bd99-c584-4570-baf2-f4cbfb018c38",
+            "574479e8-831f-4876-a247-1023ad0c5ded",
+            "5aa2dde8-f700-4f7b-baee-b930367a3b36",
+            "00f66bee-c39c-4210-9edb-843cb5f23d86",
+            "e441689d-1a0f-426d-bdb2-1b22dc19166d",
+            "b184b47e-a4ca-49b3-9f3c-9d222c24ea15",
+            "569ce990-cb2b-47a0-abdd-19c462773bae"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 10,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 11,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lcd.LcdMultiPanelObjectBuilder",
+                "SurfaceStates": []
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 12,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 40.0,
+                "LightColor": {
+                  "X": 0.03,
+                  "Y": 1.0,
+                  "Z": 0.08,
+                  "W": 1
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

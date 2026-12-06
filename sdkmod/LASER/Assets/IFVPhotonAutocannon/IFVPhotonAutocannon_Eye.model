@@ -1,0 +1,142 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "BrushedMetal",
+        "MaterialReference": "0c3be477-8bff-4e2c-8a0e-d7d842905ae9"
+      },
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "3312f76c-b118-4616-bd95-adfb9b59a996"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "cb933a73-bce4-4224-a7d8-c5083935dac8"
+      },
+      {
+        "MaterialName": "PlasmaGlow",
+        "MaterialReference": "88c7fe34-20b5-3af6-53b9-8a5f41dd1b5d"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}bc9c107b-1464-f494-b4e6-c599e3dec2c7",
+        "UsedMaterials": [
+          "BrushedMetal",
+          "Chrome",
+          "PaintedMetalDarker",
+          "PlasmaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}756a0674-353b-139d-6154-ceb5bfbd3552",
+        "UsedMaterials": [
+          "Chrome",
+          "PaintedMetalDarker",
+          "PlasmaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}7a3e233b-9560-7c5c-52f0-833ba3aa4e6e",
+        "UsedMaterials": [
+          "Chrome",
+          "PaintedMetalDarker",
+          "PlasmaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}7004622e-7482-1dc1-ba40-7c687850e1bf",
+        "UsedMaterials": [
+          "Chrome",
+          "PaintedMetalDarker",
+          "PlasmaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}923b59a5-161a-552e-6595-1ae32eeee827",
+        "UsedMaterials": [
+          "PaintedMetalDarker",
+          "PlasmaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}e20a70ba-a435-7ee5-522b-7182398f9d70",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": false
+    }
+  }
+}

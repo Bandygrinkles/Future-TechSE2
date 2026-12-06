@@ -1,0 +1,117 @@
+{
+ "asset": {
+  "generator": "L.A.S.E.R forge_hand_cannon.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Outline"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Outline",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 16,
+   "type": "VEC3",
+   "min": [
+    -0.12800000607967377,
+    -0.0689999982714653,
+    -0.0689999982714653
+   ],
+   "max": [
+    0.12800000607967377,
+    0.0689999982714653,
+    0.0689999982714653
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 192,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 168,
+   "byteOffset": 192,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 360,
+   "uri": "data:application/octet-stream;base64,bxIDvgAAAADfT429bxIDPgAAAADfT429bxIDvmnYRz1p2Ee9bxIDPmnYRz1p2Ee9bxIDvt9PjT1L4JuibxIDPt9PjT1L4JuibxIDvmnYRz1p2Ec9bxIDPmnYRz1p2Ec9bxIDvkvgGyPfT409bxIDPkvgGyPfT409bxIDvmnYR71p2Ec9bxIDPmnYR71p2Ec9bxIDvt9Pjb1x0GkjbxIDPt9Pjb1x0GkjbxIDvmnYR71p2Ee9bxIDPmnYR71p2Ee9AwAFAAcAAwAHAAkAAwAJAAsAAwALAA0AAwANAA8AAwAPAAEADwAOAAAADwAAAAEAAAACAAMAAAADAAEAAgAEAAUAAgAFAAMADQAMAA4ADQAOAA8ADgAMAAoADgAKAAgADgAIAAYADgAGAAQADgAEAAIADgACAAAABAAGAAcABAAHAAUACwAKAAwACwAMAA0ABgAIAAkABgAJAAcACQAIAAoACQAKAAsA"
+  }
+ ]
+}

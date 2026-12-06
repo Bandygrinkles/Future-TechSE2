@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.502",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.502"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "57977bda-206b-4eb7-942b-6f4006ce8d81",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a2501277-4862-f7b9-013d-d22f50cec877",
+      "Surfaces": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "72d3a31d-177a-46bf-9e2f-b62c1fc6a576",
+          "6d7d5701-12e8-4fc6-9a58-2e4e037529ed"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "MeshPartName": "Fracture_04-LCDScreen_Off",
+              "Resolution": {
+                "X": 512,
+                "Y": 128
+              },
+              "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+              "AspectRatio": 5,
+              "UseOnlineTexture": true,
+              "DefaultDisplayName": "Main Display"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": {
+              "MeshPartName": "Fracture_02_Hide-CustomDisplay01",
+              "Resolution": {
+                "X": 1024,
+                "Y": 512
+              },
+              "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+              "AspectRatio": 2.25,
+              "UseOnlineTexture": false,
+              "DefaultDisplayName": "Secondary Display"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lcd.LcdMultiPanelDefinition",
+    "PriorityOverride": false
+  }
+}

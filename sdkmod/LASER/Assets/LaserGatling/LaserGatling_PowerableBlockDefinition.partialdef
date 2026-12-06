@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3019",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3019"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "33468e66-20c9-4a95-ae32-611b4b939c9b",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b4a9ea18-0173-bf95-b026-435cb318cc7c",
+      "UIData": {
+        "Name": "CIWS (Future Tech)",
+        "Icon": "{G}20d9f39e-2a61-791d-39e1-fde6db7b1c1f"
+      },
+      "PlacerDefinition": "26b643fd-c890-452f-bfa4-af08b7a32ee6",
+      "Density": "d8adcfdc-f8e2-467e-9d27-78deae4057da",
+      "Fragility": "30078deb-855f-4b7e-9a70-f4ae1f43711d",
+      "Recipe": "a223d136-a92f-bb22-5285-a978b549ed8d",
+      "BlockKind": "516a7f69-0b1a-d255-53e7-c80cf9847ef9",
+      "ConsumedResource": {
+        "Amount": 100
+      },
+      "DisplaySizeOverride": 1.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

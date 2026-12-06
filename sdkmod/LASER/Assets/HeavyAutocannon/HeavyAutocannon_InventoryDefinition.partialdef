@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.981",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.981"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "8e3a6590-40f9-4db7-859a-639ee963ad88",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a3d52ac1-d311-f2c0-e227-a4a343444a8a",
+      "WhitelistedItems": {
+        "$DeltaEncoded": true,
+        "Removed": [
+          "248b2687-a9c6-4806-8c55-d0fe4ba65784"
+        ],
+        "Added": [
+          "b5684c00-2c5c-0319-4423-bc8747105cdc"
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Items.InventoryDefinition",
+    "PriorityOverride": false
+  }
+}

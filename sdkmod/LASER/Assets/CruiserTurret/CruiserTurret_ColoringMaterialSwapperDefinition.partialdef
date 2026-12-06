@@ -1,0 +1,47 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "545836c3-b5fe-489f-baf1-fc14d8b26a77",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9bfbea15-5d25-e801-105a-cbc1422ccb52",
+      "WorkingReplacementModels": {
+        "$DeltaEncoded": true,
+        "Removed": [
+          "{G}dbe4edd9-8f3c-4929-b264-accd0e4af853"
+        ],
+        "Added": [
+          "{G}0deb528f-cb07-95ae-014c-b55d93cafb3a",
+          "{G}c134134a-16e0-a6e8-afff-0a822b7d10d9",
+          "{G}49486f43-ee0d-9649-5b76-181cc7efa83c"
+        ]
+      },
+      "WorkingReplacementsMeshParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "EmissiveColorable",
+            "$Value": "079ff7da-3f4c-4d22-9ae5-7ed723d834d6"
+          },
+          {
+            "$Key": "Fracture_05-MandelbrotGlow",
+            "$Value": "46025970-e5b4-1f5f-d5d6-1698db226a8d"
+          },
+          {
+            "$Key": "Fracture_05-PlasmaGlow",
+            "$Value": "079ff7da-3f4c-4d22-9ae5-7ed723d834d6"
+          }
+        ]
+      },
+      "BrightnessMultiplier": 2
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.ColoringMaterialSwapperDefinition",
+    "PriorityOverride": false
+  }
+}

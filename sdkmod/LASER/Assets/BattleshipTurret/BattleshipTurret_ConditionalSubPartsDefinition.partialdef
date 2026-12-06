@@ -1,0 +1,113 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "fdaab15f-a3b8-0e7d-22b9-41545d1f8520",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "26638c8f-271f-1fa2-fe69-8ca62923acc9"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "0ff1a0df-b6b6-c41c-856b-73ba7ee7ecce",
+          "f9de6b53-aa02-9075-b1db-16ff80924f1e",
+          "928fa2f5-e629-85f8-2d69-99d7914d7857",
+          "f79c3c12-5cd2-cef4-00f6-9bce4a941229",
+          "b2d4a3fb-68f0-6e0d-5ed4-59bbea4aa94e",
+          "2475f6b0-8828-cabb-2111-a22139414dd7",
+          "aa39832c-186b-052e-6e66-36090900ae70",
+          "637246ff-926b-1a44-a5c9-f52175db4a87",
+          "a5a48a51-e4f5-df58-a19a-c6025043eed0",
+          "f94e8ee1-376d-7384-2e6a-521c6b93d00c",
+          "4244dbe2-e164-da2d-ecea-27fa6d526363",
+          "2a295d87-f807-eb70-6ef1-064d9db521e5",
+          "b3686398-84ac-831c-63f5-3ca4eee2e0a4"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_03-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_03-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_03-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_03-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": "Fracture_04-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": "Fracture_04-MandelbrotGlow_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": "Fracture_04-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": "Fracture_04-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": "Fracture_04-PlasmaGlow_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": "Fracture_04-WindowGlass_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": "Fracture_05-PaintedMetalColorable_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

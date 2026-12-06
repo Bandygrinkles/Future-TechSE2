@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "87234291-7891-a51c-f7ae-83215b5bae5c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "nX2WuYvTvUqTCT077FvuXA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "WDspdg2pxaAG+hnEOfXalg==",
+            "FileName": "Artillery15Gun_Oculus.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "61c3af0e-db4a-e386-46ee-41817bcd6024",
+            "Hash": "LdGi6+cbqbspD+xgp1MI5A=="
+          },
+          {
+            "Guid": "8db8dd18-f3e3-b73e-14ff-9f5a86cf45ca",
+            "Hash": "rsos3dO0NfVbRQVUHJawLQ=="
+          },
+          {
+            "Guid": "95288967-a76d-b8b7-82bb-e3dcf7bde9eb",
+            "Hash": "mLZgwIAHZhICycnNheqJxw=="
+          },
+          {
+            "Guid": "a98c327d-044d-dad7-f64c-42df60115940",
+            "Hash": "phLcxJ7iLyBS5A/gdliT6A=="
+          },
+          {
+            "Guid": "e20a70ba-a435-7ee5-522b-7182398f9d70",
+            "Hash": "fRPh6J/gBFK7bMQ53kWHAw=="
+          }
+        ],
+        "AssetHash": "nX2WuYvTvUqTCT077FvuXA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

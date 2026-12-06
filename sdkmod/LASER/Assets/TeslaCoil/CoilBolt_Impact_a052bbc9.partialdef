@@ -1,0 +1,19 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.960"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "844cafde-a916-4499-a294-df20789c7564",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "47fffcf3-9034-6110-3c85-5a61cd67ddae",
+      "AudioEffect": "event:/LASER/CoilStrike",
+      "ParticleEffectDefinition": "e44e3009-d727-7d6d-9cf5-341a87c75119",
+      "ProjectileHitOrientation": "IncidentDirection"
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinition",
+    "PriorityOverride": false
+  }
+}

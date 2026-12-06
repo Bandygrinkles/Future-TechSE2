@@ -1,0 +1,168 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1451",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1451"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "e207f1b4-dd07-4139-b547-51127c3dfb52",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "6236acdb-6b99-0a3c-c47e-211cb1c9c8db",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ConditionalSubPartsComponent",
+            "$Value": "2425eae6-b88d-459f-977e-14fbf8c8b43d"
+          },
+          {
+            "$Key": "FixedProjectileWeaponAnimatorComponent",
+            "$Value": "76b2c32d-d7df-4ac9-a09a-eab280142633"
+          },
+          {
+            "$Key": "ProjectileWeaponAudioComponent",
+            "$Value": "4735c4cc-2a35-4cd2-b399-f6dcd0752b4d"
+          },
+          {
+            "$Key": "ConveyorComponent",
+            "$Value": "fb98e04e-afd4-4d19-8958-4265893b7b6b"
+          },
+          {
+            "$Key": "ToolEffectsComponent",
+            "$Value": "12d53b14-1a71-4d5b-8b7b-6103ff2c3df3"
+          },
+          {
+            "$Key": "IRenderParent",
+            "$Value": "973eb364-57b2-42d2-8dfc-3cf05e850007"
+          },
+          {
+            "$Key": "LightComponent",
+            "$Value": "569ce990-cb2b-47a0-abdd-19c462773bae"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "2425eae6-b88d-459f-977e-14fbf8c8b43d",
+          "76b2c32d-d7df-4ac9-a09a-eab280142633",
+          "4735c4cc-2a35-4cd2-b399-f6dcd0752b4d",
+          "ae5714eb-db56-4577-890b-7a12d7866dac",
+          "fb98e04e-afd4-4d19-8958-4265893b7b6b",
+          "12d53b14-1a71-4d5b-8b7b-6103ff2c3df3",
+          "973eb364-57b2-42d2-8dfc-3cf05e850007",
+          "569ce990-cb2b-47a0-abdd-19c462773bae",
+          "1bb0bc9a-352f-434f-85bb-8f141bb14bf0"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "38d28775-5ec8-e315-a129-c15a0f5bb85f"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "a219748f-d60e-eca0-90e3-3c7835d08496"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "7ae6a17e-81de-3934-158d-236533a270ad"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "25ba556f-9ed5-7ce6-590c-7a529fbe1e3d"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": {
+              "Definition": "8469d6a0-0c9a-155f-2ae1-0d69d3326f54",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.FixedProjectileWeaponAnimatorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": {
+              "Definition": "362cefba-54ad-a46f-290e-1e71e06433f9",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": {
+              "Definition": "aac92875-aa46-4d0f-af17-4b95e80364c6",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.ResourceDistribution.Conveyors.ConveyorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": {
+              "Definition": "d1641da8-1c2a-57a3-5db8-4420da0bcb7b",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponEffectsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": "422006b4-0aa8-764d-1b00-8de04c61dcf1",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.Point.PointLightComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": {
+              "Definition": "653060be-357f-f4a7-fae3-baa0eb12868b",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.ColoringMaterialSwapperComponent"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

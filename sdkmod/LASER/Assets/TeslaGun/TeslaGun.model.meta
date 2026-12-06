@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0129698d-f1a9-3895-2b0d-ac5ac432a428",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": false,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "DVx4E/LO4lRtpRzycRYPtA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "YEx6Mt9gsyf4NkYVvDTsCA==",
+            "FileName": "TeslaGun.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "5bfc8a98-1e10-de42-6e9c-b6c0bff4b570",
+            "Hash": "unLfCXLWmCL4ymjwaoJhIQ=="
+          },
+          {
+            "Guid": "5d34f99a-6a58-ad9a-affa-9c954adcdb59",
+            "Hash": "vCslfanMZPvezNai3fuA2Q=="
+          },
+          {
+            "Guid": "69a90829-d76f-da47-aa1f-f2fae85a40fd",
+            "Hash": "1E2nwqWDFvOxw07V1Y2Ewg=="
+          },
+          {
+            "Guid": "9f7a7443-0d0d-46f2-bf92-37c38738a998",
+            "Hash": "KdKsbn1xRx3m/7QbJ1UQVA=="
+          },
+          {
+            "Guid": "e430e76b-a2ac-de79-0f39-bbaac43ec542",
+            "Hash": "llAdz41hrnT2HjqRMXxoGA=="
+          }
+        ],
+        "AssetHash": "DVx4E/LO4lRtpRzycRYPtA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

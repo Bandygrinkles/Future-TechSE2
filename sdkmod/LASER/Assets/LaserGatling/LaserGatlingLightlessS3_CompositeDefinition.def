@@ -1,0 +1,81 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.748",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.748"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f2d38bb5-5b57-b8b3-a8ce-cd0a86826357",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "5c114df4-d5ec-464e-b857-37996638ef34"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "8722dbb3-5ee6-452c-af85-47a600ac7da5"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "a0757299-ebcb-4c2f-ab60-3605bffe3493"
+      },
+      {
+        "$Key": "BlockSubpartRenderComponent",
+        "$Value": "2ec598ce-ebb4-42e8-8e81-a039d4af1488"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "a95db6b9-1652-4fdc-9286-b8317424f2ad"
+      },
+      {
+        "$Key": "RigidAnimationComponent",
+        "$Value": "d0e8f9f4-1364-4e56-ae87-790a20ecd17c"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "5c114df4-d5ec-464e-b857-37996638ef34",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "8722dbb3-5ee6-452c-af85-47a600ac7da5",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "a0757299-ebcb-4c2f-ab60-3605bffe3493",
+        "Value": {
+          "Definition": "3aeb78df-4ac2-9b0b-f7ad-873749ff3348",
+          "Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponent"
+        }
+      },
+      {
+        "Key": "2ec598ce-ebb4-42e8-8e81-a039d4af1488",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.BlockSubpartRenderComponent"
+        }
+      },
+      {
+        "Key": "a95db6b9-1652-4fdc-9286-b8317424f2ad",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "d0e8f9f4-1364-4e56-ae87-790a20ecd17c",
+        "Value": {
+          "Definition": "89f867d2-a4f8-dcfc-c85a-739457b05bfd",
+          "Type": "VRage:Keen.VRage.Core.Game.GameSystems.RigidAnimations.InfiniteRotationAnimationComponent"
+        }
+      }
+    ]
+  }
+}

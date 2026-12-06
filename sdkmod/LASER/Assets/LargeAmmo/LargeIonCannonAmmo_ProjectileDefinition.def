@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3110",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3110"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.HitscanProjectileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c6c1ce8c-b69b-fd5f-10d2-8901c441fb3f",
+    "AmmoIcon": "{G}41bd3d9e-f614-4bc5-9a42-f239c45032a3",
+    "AmmoHighlightIcon": "{G}2ae6b95c-8ddc-4738-a4dd-2921d3ce3daa",
+    "Range": 800,
+    "DamageTypeToDamage": {
+      "235c92de-c788-46f2-aab0-972b2e305115": 34000,
+      "a28e367b-9919-4601-99f6-d333fcbdb0ba": 3000,
+      "086749bf-91d2-4089-b62e-71764eb54fc2": 12000,
+      "9fc2643b-1e26-4aa6-957d-e72b7292d505": 20000,
+      "798fe06a-94c8-4b50-9732-c7e957941646": 4000,
+      "b10eb750-79e5-4393-84d7-55a535184fa2": 25000
+    },
+    "MaximumVoxelHardnessAffected": 0,
+    "Integrity": 32.0,
+    "DefaultDecal": "5c753183-9148-44e0-a1cc-9ac04af229b8",
+    "DeformationCoefficient": 1,
+    "AreaEffectsRadius": 0,
+    "Visuals": "0b824d34-0db7-a0c2-37a7-caba41729c3d",
+    "GunshotStimulusIntensityMultiplier": 1,
+    "GunshotStimulusRadiusMultiplier": 1,
+    "ImpactStimulusIntensityMultiplier": 1,
+    "ImpactStimulusRadiusMultiplier": 1,
+    "Impulse": 2.9
+  }
+}

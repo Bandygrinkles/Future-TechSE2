@@ -1,0 +1,71 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "70872c6e-93cb-b926-9422-e42db876d3e3",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "70d6da98-24ec-4cb7-9f58-5581c11be599",
+            "$Value": "54000ccf-e26e-f112-8817-3089c7d6e54d"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "0cbd228f-b481-64a0-d6ee-06fb46208559",
+          "ea2df89e-124f-9e1e-0a4e-31c30eb817fc",
+          "0e62ce98-effb-8030-ac35-6b3797939b3d",
+          "f85acfd4-2e63-5758-4863-82e33977a1e1",
+          "2ea1b07b-32f0-681d-51b2-b3547e982469",
+          "89654474-f53f-d50e-d236-69630de43d8b"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_02-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_02-CameraGlass_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_02-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_02-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_02-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_02-PaintedMetalDarker_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a8b87a4c-e231-3cde-f85f-2f760c687cd6",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "7bb5a5dd-f919-bdcd-e25d-71952c68aada"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [],
+        "Changed": [],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

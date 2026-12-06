@@ -1,0 +1,43 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.1811",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.1811"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "545836c3-b5fe-489f-baf1-fc14d8b26a77",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "31dee8ba-f5d5-2766-275d-84784ecb457d",
+      "WorkingReplacementModels": {
+        "$DeltaEncoded": true,
+        "Removed": [
+          "{G}dbe4edd9-8f3c-4929-b264-accd0e4af853"
+        ],
+        "Added": [
+          "{G}4ca33b7f-59e4-b1a9-ed7f-f04fc99bc2c5",
+          "{G}1a09e5c0-d652-8e34-baa9-d775f3dbec58",
+          "{G}31d32b36-c917-e6ee-659a-7d267a242a64"
+        ]
+      },
+      "WorkingReplacementsMeshParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "EmissiveColorable",
+            "$Value": "079ff7da-3f4c-4d22-9ae5-7ed723d834d6"
+          },
+          {
+            "$Key": "Fracture_05-PlasmaGlow",
+            "$Value": "079ff7da-3f4c-4d22-9ae5-7ed723d834d6"
+          }
+        ]
+      },
+      "BrightnessMultiplier": 2
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.ColoringMaterialSwapperDefinition",
+    "PriorityOverride": false
+  }
+}

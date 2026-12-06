@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1443",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1443"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b3769b73-1829-4dcf-8749-3c6e91319d3a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "362cefba-54ad-a46f-290e-1e71e06433f9",
+      "OnFireAudio": "event:/LASER/PhotonFireDeepLoop",
+      "FireAudioIsLooped": true,
+      "OnReloadAudio": "event:/SFX/Weapons/InteriorTurret/InteriorTurretReload",
+      "OnShootingAudio": "event:/LASER/TriggerPress",
+      "OnOutOfAmmoAudio": ""
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioDefinition",
+    "PriorityOverride": false
+  }
+}

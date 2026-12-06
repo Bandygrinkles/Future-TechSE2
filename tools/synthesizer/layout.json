@@ -1,0 +1,695 @@
+{
+ "stem": "MaterialSynthesizer",
+ "glow": "PlasmaGlow",
+ "half": 1.25,
+ "chamber": [
+  0.664,
+  0.3585,
+  -0.3
+ ],
+ "oculus_axis": [
+  0,
+  0,
+  -1
+ ],
+ "moved": {
+  "SmelterPart_58": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.25999999046325684
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "SmelterWindowFront_01": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.25999999046325684
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "DecalsWindow": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.25999999046325684
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "ShellTop": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -4.371138828673793e-08,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     -4.371138828673793e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "DecalsShellTop": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -4.371138828673793e-08,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     -4.371138828673793e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "ShellBottom": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     7.549790126404332e-08,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     7.549790126404332e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "DecalsShellBottom": {
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     7.549790126404332e-08,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     7.549790126404332e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "intact_group": "Fracture_04",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "critical": [
+  "Fracture_01"
+ ],
+ "cells": 1000,
+ "unlocked": [
+  "base",
+  "oculus"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_02_Hide-CustomDisplay01",
+   "Fracture_04-AtlasDecal_Parts01",
+   "Fracture_04-AtlasDecal_Parts02",
+   "Fracture_04-AtlasDecal_Stickers01",
+   "Fracture_04-AtlasDecal_Stickers02",
+   "Fracture_04-AtlasDecal_Trims01",
+   "Fracture_04-AtlasDecal_Trims03",
+   "Fracture_04-BrushedMetal",
+   "Fracture_04-Chrome",
+   "Fracture_04-ConveyorsAtlas",
+   "Fracture_04-Display01",
+   "Fracture_04-LCDScreen_Off",
+   "Fracture_04-PaintedMetalColorable",
+   "Fracture_04-PaintedMetalDarker",
+   "Fracture_04-PaintedMetalYellow",
+   "Fracture_04-PlasmaGlow",
+   "Fracture_04-WindowGlass"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts01",
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Trims01",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-PaintedMetalYellow",
+   "Fracture_02-AtlasDecal_Parts01",
+   "Fracture_02-AtlasDecal_Parts02",
+   "Fracture_02-AtlasDecal_Stickers01",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-AtlasDecal_Trims01",
+   "Fracture_02-AtlasDecal_Trims03",
+   "Fracture_02-BrushedMetal",
+   "Fracture_02-Chrome",
+   "Fracture_02-CustomDisplay01",
+   "Fracture_02-Display01",
+   "Fracture_02-LCDScreen_Off",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-PlasmaGlow",
+   "Fracture_02-WindowGlass",
+   "Fracture_03-Chrome",
+   "Fracture_03-Chrome_Subpart",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_03-PaintedMetalDarker_Subpart",
+   "Fracture_03-PlasmaGlow",
+   "Fracture_03-PlasmaGlow_Subpart"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts01",
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Trims01",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalDarker",
+   "Fracture_01-PaintedMetalYellow",
+   "Fracture_02-AtlasDecal_Parts01",
+   "Fracture_02-AtlasDecal_Parts02",
+   "Fracture_02-AtlasDecal_Stickers01",
+   "Fracture_02-AtlasDecal_Stickers02",
+   "Fracture_02-AtlasDecal_Trims01",
+   "Fracture_02-AtlasDecal_Trims03",
+   "Fracture_02-BrushedMetal",
+   "Fracture_02-Chrome",
+   "Fracture_02-CustomDisplay01",
+   "Fracture_02-Display01",
+   "Fracture_02-LCDScreen_Off",
+   "Fracture_02-PaintedMetalColorable",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_02-PlasmaGlow",
+   "Fracture_02-WindowGlass",
+   "Fracture_03-Chrome",
+   "Fracture_03-Chrome_Subpart",
+   "Fracture_03-PaintedMetalDarker",
+   "Fracture_03-PaintedMetalDarker_Subpart",
+   "Fracture_03-PlasmaGlow",
+   "Fracture_03-PlasmaGlow_Subpart"
+  ],
+  "oculus": [
+   "Fracture_04-BrushedMetal",
+   "Fracture_04-Chrome",
+   "Fracture_04-PaintedMetalDarker",
+   "Fracture_04-PlasmaGlow"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PlasmaGlow",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "4": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "4": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "1": [
+    "AtlasDecal_Parts01",
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims01",
+    "AtlasDecal_Trims03",
+    "BrushedMetal",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "2": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "AtlasDecal_Trims03",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "CustomDisplay01",
+    "Display01",
+    "LCDScreen_Off",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PlasmaGlow",
+    "PlasmaGlow_Subpart",
+    "WindowGlass"
+   ],
+   "3": [
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "4": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "oculus": {
+   "0": [
+    "BrushedMetal",
+    "Chrome",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "1": [
+    "Chrome",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "2": [
+    "Chrome",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "3": [
+    "Chrome",
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ],
+   "4": [
+    "PaintedMetalDarker",
+    "PlasmaGlow"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   24874,
+   8385,
+   4409,
+   344,
+   12
+  ],
+  "fractured": [
+   27194,
+   9561,
+   4725,
+   344,
+   12
+  ],
+  "deformed": [
+   27194,
+   9561,
+   4725,
+   344,
+   12
+  ],
+  "oculus": [
+   21316,
+   2320,
+   1176,
+   316,
+   51
+  ]
+ },
+ "plans": {
+  "base": {
+   "surface": 38.02,
+   "limits": [
+    24073,
+    7032,
+    3013,
+    401,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    24874,
+    8385,
+    4409,
+    344,
+    12
+   ],
+   "size": [
+    2.5211,
+    2.5216,
+    2.509
+   ]
+  },
+  "fractured": {
+   "surface": 38.02,
+   "limits": [
+    44155,
+    12898,
+    5526,
+    735,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    27194,
+    9561,
+    4725,
+    344,
+    12
+   ],
+   "size": [
+    2.5211,
+    2.5216,
+    2.509
+   ]
+  },
+  "deformed": {
+   "surface": 38.02,
+   "limits": [
+    44155,
+    12898,
+    5526,
+    735,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    27194,
+    9561,
+    4725,
+    344,
+    12
+   ],
+   "size": [
+    2.5211,
+    2.5216,
+    2.509
+   ]
+  },
+  "oculus": {
+   "surface": 0.63,
+   "limits": [
+    5805,
+    993,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    21316,
+    2320,
+    1176,
+    316,
+    51
+   ],
+   "size": [
+    0.3118,
+    0.3481,
+    0.312
+   ]
+  }
+ }
+}

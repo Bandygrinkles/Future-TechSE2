@@ -1,0 +1,26 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "f26ed8fd-6e7c-48ee-84ed-1d978040ae54",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "ItemPrefabs": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "dd8738ac-7415-4353-11ef-657cf032c622",
+            "$Value": "bf34e403-2208-a346-dbaa-b74fa1e4b45b"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.FloatingObjects.FloatingObjectPrefabsConfiguration",
+    "PriorityOverride": false
+  }
+}

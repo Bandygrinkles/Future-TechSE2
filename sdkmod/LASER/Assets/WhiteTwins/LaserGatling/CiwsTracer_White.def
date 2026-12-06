@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "VRage:Keen.VRage.Render.Data.ParticleEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "407880d3-c58b-e6c3-f1bd-ec73a80a6728",
+    "EffectDuration": 1.0,
+    "EffectDurationVariation": 0,
+    "EffectMaxDistance": 3000,
+    "IsLooping": true,
+    "IsParameterDriven": false,
+    "ParticleEmitters": [
+      {
+        "Key": "b7322711-20be-04b2-3ad5-23d837f66ae5",
+        "Value": {
+          "Definition": "b7322711-20be-04b2-3ad5-23d837f66ae5",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "58b98be8-0650-dceb-57d0-e68baedecc47",
+        "Value": {
+          "Definition": "58b98be8-0650-dceb-57d0-e68baedecc47",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "2d1d94cf-86b0-d40c-d595-89089502ab8b",
+        "Value": {
+          "Definition": "2d1d94cf-86b0-d40c-d595-89089502ab8b",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "cca7fa30-add9-4195-8011-6308068f3dd1",
+        "Value": {
+          "Definition": "cca7fa30-add9-4195-8011-6308068f3dd1",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      }
+    ],
+    "ParticleAudio": null,
+    "ParticleLight": [
+      {
+        "Key": "de85b84b-395c-97a7-22f4-03bd905e630b",
+        "Value": "71c00e0b-bb25-cdbb-e016-e0eddaa31b56"
+      }
+    ]
+  }
+}

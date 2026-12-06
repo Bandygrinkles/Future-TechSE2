@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The Future Tech Helper (see Program.cs). You don't need this file: FutureTechHelper.dll is in the repository, and
+    `python tools/Compiler/rebuild.py` rebuilds it from Program.cs without the .NET SDK. With the SDK you can also:
+      dotnet build tools/Compiler/FutureTechHelper.csproj -c Release -p:Game2=<Game2 folder> -o tools/Compiler/out
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>FutureTechHelper</AssemblyName>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <UseAppHost>false</UseAppHost>
+    <RollForward>LatestMinor</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- the game's own Roslyn: compiled against, loaded from the game's folder at run time (not copied) -->
+    <Reference Include="Microsoft.CodeAnalysis"><HintPath>$(Game2)\Microsoft.CodeAnalysis.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp"><HintPath>$(Game2)\Microsoft.CodeAnalysis.CSharp.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>

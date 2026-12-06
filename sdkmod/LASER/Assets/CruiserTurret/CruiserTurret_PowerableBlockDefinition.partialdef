@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "3bd20d38-c79b-8ce5-b51d-c48b0050b72c",
+      "UIData": {
+        "Name": "Cruiser Turret (Future Tech)",
+        "Icon": "{G}6b36b038-cbf9-66c9-9e4a-0053e857d30d"
+      },
+      "Fragility": "3dc9d057-2fae-6f8f-e1f2-b2fa771e1fb6",
+      "ConsumedResource": {
+        "Amount": 1450
+      },
+      "Recipe": "c483c23c-1dae-2e40-bd26-679f2318b3a9",
+      "Density": "70f36b21-ea19-2b40-692b-b62389f8c47a",
+      "BlockKind": "e2eddcca-2fd9-1360-c8d4-47072bdbfc25",
+      "DisplaySizeOverride": 10.0,
+      "MountPointGeneratorSettings": {
+        "Directions": "Up, Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

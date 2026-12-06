@@ -1,0 +1,90 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "VRage:Keen.VRage.Render.Data.ParticleEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "35ad2935-b735-ad78-c168-7d5bb45e59ac",
+    "EffectDuration": 0.5,
+    "EffectDurationVariation": 0,
+    "EffectMaxDistance": 3000,
+    "IsLooping": false,
+    "IsParameterDriven": false,
+    "ParticleEmitters": [
+      {
+        "Key": "3e5fb5d9-8da9-eadd-6aff-cb03cc055fed",
+        "Value": {
+          "Definition": "3e5fb5d9-8da9-eadd-6aff-cb03cc055fed",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 0.5,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "f388c766-f89c-d691-23cf-0719f7c22444",
+        "Value": {
+          "Definition": "f388c766-f89c-d691-23cf-0719f7c22444",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 0.5,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "fd6ba324-ad50-1a67-cecf-f02dfc78fb24",
+        "Value": {
+          "Definition": "fd6ba324-ad50-1a67-cecf-f02dfc78fb24",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 0.5,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "3f80029e-2b0f-9d25-4908-e26a952fe40b",
+        "Value": {
+          "Definition": "3f80029e-2b0f-9d25-4908-e26a952fe40b",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 0.5,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "0a3b9b2f-1f4e-aff2-1da2-6ed83bf276ec",
+        "Value": {
+          "Definition": "0a3b9b2f-1f4e-aff2-1da2-6ed83bf276ec",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 0.5,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      }
+    ],
+    "ParticleAudio": null,
+    "ParticleLight": [
+      {
+        "Key": "c90b6633-f24b-0a16-4161-c4ed8a4ebac5",
+        "Value": "b7456c64-1189-a586-fbbb-19803200c26e"
+      }
+    ]
+  }
+}

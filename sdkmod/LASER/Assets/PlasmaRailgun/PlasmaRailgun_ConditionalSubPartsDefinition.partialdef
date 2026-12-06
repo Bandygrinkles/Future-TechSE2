@@ -1,0 +1,131 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "85c96988-957c-9a5b-cb15-5f54abda25ea",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "da1c1f91-1f3a-8fa9-c006-ee47a26842c9"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "9e33efcc-e2b3-52bd-5d6b-9bb71e2de3b0",
+          "0cda7bac-8e73-8f6f-efb7-b4b92fe725df",
+          "5f7d9e33-d77b-4f88-3d55-5133820084ca",
+          "a8e519b3-013b-c73d-1323-5f012d2ee0b4",
+          "f330d0ef-721c-5f31-b724-92a15ce54df0",
+          "fcef4355-99db-859a-b140-e1817ba83053",
+          "ea1a405b-b5c8-fa1a-e808-063c05b36a05",
+          "9a5fb207-cf65-9a22-ec6f-5d74d7019ad5",
+          "530b96ff-dcfb-6df8-0cde-a414d92d1a3c",
+          "3340e3ee-34e1-b362-a180-3fcaa25d3f5f",
+          "859191cc-279f-a998-3059-1fceeb651d22",
+          "cc68499f-7402-753a-2702-cedba54c719d",
+          "3fad3961-1a3c-f058-d283-cc392c324d26",
+          "4b962c46-08f0-cbb4-cc19-16b9e6a75cd4",
+          "bf3ac37a-b9ee-caff-c9bc-f3f71fa78a9f",
+          "586bc098-61f0-aa6b-430a-a6a9982fec9b"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_03-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_03-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_03-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_03-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": "Fracture_04-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": "Fracture_04-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": "Fracture_04-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": "Fracture_04-CameraGlass_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": "Fracture_04-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": "Fracture_04-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": "Fracture_04-EmissiveWhite_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": "Fracture_04-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": "Fracture_04-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": "Fracture_04-WindowGlass_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

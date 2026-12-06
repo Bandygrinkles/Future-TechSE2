@@ -1,0 +1,113 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "f927c550-e48a-909a-4ef9-26d3e94ee60f",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "+BoUizf1K4wVHU3PMMHlkA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "rTTIppUMQ9K8J7xA7kGVkw==",
+            "FileName": "FixedPlasmaRailgunLightless_Oculus.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(3>=1).",
+            "Description": "Model of size 0.2428m has too many materials, lod 2 has 3 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(3>=1).",
+            "Description": "Model of size 0.2428m has too many mesh parts, lod 2 has 3 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(2>=1).",
+            "Description": "Model of size 0.2428m has too many materials, lod 3 has 2 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(2>=1).",
+            "Description": "Model of size 0.2428m has too many mesh parts, lod 3 has 2 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model does not have correct number of LODs",
+            "Description": "The model geometry should have exactly 3 LODs, currently has 5. Surface area: 0.3060254, Triangles: 25523, Fractured: False",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "4a44a232-8bbf-8286-3898-7742507797a7",
+            "Hash": "9gINbVVPglEiinlQlOYfEw=="
+          },
+          {
+            "Guid": "ae7185cd-3f7e-a3fc-9486-912e2dc8cf67",
+            "Hash": "4jjLyjjjuioxa/Ith1HOmQ=="
+          },
+          {
+            "Guid": "c7420a98-9eea-55ca-6994-328197a85214",
+            "Hash": "SrkGYHkovMG/KsfA/ejkcQ=="
+          },
+          {
+            "Guid": "d8f14852-4180-c8b2-0de4-9e57a3427314",
+            "Hash": "tGN+/kxdyThM/nPIPj4YaA=="
+          },
+          {
+            "Guid": "dfe27694-c172-991d-a5b8-14b7f4316ced",
+            "Hash": "6C19b36onoIBb04JSRg5Ug=="
+          },
+          {
+            "Guid": "e20a70ba-a435-7ee5-522b-7182398f9d70",
+            "Hash": "fRPh6J/gBFK7bMQ53kWHAw=="
+          }
+        ],
+        "AssetHash": "+BoUizf1K4wVHU3PMMHlkA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

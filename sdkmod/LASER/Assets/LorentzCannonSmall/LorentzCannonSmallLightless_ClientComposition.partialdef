@@ -1,0 +1,113 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.109",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.109"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "669170d1-e7ee-4419-9fbc-2232afff9d5f",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "fc94ed56-6279-9bca-2ac7-c730ae863871",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "30a7eb7b-1873-479a-b7d8-fe5db6a0567e",
+          "ae5714eb-db56-4577-890b-7a12d7866dac",
+          "bd0bc1c8-6d9e-4889-8bbc-ed9d59f82885",
+          "433a3716-1e99-4c12-8b7b-a405377ab09c",
+          "99caf79f-c6ff-4c55-a8fb-59898adc0bc1",
+          "4dc9b39a-9c48-47b6-aaf1-9bc7f725b30b",
+          "05d0b6a8-785d-4817-9e63-2826c675df5b",
+          "76b2c32d-d7df-4ac9-a09a-eab280142633"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "2079165a-14dc-d94f-35b5-544d4d932521"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "97410298-7c32-8193-7021-15aa84d2abe7"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "c67293c2-6014-9b1e-b89f-b3d6bd4f5ea9"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "f18a0cbf-682c-050e-31c7-d6412ada1892"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 10,
+            "Value": {
+              "Definition": "ef90b55d-7b39-365e-e737-1f10d06700f0"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 11,
+            "Value": {
+              "Definition": "79eb0741-0111-4d7e-37c7-64b3f3492f0c"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "12234fa3-c2c8-8abb-fb63-55d67240fcd8",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.FixedProjectileWeaponAnimatorComponent"
+            }
+          }
+        ],
+        "Removed": []
+      },
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "ConditionalSubPartsComponent",
+            "$Value": "05d0b6a8-785d-4817-9e63-2826c675df5b"
+          },
+          {
+            "$Key": "FixedProjectileWeaponAnimatorComponent",
+            "$Value": "76b2c32d-d7df-4ac9-a09a-eab280142633"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

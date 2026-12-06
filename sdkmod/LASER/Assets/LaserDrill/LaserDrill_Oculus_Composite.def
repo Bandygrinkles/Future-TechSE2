@@ -1,0 +1,92 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.3701",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.3701"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "4e3f68ab-9cfb-ff05-98fb-7098c5b20130",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "835f1a38-13a8-4e2a-89c0-898b62990300"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "b1af868e-de42-4f68-b3a7-102c5b920496"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "b7cb1bf6-e5c2-4bc2-b8e9-3159eb0e25b7"
+      },
+      {
+        "$Key": "ModelRenderBaseComponent",
+        "$Value": "c4f959c7-f866-4bb0-a047-e51119f9f125"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "1cb10545-d077-40e4-ad24-9fe67d29dc44"
+      },
+      {
+        "$Key": "RigidAnimationComponent",
+        "$Value": "28712f10-c61c-4334-a1e5-97b20b81351e"
+      },
+      {
+        "$Key": "ModelComponentToConfigurableModelRenderConfiguratorComponent",
+        "$Value": "ef4b3532-e272-47dd-8d6e-2be48bcbbdfd"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "835f1a38-13a8-4e2a-89c0-898b62990300",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "b1af868e-de42-4f68-b3a7-102c5b920496",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "b7cb1bf6-e5c2-4bc2-b8e9-3159eb0e25b7",
+        "Value": {
+          "Definition": "3a7ed878-0ee4-7f57-d0f1-c92ec4c66e90",
+          "Type": "VRage:Keen.VRage.Game.Components.Models.ModelComponent"
+        }
+      },
+      {
+        "Key": "c4f959c7-f866-4bb0-a047-e51119f9f125",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ModelRenderComponent"
+        }
+      },
+      {
+        "Key": "1cb10545-d077-40e4-ad24-9fe67d29dc44",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "28712f10-c61c-4334-a1e5-97b20b81351e",
+        "Value": {
+          "Definition": "904fc386-2550-4cfe-1d95-725b577336c2",
+          "Type": "VRage:Keen.VRage.Core.Game.GameSystems.RigidAnimations.InfiniteRotationAnimationComponent"
+        }
+      },
+      {
+        "Key": "ef4b3532-e272-47dd-8d6e-2be48bcbbdfd",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.Character.ModelComponentToConfigurableModelRenderConfiguratorComponent"
+        }
+      }
+    ]
+  }
+}

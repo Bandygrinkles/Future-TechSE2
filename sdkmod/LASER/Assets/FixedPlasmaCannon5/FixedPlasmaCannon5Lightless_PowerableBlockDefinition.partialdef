@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f3fa1398-5820-4412-aa02-8648de71dcd5",
+      "UIData": {
+        "Name": "Fixed Plasma Cannon Lightless (Future Tech)",
+        "Icon": "{G}8c0ce063-ab5c-9dcd-0576-733b27a4fc18"
+      },
+      "Fragility": "ac1298a3-08f5-6fe4-5aa7-e3b35885fc38",
+      "ConsumedResource": {
+        "Amount": 500
+      },
+      "Recipe": "045b42ea-653d-e29a-cb6f-bb372cb2fd72",
+      "Density": "e8e93bff-fe5f-84a8-e236-ebcc11f4cd96",
+      "BlockKind": "d4f43293-2168-c3dd-cb34-935a171dc9dd",
+      "PCU": 300
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

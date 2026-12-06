@@ -1,0 +1,211 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1205",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1205"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d766e650-fcb4-41b6-9cee-ef599373179f",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a9e5ee1b-9e9b-548d-7bc9-8ad6eb116f5a",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "IInteractedEntityProviderAdapter",
+            "$Value": "49df6714-c498-4775-ad63-914decd1a870"
+          },
+          {
+            "$Key": "IntegrityToolComponent",
+            "$Value": "cd888435-dbda-4146-b1f4-37b1b6cddbe5"
+          },
+          {
+            "$Key": "ParentOwnerProviderComponent",
+            "$Value": "0f1c1ce1-3652-40f7-a484-f0cf74a15156"
+          },
+          {
+            "$Key": "IOwnerProvider",
+            "$Value": "0f1c1ce1-3652-40f7-a484-f0cf74a15156"
+          },
+          {
+            "$Key": "SphereShapeEntityDetectorComponent",
+            "$Value": "bf3521fa-b93d-4ffe-b1e4-96e1acec8f16"
+          },
+          {
+            "$Key": "BoxShapeEntityDetectorComponent",
+            "$Value": "8e2d4645-e688-4924-9fcc-cac6468de21d"
+          },
+          {
+            "$Key": "AreaIntegrityToolEntityDetectorComponent",
+            "$Value": "84d8ceb7-f3e8-419d-8796-5f2c1715aefe"
+          },
+          {
+            "$Key": "AreaToolDetector",
+            "$Value": "bf3521fa-b93d-4ffe-b1e4-96e1acec8f16"
+          },
+          {
+            "$Key": "DrillDamageComponent",
+            "$Value": "dfdb86b3-dc86-4222-aeed-f19c0e674f35"
+          },
+          {
+            "$Key": "DamageEntityDetector",
+            "$Value": "8e2d4645-e688-4924-9fcc-cac6468de21d"
+          },
+          {
+            "$Key": "InventoryStockpileComponent",
+            "$Value": "25095136-184d-4ea1-8cf8-5465ec3db21f"
+          },
+          {
+            "$Key": "InventoryStockpile",
+            "$Value": "8e71b060-6018-4334-b18d-0a9c05b78dd5"
+          },
+          {
+            "$Key": "IInventoryAdapter",
+            "$Value": "8e71b060-6018-4334-b18d-0a9c05b78dd5"
+          },
+          {
+            "$Key": "SphereShapeOriginProvider",
+            "$Value": "84d8ceb7-f3e8-419d-8796-5f2c1715aefe"
+          },
+          {
+            "$Key": "LightComponent",
+            "$Value": "569ce990-cb2b-47a0-abdd-19c462773bae"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "edf05368-ff4f-4b26-9f0c-8b9b50c90694",
+          "d7aa0a4a-2b36-4a92-990b-193eb7d33738",
+          "8e71b060-6018-4334-b18d-0a9c05b78dd5",
+          "49df6714-c498-4775-ad63-914decd1a870",
+          "cd888435-dbda-4146-b1f4-37b1b6cddbe5",
+          "0f1c1ce1-3652-40f7-a484-f0cf74a15156",
+          "bf3521fa-b93d-4ffe-b1e4-96e1acec8f16",
+          "8e2d4645-e688-4924-9fcc-cac6468de21d",
+          "84d8ceb7-f3e8-419d-8796-5f2c1715aefe",
+          "dfdb86b3-dc86-4222-aeed-f19c0e674f35",
+          "25095136-184d-4ea1-8cf8-5465ec3db21f",
+          "569ce990-cb2b-47a0-abdd-19c462773bae"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "7be003f1-53b0-415e-70fd-a329a5bbe4a4"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "1c4642d1-98fe-dd7b-12ef-62ec9aa42976"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "b5604851-80e1-fa1a-b31e-89d03c90b2a7"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": {
+              "Definition": "5f3076e1-8c46-e700-b3b2-35f97c7e38f2",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.InventoryComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": {
+              "Definition": "94102244-c252-49f1-81dd-04599ca04808",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.DummyInteractedEntityProviderAdapterComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": {
+              "Definition": "4a255343-d9ef-0d75-5079-9795c0569810",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.IntegrityToolComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.ParentOwnerProviderComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": {
+              "Definition": "61945094-15b3-8c0f-d4a3-61e51e382d82",
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.EntityDetection.SphereShapeEntityDetectorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": {
+              "Definition": "2edf52a1-294c-46c3-f47e-6c3de0f3b9f9",
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.EntityDetection.BoxShapeEntityDetectorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": {
+              "Definition": "17e5ccbf-a203-4705-8e38-9c1fca05855e",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.AreaIntegrityToolEntityDetectorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "964de8ec-24ab-431c-af03-bd2577cfb3da",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.Voxels.DrillDamage.DrillDamageComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": "ef67f32e-4103-49ae-99b7-c2a5d6df90f5",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.InventoryStockpileComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": {
+              "Definition": "03ee9713-1b6d-6558-f818-058ff2a60ea6",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.Point.PointLightComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "8e71b060-6018-4334-b18d-0a9c05b78dd5"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

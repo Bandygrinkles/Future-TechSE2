@@ -1,0 +1,131 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.826",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.826"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c41a8291-61a8-4bc5-b1a5-21afa0203df8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "01a69b52-921b-452f-73d2-4a965e5e140b",
+      "SubParts": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "45eadb72-cfcf-4d74-9f2f-214383b4ea6c",
+            "$Value": "94b38493-22d7-cb6c-27c2-3bce581214a6"
+          }
+        ]
+      },
+      "MeshPartsToHideWhenActive": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "cf79b436-6f59-2b47-cd15-710f1badf81d",
+          "3d0836bc-bcb7-af50-f81a-49a5a722e5da",
+          "938f20f6-10a5-d591-3b0b-681296c7c169",
+          "8c960b69-446e-930f-e902-ddddc5eccb4a",
+          "29508154-eb0d-bb9d-a582-758f60f8cdab",
+          "68bb6cf3-43b4-0f24-2ddd-b38578387fa2",
+          "95424d62-29a0-1b44-b771-d443496dad55",
+          "fa776289-fbca-27d7-2172-4d592df043d3",
+          "22f30cb1-e6c2-363f-3812-a7504b22d66c",
+          "1f774d6a-cbb5-e8f3-7157-b29bab800e1b",
+          "f8ad56ff-8ee5-f4aa-d9d1-20039407ae1f",
+          "4e937665-cee1-4414-4982-3266e7f7054b",
+          "5972c95c-6ee4-5132-2409-ea400fdc0da1",
+          "e87e4b41-495b-eb1f-80de-4e4d605fa70e",
+          "4906a672-bd1a-96ad-4190-6c930011d1f9",
+          "533a0f84-e20c-4f55-9196-9c8515d8426f"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "Fracture_03-AtlasDecal_Parts02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 1,
+            "Value": "Fracture_03-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": "Fracture_03-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 3,
+            "Value": "Fracture_03-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 4,
+            "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 5,
+            "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 6,
+            "Value": "Fracture_04-AtlasDecal_Stickers01_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": "Fracture_04-AtlasDecal_Stickers02_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": "Fracture_04-CameraGlass_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": "Fracture_04-CameraLens_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": "Fracture_04-Chrome_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": "Fracture_04-MandelbrotGlow_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": "Fracture_04-PaintedMetalColorable_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": "Fracture_04-PaintedMetalDarker_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": "Fracture_04-PlasmaGlow_Subpart"
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": "Fracture_04-WindowGlass_Subpart"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1205",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1205"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "45643810-6351-4d33-ae00-a542d520aa2c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "ed2a8529-c70d-4adc-d31e-2bec3e3aca22",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "DrillDamageComponent",
+            "$Value": "8e695606-cb6f-4267-9c6e-049b4824c724"
+          },
+          {
+            "$Key": "BoxShapeEntityDetectorComponent",
+            "$Value": "f159ca5d-c92d-4d66-805e-e89b59f776ed"
+          },
+          {
+            "$Key": "DamageEntityDetector",
+            "$Value": "f159ca5d-c92d-4d66-805e-e89b59f776ed"
+          },
+          {
+            "$Key": "ItemRequesterComponent",
+            "$Value": "fbce0bd2-c9a9-4eba-9e83-336e2ea89d8b"
+          },
+          {
+            "$Key": "InventoryRequester",
+            "$Value": "9183cbf0-5ec4-44d5-a48e-7a51148f8446"
+          },
+          {
+            "$Key": "IInventoryAdapter",
+            "$Value": "9183cbf0-5ec4-44d5-a48e-7a51148f8446"
+          },
+          {
+            "$Key": "InventoryStockpile",
+            "$Value": "9183cbf0-5ec4-44d5-a48e-7a51148f8446"
+          },
+          {
+            "$Key": "IItemRequester",
+            "$Value": "fbce0bd2-c9a9-4eba-9e83-336e2ea89d8b"
+          },
+          {
+            "$Key": "InventoryStockpileComponent",
+            "$Value": "cddb8ec2-8ebf-4c74-9164-9b502268655d"
+          },
+          {
+            "$Key": "SphereShapeOriginProvider",
+            "$Value": "4e8f232b-78b1-489a-956f-e35b6063c53f"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "edf05368-ff4f-4b26-9f0c-8b9b50c90694",
+          "9183cbf0-5ec4-44d5-a48e-7a51148f8446",
+          "369d1b49-7da8-4ba0-ad4c-8c25e7d07223",
+          "695e29f7-ace2-453f-95d3-39df70a99677",
+          "4a820d77-c171-4141-940b-bf0f75078b3f",
+          "4e8f232b-78b1-489a-956f-e35b6063c53f",
+          "f862f6a7-9118-4ea5-95f6-274be654dbd1",
+          "404906a7-ffcc-4eb5-82c1-ef5bbe8ae7d2",
+          "8e695606-cb6f-4267-9c6e-049b4824c724",
+          "f159ca5d-c92d-4d66-805e-e89b59f776ed",
+          "fbce0bd2-c9a9-4eba-9e83-336e2ea89d8b",
+          "cddb8ec2-8ebf-4c74-9164-9b502268655d"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "dbc78630-8c73-2090-bd9a-215d532e5dff"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "6e383b8e-3467-ff38-702b-d930271b8275"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "10247309-74f1-8641-c4f7-6960f5acafaa"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 6,
+            "Value": {
+              "Definition": "0be545bc-b051-02ca-5a01-0ed6c2310258"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "d98d1dd1-7597-61b9-ce54-8ff688b39d75"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 8,
+            "Value": {
+              "Definition": "c5664df6-9225-4ddf-9e89-b6603427c89f"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 10,
+            "Value": {
+              "Definition": "17e5ccbf-a203-4705-8e38-9c1fca05855e"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": {
+              "Definition": "f437d70e-959c-bf8d-c824-f6aef13edf36",
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.EntityDetection.SphereShapeEntityDetectorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": {
+              "Definition": "964de8ec-24ab-431c-af03-bd2577cfb3da",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.Voxels.DrillDamage.DrillDamageComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "9983a5b6-0dcd-3f07-8630-0ed2cb18e79a",
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.EntityDetection.BoxShapeEntityDetectorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.ItemRequesterComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": {
+              "Definition": "1d389292-3075-4237-a278-0aad0191d493",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Items.InventoryStockpileComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "404906a7-ffcc-4eb5-82c1-ef5bbe8ae7d2"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

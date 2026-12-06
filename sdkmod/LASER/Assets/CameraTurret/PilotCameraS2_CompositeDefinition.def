@@ -1,0 +1,92 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "d7e14aa1-46af-aa59-9d15-5e93fef55aa6",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "abdd8c46-4c11-403b-935c-86abdf5c693d"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "24d9cb53-c619-449c-b581-6cd762c334a4"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "314d9cfa-9f95-4a9d-827d-8c4b9bf10df7"
+      },
+      {
+        "$Key": "ModelRenderBaseComponent",
+        "$Value": "6df707c6-2b45-4020-b6f7-abfb28318d3a"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "67090dbc-0104-4036-ba49-5ce72360eea8"
+      },
+      {
+        "$Key": "AzimuthElevationRotationComponent",
+        "$Value": "8ba22dcc-f158-46c3-ac7e-baed2f5ec993"
+      },
+      {
+        "$Key": "AutomatedWeaponBlockToolControllableComponent",
+        "$Value": "60c4c067-5ef7-42b7-bbd1-64384a9ddb9c"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "abdd8c46-4c11-403b-935c-86abdf5c693d",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "24d9cb53-c619-449c-b581-6cd762c334a4",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "314d9cfa-9f95-4a9d-827d-8c4b9bf10df7",
+        "Value": {
+          "Definition": "4b42ae7f-b539-082b-6ce2-4c782c7b63d7",
+          "Type": "VRage:Keen.VRage.Game.Components.Models.ModelComponent"
+        }
+      },
+      {
+        "Key": "6df707c6-2b45-4020-b6f7-abfb28318d3a",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ModelRenderComponent"
+        }
+      },
+      {
+        "Key": "67090dbc-0104-4036-ba49-5ce72360eea8",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "8ba22dcc-f158-46c3-ac7e-baed2f5ec993",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AzimuthElevationRotationComponent"
+        }
+      },
+      {
+        "Key": "60c4c067-5ef7-42b7-bbd1-64384a9ddb9c",
+        "Value": {
+          "Definition": "26d74f50-0613-e3e0-e9f5-2a663ca84e1a",
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AutomatedWeaponBlockToolControllableComponent"
+        }
+      }
+    ]
+  }
+}

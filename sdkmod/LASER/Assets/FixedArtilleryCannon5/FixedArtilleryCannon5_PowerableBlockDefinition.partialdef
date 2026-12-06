@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4fc26b18-b261-e17c-901b-e9afe848d032",
+      "UIData": {
+        "Name": "Fixed Artillery Cannon (Future Tech)",
+        "Icon": "{G}90337555-023a-ec98-9e33-5bacb5a7cb87"
+      },
+      "Fragility": "a9b54051-8965-ffc1-69b8-358d12fb2f03",
+      "ConsumedResource": {
+        "Amount": 500
+      },
+      "Recipe": "ceee0b98-1bcf-8ef6-c155-65e0ebeff012",
+      "Density": "6035d149-12dc-b4fb-9305-1128194f1790",
+      "BlockKind": "87acbdeb-2f85-2d84-ab9c-ef5a1af5584b",
+      "PCU": 300,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4f581e4d-0fed-67c0-d1c4-d5861f194d6e",
+      "UIData": {
+        "Name": "Battleship Turret Lightless (Future Tech)",
+        "Icon": "{G}996b582f-61f9-4bce-3aa5-548be092192e"
+      },
+      "Fragility": "2d2d35c6-9eeb-8bca-70e4-c580a4945a7a",
+      "ConsumedResource": {
+        "Amount": 2175
+      },
+      "Recipe": "7a098093-3e14-93e6-1bf6-5b890303ed56",
+      "Density": "0e491058-4980-d368-51d6-c1fa0553f605",
+      "BlockKind": "c47e1492-79be-54ee-fbd5-23fac4496916",
+      "DisplaySizeOverride": 15.0,
+      "MountPointGeneratorSettings": {
+        "Directions": "Up, Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

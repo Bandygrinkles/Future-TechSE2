@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "c2e9f5bc-dd71-de52-1671-10ed63bcf54e",
+      "UIData": {
+        "Name": "Photon Autocannon Lightless (Future Tech)",
+        "Icon": "{G}22b7bfe1-08e1-1609-2efe-7b5f7726e0e7"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 400
+      },
+      "Recipe": "bdfcd2c4-8bf0-81ac-b0ce-e804adcc8fa5",
+      "Density": "97424a82-2116-6c42-c95c-862eb55a6f47",
+      "BlockKind": "8a624da9-b0e9-c473-f03d-8f1a6e4b8547",
+      "DisplaySizeOverride": 2.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

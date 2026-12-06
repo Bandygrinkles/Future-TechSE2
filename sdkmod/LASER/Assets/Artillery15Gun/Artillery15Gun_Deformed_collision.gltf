@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "generator": "L.A.S.E.R forge_heavy_autocannon.py",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "MSFT_collision_primitives",
+    "MSFT_rigid_bodies"
+  ],
+  "extensions": {
+    "MSFT_collision_primitives": {
+      "colliders": [
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 0
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 1
+          }
+        }
+      ]
+    },
+    "MSFT_rigid_bodies": {
+      "physicsMaterials": [
+        {
+          "staticFriction": 0.5,
+          "dynamicFriction": 0.5,
+          "restitution": 0
+        }
+      ]
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 0,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 0,
+      "name": "Fracture_01"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 1,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 1,
+      "name": "Fracture_02"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Fracture_01",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Fracture_02",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.7800000309944153,
+        -1.024999976158142,
+        -1.649999976158142
+      ],
+      "max": [
+        0.7800000309944153,
+        1.024999976158142,
+        5.360000133514404
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.5600000023841858,
+        -0.4750000238418579,
+        -7.427999973297119
+      ],
+      "max": [
+        0.5600000023841858,
+        0.7250000238418579,
+        6.325809955596924
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 96,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 168,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 264,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 336,
+      "uri": "data:application/octet-stream;base64,Fa5HvzMzg78fhatAFa5HvzMzgz8fhatAFa5HvzMzg78zM9O/Fa5HvzMzgz8zM9O/Fa5HPzMzg78fhatAFa5HPzMzgz8fhatAFa5HPzMzg78zM9O/Fa5HPzMzgz8zM9O/AwABAAUAAwAFAAcABQAEAAYABQAGAAcABgACAAMABgADAAcAAgAAAAEAAgABAAMAAQAAAAQAAQAEAAUABAAAAAIABAACAAYAKVwPvzQz874JbcpAKVwPv5qZOT8JbcpAKVwPvzQz874tsu3AKVwPv5qZOT8tsu3AKVwPPzQz874JbcpAKVwPP5qZOT8JbcpAKVwPPzQz874tsu3AKVwPP5qZOT8tsu3AAwABAAUAAwAFAAcABQAEAAYABQAGAAcABgACAAMABgADAAcAAgAAAAEAAgABAAMAAQAAAAQAAQAEAAUABAAAAAIABAACAAYA"
+    }
+  ]
+}

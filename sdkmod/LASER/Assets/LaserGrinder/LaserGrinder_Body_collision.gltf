@@ -1,0 +1,117 @@
+{
+ "asset": {
+  "generator": "L.A.S.E.R forge_laser_grinder.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Outline"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Outline",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 18,
+   "type": "VEC3",
+   "min": [
+    -0.029070913791656494,
+    -0.09529075026512146,
+    -0.28100284934043884
+   ],
+   "max": [
+    0.5726906657218933,
+    0.10497259348630905,
+    0.1322859674692154
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 96,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 216,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 192,
+   "byteOffset": 216,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 408,
+   "uri": "data:application/octet-stream;base64,ICbuvOcyXr33dQc+ICbuvJZ2MD35dQc+ICbuvN8yXr1ViMu9ICbuvJ12MD1TiMu93rGaPswnw733dQc+3rGaPtz71j35dQc+3rGaPsgnw71WiMu93rGaPt/71j1TiMu925sSP2xzPj1p6Ae+25sSP1FT2rxq6Ae+25sSP2JT2rz4dQc+25sSP2NzPj35dQc+vTHOPjgwqT1q6Ae+vTHOPiFclb1r6Ae+3rGaPgIZfD2a34++3rGaPmk5j7qb34++vTHOPvZyXz2b34++vTHOPvZhwTub34++EQAPABAADwAOABAADgAHABAABwAMABAADAAIABAACAAJABEACAARABAACQANABEADQAPABEADQAGAA8ABgACAA8AAgADAA8AAwAOAA8AAwAHAA4AAwABAAcAAQAFAAcABQALAAcACwAIAAcACAAMAAcACwAKAAkACwAJAAgACgANAAkACgAEAA0ABAAGAA0ABAACAAYABAAAAAIAAAABAAMAAAADAAIAAAAEAAEABAALAAEACwAFAAEABAAKAAsA"
+  }
+ ]
+}

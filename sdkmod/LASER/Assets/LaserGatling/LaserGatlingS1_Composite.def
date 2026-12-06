@@ -1,0 +1,81 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.887",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.887"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "4c1b4681-64f1-36d0-426f-599a10704c84",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "27f10314-65ac-44ab-89ca-e8f300bf1130"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "abdad87f-d02b-4a66-9c71-7fa16e764efb"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "970c6c3c-a8e1-4e0a-be76-5acc73782323"
+      },
+      {
+        "$Key": "BlockSubpartRenderComponent",
+        "$Value": "270d533d-96ee-476e-af5e-510ecf1568c9"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "5f721af6-ecb8-4aaf-a1fc-6b89e2a99bb1"
+      },
+      {
+        "$Key": "AzimuthElevationRotationComponent",
+        "$Value": "e688b2fb-33f8-44e8-bb16-226a1ec0692b"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "27f10314-65ac-44ab-89ca-e8f300bf1130",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "abdad87f-d02b-4a66-9c71-7fa16e764efb",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "970c6c3c-a8e1-4e0a-be76-5acc73782323",
+        "Value": {
+          "Definition": "7ba7c160-73c4-0683-8b4f-d9bf68fdce2d",
+          "Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponent"
+        }
+      },
+      {
+        "Key": "270d533d-96ee-476e-af5e-510ecf1568c9",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.BlockSubpartRenderComponent"
+        }
+      },
+      {
+        "Key": "5f721af6-ecb8-4aaf-a1fc-6b89e2a99bb1",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      },
+      {
+        "Key": "e688b2fb-33f8-44e8-bb16-226a1ec0692b",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AzimuthElevationRotationComponent"
+        }
+      }
+    ]
+  }
+}

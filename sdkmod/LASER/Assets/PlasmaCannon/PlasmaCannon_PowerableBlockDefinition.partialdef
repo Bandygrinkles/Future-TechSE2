@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "3e88044d-7ef0-67db-6557-94840b17b7ae",
+      "UIData": {
+        "Name": "Plasma Cannon (Future Tech)",
+        "Icon": "{G}3a935752-6d4d-3b12-7fea-3a5fc7826550"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 400
+      },
+      "Recipe": "78438592-62b6-da96-e5c7-1c9effc58726",
+      "Density": "8155977c-3da3-bded-9966-61aca110aadd",
+      "BlockKind": "48fa06b5-22ff-348a-2355-f7143fc01806",
+      "DisplaySizeOverride": 2.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

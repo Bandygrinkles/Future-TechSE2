@@ -1,0 +1,19 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.967"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "1d5cb62a-5a96-4a6a-97d1-b869fb82f485",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "bc0dca77-468f-ca46-42aa-bd059e373e59",
+      "AudioEffect": "event:/LASER/RailHit",
+      "ParticleEffectDefinition": "1ed7a954-ae3c-d41e-69c4-84bf234534fa",
+      "ProjectileHitOrientation": "IncidentDirection"
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinition",
+    "PriorityOverride": false
+  }
+}

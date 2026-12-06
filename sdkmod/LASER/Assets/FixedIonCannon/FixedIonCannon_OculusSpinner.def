@@ -1,0 +1,47 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.241"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "e59d6de8-417f-8c8c-abe1-0b2dec32a76f",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "bbb0bc36-271e-45c5-841f-15ce92238980"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "7a1917f7-1208-4217-9cb1-e71513a5857c"
+      },
+      {
+        "$Key": "RigidAnimationComponent",
+        "$Value": "3f606eed-25b6-4d0e-a80c-72f828335537"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "bbb0bc36-271e-45c5-841f-15ce92238980",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "7a1917f7-1208-4217-9cb1-e71513a5857c",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "3f606eed-25b6-4d0e-a80c-72f828335537",
+        "Value": {
+          "Definition": "a40fb86e-762f-3f99-8493-cfe695e02ca1",
+          "Type": "VRage:Keen.VRage.Core.Game.GameSystems.RigidAnimations.InfiniteRotationAnimationComponent"
+        }
+      }
+    ]
+  }
+}

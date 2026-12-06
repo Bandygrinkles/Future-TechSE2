@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "05bda5aa-740a-47d0-ae20-65c1b1e3cf27",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "27520625-4d96-4d8d-feb7-8462fd2b5eff",
+      "UIData": {
+        "Name": "Laser Cannon (Future Tech)",
+        "Icon": "{G}c6caa5c5-faf5-bf58-5dcd-4f6ad381046a"
+      },
+      "Fragility": "30078deb-855f-4b7e-9a70-f4ae1f43711d",
+      "Recipe": "3645de91-de26-02d4-7d35-18f6557cce21",
+      "Density": "b4f441fc-f7db-2ec6-8510-595471b421c0",
+      "BlockKind": "28484a1f-16ea-dce1-7408-50ea0bfa9e31",
+      "ConsumedResource": {
+        "Amount": 250
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

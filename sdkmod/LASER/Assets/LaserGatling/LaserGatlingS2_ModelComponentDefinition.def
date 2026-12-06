@@ -1,0 +1,58 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1442",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1442"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponentDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "a58d163a-ed25-c5f9-a1c5-a7ec2cf2348b",
+    "Model": "{G}7f48cf89-9ee8-16cc-c5d6-9e2dcd5b670a",
+    "Dummies": [
+      {
+        "Key": "521ce1c1-f2b4-41b6-aba7-0f900f73fcd9",
+        "Value": {
+          "Name": "Barrel",
+          "Transform": {
+            "Transform": {
+              "Position": {
+                "X": 0.0,
+                "Y": 0.58,
+                "Z": -0.08
+              },
+              "Orientation": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 1
+              }
+            },
+            "EulerHint": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            }
+          },
+          "Scale": {
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "Type": "6fc9829d-3ee4-4735-b229-e00157f67a42",
+          "SupportingFracture": null,
+          "HighlightSection": null
+        }
+      }
+    ],
+    "SubpartColliderOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "FractureModel": "{G}7f48cf89-9ee8-16cc-c5d6-9e2dcd5b670a",
+    "DamagedModel": null,
+    "BuildProgressModels": [],
+    "DamagedReplacementModels": [],
+    "FractureReplacementModels": []
+  }
+}

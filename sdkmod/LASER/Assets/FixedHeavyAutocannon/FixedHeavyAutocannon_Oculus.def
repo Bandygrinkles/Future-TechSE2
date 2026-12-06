@@ -1,0 +1,70 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.241",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.241"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "95b74c00-ffb0-0c18-19b2-f57ad3b64f72",
+    "TagSlots": [
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "22b13b08-653e-4d00-87dd-dcb0ab20111c"
+      },
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "f3efaf77-00bd-4868-bd82-0ed01ef656cd"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "422a74f5-bdc2-4284-8006-24829d481159"
+      },
+      {
+        "$Key": "BlockSubpartRenderComponent",
+        "$Value": "7e4fdb23-6256-4a00-b6e9-330146ec2e07"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "6665d5a5-fda8-419b-885c-9736f4d25d7f"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "22b13b08-653e-4d00-87dd-dcb0ab20111c",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "f3efaf77-00bd-4868-bd82-0ed01ef656cd",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "422a74f5-bdc2-4284-8006-24829d481159",
+        "Value": {
+          "Definition": "eef7d586-c77b-f986-7735-883a70985166",
+          "Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponent"
+        }
+      },
+      {
+        "Key": "7e4fdb23-6256-4a00-b6e9-330146ec2e07",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.BlockSubpartRenderComponent"
+        }
+      },
+      {
+        "Key": "6665d5a5-fda8-419b-885c-9736f4d25d7f",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+        }
+      }
+    ]
+  }
+}

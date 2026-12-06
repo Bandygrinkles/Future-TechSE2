@@ -1,0 +1,327 @@
+{
+  "asset": {
+    "generator": "L.A.S.E.R forge_plasma_cannon.py",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "MSFT_collision_primitives",
+    "MSFT_rigid_bodies"
+  ],
+  "extensions": {
+    "MSFT_collision_primitives": {
+      "colliders": [
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 0
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 1
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 2
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 3
+          }
+        }
+      ]
+    },
+    "MSFT_rigid_bodies": {
+      "physicsMaterials": [
+        {
+          "staticFriction": 0.5,
+          "dynamicFriction": 0.5,
+          "restitution": 0
+        }
+      ]
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 0,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 0,
+      "name": "Fracture_01"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 1,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 1,
+      "name": "Fracture_02"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 2,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 2,
+      "name": "Fracture_03"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 3,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 3,
+      "name": "Fracture_04"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Fracture_01",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Fracture_02",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "Fracture_03",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5
+        }
+      ]
+    },
+    {
+      "name": "Fracture_04",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 6
+          },
+          "indices": 7
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.7505999803543091,
+        0.0,
+        -0.7505999803543091
+      ],
+      "max": [
+        0.7505999803543091,
+        0.23199999332427979,
+        0.7505999803543091
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.49300000071525574,
+        0.2199999988079071,
+        -0.49300000071525574
+      ],
+      "max": [
+        0.49300000071525574,
+        0.9399999976158142,
+        0.49300000071525574
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.5099999904632568,
+        0.9399999976158142,
+        -0.5099999904632568
+      ],
+      "max": [
+        0.5099999904632568,
+        1.7450000047683716,
+        0.5099999904632568
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.30000001192092896,
+        1.4119999408721924,
+        -0.8519999980926514
+      ],
+      "max": [
+        0.30000001192092896,
+        1.9359999895095825,
+        0.39469999074935913
+      ]
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 96,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 168,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 336,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 432,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 96,
+      "byteOffset": 504,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 72,
+      "byteOffset": 600,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 672,
+      "uri": "data:application/octet-stream;base64,UidAvwAAAABSJ0A/UidAv2iRbT5SJ0A/UidAvwAAAABSJ0C/UidAv2iRbT5SJ0C/UidAPwAAAABSJ0A/UidAP2iRbT5SJ0A/UidAPwAAAABSJ0C/UidAP2iRbT5SJ0C/BgACAAMABgADAAcAAwABAAUAAwAFAAcABQAEAAYABQAGAAcABAAAAAIABAACAAYAAgAAAAEAAgABAAMAAQAAAAQAAQAEAAUAf2r8vq5HYT5/avw+f2r8vtejcD9/avw+f2r8vq5HYT5/avy+f2r8vtejcD9/avy+f2r8Pq5HYT5/avw+f2r8PtejcD9/avw+f2r8Pq5HYT5/avy+f2r8PtejcD9/avy+BgACAAMABgADAAcAAwABAAUAAwAFAAcABQAEAAYABQAGAAcABAAAAAIABAACAAYAAgAAAAEAAgABAAMAAQAAAAQAAQAEAAUAXI8Cv9ejcD9cjwI/XI8Cvylc3z9cjwI/XI8Cv9ejcD9cjwK/XI8Cvylc3z9cjwK/XI8CP9ejcD9cjwI/XI8CPylc3z9cjwI/XI8CP9ejcD9cjwK/XI8CPylc3z9cjwK/BgACAAMABgADAAcAAwABAAUAAwAFAAcABQAEAAYABQAGAAcABAAAAAIABAACAAYAAgAAAAEAAgABAAMAAQAAAAQAAQAEAAUAmpmZvmq8tD8eFso+mpmZvtnO9z8eFso+mpmZvmq8tD+sHFq/mpmZvtnO9z+sHFq/mpmZPmq8tD8eFso+mpmZPtnO9z8eFso+mpmZPmq8tD+sHFq/mpmZPtnO9z+sHFq/AQADAAIAAQACAAAAAgAGAAQAAgAEAAAABAAFAAEABAABAAAABQAHAAMABQADAAEAAwAHAAYAAwAGAAIABgAHAAUABgAFAAQA"
+    }
+  ]
+}

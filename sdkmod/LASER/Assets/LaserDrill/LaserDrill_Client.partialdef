@@ -1,0 +1,139 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3005",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3005"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b3ac7329-0b4b-4cb3-834f-716299e93407",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "80bd6115-37f4-2f7d-f371-8aa65f764ba0",
+      "_entity": {
+        "Definition": "2ffd76d5-8842-bc9d-0165-a8eebb6e14d8",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+            "5151e5fe-b622-40c5-b803-a4da31dea311",
+            "94c96e33-a11e-47ac-8ef0-37bd6e086983",
+            "27680c0e-4e33-4aab-8f2d-d24829e20b32",
+            "bd976f34-697f-41b6-9f6f-19e4bf42b65b",
+            "49fc1b8d-3b3c-4467-a50f-7cb605f36f43",
+            "438c330a-9ba8-42ae-b740-347d8ed4a017",
+            "512b8b46-d9c1-43ca-b7e1-322cf7a6ae16",
+            "32c4a5db-4009-4057-9504-20ce7f67b6cc",
+            "1693e3c3-32f0-4720-89db-b71b0a989a89",
+            "a7fc998a-684d-494a-8a75-f1b04dfe11f9",
+            "85191662-140a-42e5-9730-897bc808b284",
+            "81b27ff9-97c2-4b66-be51-6970992ac056",
+            "a7998c81-3de9-4c17-ad28-9a30cf873506",
+            "8a9f4258-6012-4fab-9c25-f7c0adfbaa0b",
+            "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+            "50ad874d-327a-4a35-8d6c-a7837fc143e5",
+            "14d57ccc-5d42-47de-8318-84454cfc5e62",
+            "81651738-6f12-4f7e-9150-8e0041e1cafe",
+            "c48d2809-c5fd-4777-a8e4-62fd11d0c17b"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 1,
+              "Value": {
+                "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                "Children": {
+                  "$DeltaEncoded": true,
+                  "Keys": [
+                    "92afe158-9f26-407d-960e-c8ad4f57e569",
+                    "af702910-1dfb-38e6-f7f2-4d140cf98346"
+                  ],
+                  "Changed": [
+                    {
+                      "Kind": "Update",
+                      "Index": 0,
+                      "Value": {
+                        "$ObjectId": 0,
+                        "Definition": "6fb3ab6c-7760-a3b9-8bd2-4743d525faeb"
+                      }
+                    },
+                    {
+                      "Kind": "Insert",
+                      "Index": 1,
+                      "Value": {
+                        "$ObjectId": 1,
+                        "Definition": "4e3f68ab-9cfb-ff05-98fb-7098c5b20130",
+                        "ObjectBuilders": [
+                          {
+                            "Key": "835f1a38-13a8-4e2a-89c0-898b62990300",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                              "Children": []
+                            }
+                          },
+                          {
+                            "Key": "b1af868e-de42-4f68-b3a7-102c5b920496",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+                              "TransformWithEulerHint": {
+                                "Transform": {
+                                  "Position": {
+                                    "X": 1.132,
+                                    "Y": 0.0010144813,
+                                    "Z": 0.017166948
+                                  },
+                                  "Orientation": {
+                                    "X": 0,
+                                    "Y": 0,
+                                    "Z": 0,
+                                    "W": 1
+                                  }
+                                },
+                                "EulerHint": {
+                                  "X": 0,
+                                  "Y": 0,
+                                  "Z": 0
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "Key": "b7cb1bf6-e5c2-4bc2-b8e9-3159eb0e25b7",
+                            "Value": null
+                          },
+                          {
+                            "Key": "c4f959c7-f866-4bb0-a047-e51119f9f125",
+                            "Value": null
+                          },
+                          {
+                            "Key": "1cb10545-d077-40e4-ad24-9fe67d29dc44",
+                            "Value": null
+                          },
+                          {
+                            "Key": "28712f10-c61c-4334-a1e5-97b20b81351e",
+                            "Value": null
+                          },
+                          {
+                            "Key": "ef4b3532-e272-47dd-8d6e-2be48bcbbdfd",
+                            "Value": null
+                          }
+                        ],
+                        "DebugName": "Oculus"
+                      }
+                    }
+                  ],
+                  "Removed": []
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2312",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2312"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.SimulatedProjectileDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "610011ce-ade0-e37c-cdab-5077ba32148b",
+    "AmmoIcon": "{G}41bd3d9e-f614-4bc5-9a42-f239c45032a3",
+    "AmmoHighlightIcon": "{G}2ae6b95c-8ddc-4738-a4dd-2921d3ce3daa",
+    "Range": 1500,
+    "DamageTypeToDamage": {
+      "a28e367b-9919-4601-99f6-d333fcbdb0ba": 1,
+      "086749bf-91d2-4089-b62e-71764eb54fc2": 10,
+      "9fc2643b-1e26-4aa6-957d-e72b7292d505": 50,
+      "798fe06a-94c8-4b50-9732-c7e957941646": 10,
+      "b10eb750-79e5-4393-84d7-55a535184fa2": 10,
+      "235c92de-c788-46f2-aab0-972b2e305115": 1000.0
+    },
+    "MaximumVoxelHardnessAffected": 10,
+    "Integrity": 0,
+    "DefaultDecal": null,
+    "DeformationCoefficient": 100,
+    "AreaEffectsRadius": 2,
+    "Visuals": null,
+    "GunshotStimulusIntensityMultiplier": 1,
+    "GunshotStimulusRadiusMultiplier": 1,
+    "ImpactStimulusIntensityMultiplier": 1,
+    "ImpactStimulusRadiusMultiplier": 1,
+    "Velocity": 150,
+    "Mass": 60.0,
+    "ProjectilePrefab": "ddca944e-19f4-d2ce-58fb-c83ccb95be94",
+    "IsAffectedByBulletDrop": true,
+    "ExplosionDefinition": "16c567f3-dcbb-02b3-4407-88e4fe423f75",
+    "ExplosionCullingDistance": 0,
+    "EntityFilterDistanceMax": 1
+  }
+}

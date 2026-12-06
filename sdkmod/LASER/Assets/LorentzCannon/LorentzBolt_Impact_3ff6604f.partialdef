@@ -1,0 +1,19 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.960"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c238629b-6a34-40c0-9706-b08a2fd6628e",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "fd50ff0c-237f-c02d-3a5c-a85953a38f2c",
+      "AudioEffect": "event:/LASER/LorentzHit",
+      "ParticleEffectDefinition": "c0d12c73-335b-2299-b04d-91080791f239",
+      "ProjectileHitOrientation": "IncidentDirection"
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinition",
+    "PriorityOverride": false
+  }
+}

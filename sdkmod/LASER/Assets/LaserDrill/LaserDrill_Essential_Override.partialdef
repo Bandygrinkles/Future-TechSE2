@@ -1,0 +1,23 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1578",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1578"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d0ed6c94-7146-4d25-94ff-d12b5745c1de",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "EssentialItems": {
+        "$DeltaEncoded": true,
+        "Removed": [],
+        "Added": [
+          "dd8738ac-7415-4353-11ef-657cf032c622"
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Game.DefaultDefinitions.InventoryConfiguration",
+    "PriorityOverride": false
+  }
+}

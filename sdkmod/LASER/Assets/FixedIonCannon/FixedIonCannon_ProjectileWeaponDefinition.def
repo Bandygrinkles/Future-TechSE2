@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1976",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1976"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "406169be-aeec-6b6b-de9d-6fb9892cfe40",
+    "RoundsPerMinute": 1000000000.0,
+    "VisualsPerRound": 1,
+    "MaxAngleDeviation": 0,
+    "MaxAngleDeviationTime": 10000000,
+    "DeviationResetTime": 2500000,
+    "BarrelDummyType": "6fc9829d-3ee4-4735-b229-e00157f67a42",
+    "Recoil": 0,
+    "ReloadTime": 20000000,
+    "AmmoTypes": [
+      {
+        "Key": "31f35d2c-443b-821a-d449-555b1b3afecc",
+        "Value": "10016266-282a-7ae6-3d70-528e43c68885"
+      }
+    ],
+    "MaxCapacity": 1,
+    "AllowPartialReload": true,
+    "BarrelLength": 0,
+    "FilterGrid": false
+  }
+}

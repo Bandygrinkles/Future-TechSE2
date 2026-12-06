@@ -1,0 +1,98 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "66c9db0b-04cf-60cf-9e88-70355ea86637",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": true,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": true,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Pg6HslW9qLp3mWWyGlqVGA=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "o3dL8AGMx17/uohDuUgvzA==",
+            "FileName": "LaserDrill_Barrel.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(7>=4).",
+            "Description": "Model of size 0.405m has too many materials, lod 0 has 7 materials, but should not exceed 4.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(7>=4).",
+            "Description": "Model of size 0.405m has too many mesh parts, lod 0 has 7 mesh parts, but should not exceed 4. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(6>=3).",
+            "Description": "Model of size 0.405m has too many materials, lod 1 has 6 materials, but should not exceed 3.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(6>=3).",
+            "Description": "Model of size 0.405m has too many mesh parts, lod 1 has 6 mesh parts, but should not exceed 3. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "277e93ce-3ec4-b6a0-1e7c-01104ef783e7",
+            "Hash": "DXPQ/CaZ6yvwshEeygDiSg=="
+          },
+          {
+            "Guid": "5ad4d73d-6a15-4992-5ce1-25d482bba950",
+            "Hash": "Omjm0G7KKmM1iW91/GaqxQ=="
+          },
+          {
+            "Guid": "a1dce19e-544c-a17c-073f-9febca9053e8",
+            "Hash": "ne0GotQnc49ANa3ApaKzog=="
+          },
+          {
+            "Guid": "e7aea489-6e1e-381e-7fa0-30f8de4d4a1f",
+            "Hash": "AVdMuZ3G7LE83Jyd2S3NHw=="
+          }
+        ],
+        "AssetHash": "Pg6HslW9qLp3mWWyGlqVGA==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

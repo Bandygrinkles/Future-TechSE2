@@ -1,0 +1,99 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "fc643d55-ec26-732d-a552-b359cda6bd97",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "nvmofqmrOz2aK27a+hz40w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "ZuxPj7FGKL2QZMpKWL8WTQ==",
+            "FileName": "FixedHeavyAutocannon_Eye.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(2>=1).",
+            "Description": "Model of size 0.54629993m has too many materials, lod 4 has 2 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(2>=1).",
+            "Description": "Model of size 0.54629993m has too many mesh parts, lod 4 has 2 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model does not have correct number of LODs",
+            "Description": "The model geometry should have exactly 4 LODs, currently has 5. Surface area: 1.5486212, Triangles: 21252, Fractured: False",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "1cbc18c5-3f2c-9fcb-982a-eaad1fc8c4d0",
+            "Hash": "5eOkU4nNMSt3qllYcmrZrQ=="
+          },
+          {
+            "Guid": "5dfca91c-670c-3dcb-449f-a660f3bb1260",
+            "Hash": "vs1cH6oXBktIGQdhh/1MgQ=="
+          },
+          {
+            "Guid": "6596457d-dd7a-f272-88f0-436a9b78e663",
+            "Hash": "ZoITyqtJUYIOQXY+gOrN6w=="
+          },
+          {
+            "Guid": "671a1193-3f1b-124a-48b6-612769bbc4f0",
+            "Hash": "T0ARQPtbx422UvCoDy7BdQ=="
+          },
+          {
+            "Guid": "a4a17eb1-9840-6f4a-c54d-bc1b7aea2e36",
+            "Hash": "VZJ1OWgrEE4l8NpghgzT2w=="
+          },
+          {
+            "Guid": "e20a70ba-a435-7ee5-522b-7182398f9d70",
+            "Hash": "fRPh6J/gBFK7bMQ53kWHAw=="
+          }
+        ],
+        "AssetHash": "nvmofqmrOz2aK27a+hz40w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2097",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2097"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.Effects.IntegrityToolEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "cef0f0ed-76e9-03c1-bfb5-caed31ca87d3",
+    "OnActivationParticleEffect": {
+      "ParticleEffect": "b88626e7-256e-73cd-35af-e86bacb281ee",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionParticleEffect": {
+      "ParticleEffect": "b1a5d07f-db3c-3e9f-bd36-624e7cc63a14",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionConstructionParticleEffect": {
+      "ParticleEffect": "b1a5d07f-db3c-3e9f-bd36-624e7cc63a14",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionContactPointParticleEffect": {
+      "ParticleEffect": null,
+      "Dummy": null,
+      "Scale": 0
+    },
+    "Barrel": null,
+    "EnableEffectArray": false,
+    "NumEffectsHorizontally": 1,
+    "NumEffectsVertically": 1,
+    "EffectArrayWidth": 0,
+    "EffectArrayHeight": 0,
+    "DistanceScale": 0,
+    "OnUseAudio": "event:/LASER/IonBeam",
+    "OnOffParameterName": "End",
+    "OnParameterValue": 0,
+    "OffParameterValue": 1,
+    "StartAudioOnActive": false,
+    "ForceRestartOnIntegrityChange": false,
+    "NoGround": "NoContact",
+    "VoxelMaterial": "Voxel",
+    "GridMaterial": "GridPhysicsMaterial",
+    "UseV2Audio": true,
+    "NoContactAudio": "event:/LASER/IonBeam",
+    "NoContactStartAudio": null,
+    "NoContactEndAudio": null,
+    "ContactAudio": "event:/LASER/LaserGrind",
+    "ContactStartAudio": null,
+    "ContactEndAudio": null,
+    "OnDamagingEntityParticleEffect": {
+      "ParticleEffect": "d967cff4-1218-8c16-3355-224a98e6dfb7",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "CharacterMaterial": "Character",
+    "NoContactStartFromContactAudio": null
+  }
+}

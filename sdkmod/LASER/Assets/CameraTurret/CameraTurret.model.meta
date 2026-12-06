@@ -1,0 +1,84 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "ab2e41af-23fb-d1a5-ff7c-852f9e53d121",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "Csns4Pch9Sucw1zPAov45A=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "NX64bstNHt2WtVSfQH5ueA==",
+            "FileName": "CameraTurret.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(5>=4).",
+            "Description": "Model of size 0.3m has too many materials, lod 0 has 5 materials, but should not exceed 4.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(5>=4).",
+            "Description": "Model of size 0.3m has too many mesh parts, lod 0 has 5 mesh parts, but should not exceed 4. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "691019a4-f06d-3e74-f8a4-0426ef0fb44d",
+            "Hash": "jzULU4Q5uGm6k8g8Mdmr3w=="
+          },
+          {
+            "Guid": "c832089d-ada9-8fb7-4f7b-5d0c66652385",
+            "Hash": "kkPf2//5T2iDnTATAaqgdw=="
+          },
+          {
+            "Guid": "d2733dc1-39b7-30a3-668a-ea34d47fd734",
+            "Hash": "nAOI8Aj6GhKRgBQM8ArhGQ=="
+          },
+          {
+            "Guid": "d68666a1-50a0-bb9e-d644-ce9273662ecc",
+            "Hash": "QWh78QR3BKVKaYJcQmJWrw=="
+          }
+        ],
+        "AssetHash": "Csns4Pch9Sucw1zPAov45A==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

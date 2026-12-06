@@ -1,0 +1,984 @@
+{
+ "drill": {
+  "clips": {
+   "FPV_LaserDrill": {
+    "length": 2.0,
+    "frames": 60,
+    "replaces": "FPV_Drill",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.506,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 2.8,
+     "tip_down_deg": 8.0,
+     "tip_from_camera": [
+      0.048,
+      0.984,
+      -0.138
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Equip": {
+    "length": 0.8333,
+    "frames": 25,
+    "replaces": "FPV_Drill_Equip",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.968,
+    "move_cut": 0.4,
+    "barrel": {
+     "yaw": -8.35,
+     "pitch": -25.34,
+     "tip_right_deg": 7.3,
+     "tip_down_deg": 45.9,
+     "tip_from_camera": [
+      0.118,
+      0.916,
+      -0.945
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_UnEquip": {
+    "length": 0.5333,
+    "frames": 16,
+    "replaces": "FPV_Drill_UnEquip",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.97,
+    "move_cut": 0.9,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 2.8,
+     "tip_down_deg": 8.0,
+     "tip_from_camera": [
+      0.048,
+      0.984,
+      -0.138
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Sprint": {
+    "length": 3.0,
+    "frames": 90,
+    "replaces": "FPV_Drill_Sprint",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.642,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 3.2,
+     "tip_down_deg": 7.3,
+     "tip_from_camera": [
+      0.059,
+      1.053,
+      -0.134
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Sprint_Stop": {
+    "length": 0.6667,
+    "frames": 20,
+    "replaces": "FPV_Drill_Sprint_Stop",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.719,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 3.9,
+     "tip_down_deg": 7.4,
+     "tip_from_camera": [
+      0.072,
+      1.054,
+      -0.138
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Jump": {
+    "length": 0.8333,
+    "frames": 25,
+    "replaces": "FPV_Drill_Jump",
+    "events": [
+     {
+      "Time": 0,
+      "EventName": "Jump"
+     }
+    ],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.509,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 2.8,
+     "tip_down_deg": 8.0,
+     "tip_from_camera": [
+      0.048,
+      0.984,
+      -0.138
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Landing": {
+    "length": 1.1333,
+    "frames": 34,
+    "replaces": "FPV_Drill_Landing",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.617,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.04,
+     "pitch": 14.29,
+     "tip_right_deg": 2.8,
+     "tip_down_deg": 8.0,
+     "tip_from_camera": [
+      0.048,
+      0.984,
+      -0.138
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Falling": {
+    "length": 1.0333,
+    "frames": 31,
+    "replaces": "FPV_Drill_Falling",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.474,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.62,
+     "pitch": 22.81,
+     "tip_right_deg": -6.6,
+     "tip_down_deg": -6.7,
+     "tip_from_camera": [
+      -0.145,
+      1.257,
+      0.148
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_HardLanding": {
+    "length": 1.1333,
+    "frames": 34,
+    "replaces": "FPV_Drill_HardLanding",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.617,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -11.62,
+     "pitch": 22.81,
+     "tip_right_deg": 3.0,
+     "tip_down_deg": -0.8,
+     "tip_from_camera": [
+      0.048,
+      0.928,
+      0.014
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Contact": {
+    "length": 4.5333,
+    "frames": 136,
+    "replaces": "FPV_Drill_Contact",
+    "events": [
+     {
+      "Time": 0,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.23,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.36,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.5,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.7,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.83,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.06,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.33,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.47,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.6,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.73,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.96,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.16,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.3,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.43,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.56,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.76,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.86,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 3.13,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 3.26,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 3.46,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 3.63,
+      "EventName": "DrillingInContact"
+     }
+    ],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.473,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -2.15,
+     "pitch": 3.29,
+     "tip_right_deg": 11.8,
+     "tip_down_deg": 19.4,
+     "tip_from_camera": [
+      0.194,
+      0.926,
+      -0.325
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Contactless": {
+    "length": 1.1667,
+    "frames": 35,
+    "replaces": "FPV_Drill_Contactless",
+    "events": [
+     {
+      "Time": 0,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.133,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.267,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.6,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.7,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.8,
+      "EventName": "DrillingInContact"
+     }
+    ],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.473,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -2.15,
+     "pitch": 3.29,
+     "tip_right_deg": 11.8,
+     "tip_down_deg": 19.4,
+     "tip_from_camera": [
+      0.194,
+      0.926,
+      -0.325
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "FPV_LaserDrill_Place": {
+    "length": 0.9333,
+    "frames": 28,
+    "replaces": "FPV_Drill_place",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.473,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -2.15,
+     "pitch": 3.29,
+     "tip_right_deg": 11.8,
+     "tip_down_deg": 19.4,
+     "tip_from_camera": [
+      0.194,
+      0.926,
+      -0.325
+     ],
+     "in_game_turned": {
+      "Chest_M": 0.0,
+      "Head1_M": 0.0
+     }
+    }
+   },
+   "LaserDrill_Idle": {
+    "length": 6.0,
+    "frames": 180,
+    "replaces": "Idle_Drill",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.9,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.11,
+     "pitch": 6.46
+    }
+   },
+   "LaserDrill_Aim": {
+    "length": 2.5667,
+    "frames": 77,
+    "replaces": "Drilling",
+    "events": [
+     {
+      "Time": 0,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.133,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.267,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.4,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.533,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.667,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.8,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 0.933,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.067,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.2,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.333,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.467,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.6,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.733,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 1.867,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.167,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.3,
+      "EventName": "DrillingInContact"
+     },
+     {
+      "Time": 2.433,
+      "EventName": ""
+     },
+     {
+      "Time": 2.567,
+      "EventName": "DrillingInContact"
+     }
+    ],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 75,
+    "stretch": 0.889,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.01,
+     "pitch": 6.12,
+     "on_probe_line": 0.0
+    }
+   },
+   "LaserDrill_Aim_Quiet": {
+    "length": 1.0,
+    "frames": 30,
+    "replaces": "Drill_contactless",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.889,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.01,
+     "pitch": 6.12,
+     "on_probe_line": 1.0,
+     "probe_miss_m": 0.0
+    }
+   },
+   "LaserDrill_Aim_Up": {
+    "length": 2.5667,
+    "frames": 77,
+    "replaces": "Drilling_Up",
+    "events": [],
+    "reference": "ExternalFirstKeyframe",
+    "reference_source": "{G}d6bc1fe7-475b-4ea0-bfd3-ac8200d0e5e2",
+    "bones": 76,
+    "stretch": 0.969,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.22,
+     "pitch": 86.12,
+     "on_probe_line": 1.0,
+     "probe_miss_m": 0.0
+    }
+   },
+   "LaserDrill_Aim_Down": {
+    "length": 2.5667,
+    "frames": 77,
+    "replaces": "Drilling_Down",
+    "events": [],
+    "reference": "ExternalFirstKeyframe",
+    "reference_source": "{G}d6bc1fe7-475b-4ea0-bfd3-ac8200d0e5e2",
+    "bones": 76,
+    "stretch": 0.858,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.14,
+     "pitch": -83.88,
+     "on_probe_line": 1.0,
+     "probe_miss_m": 0.0
+    }
+   }
+  },
+  "also": {
+   "LaserDrill_Aim_Quiet": [
+    "Drill_Place",
+    "Drill_Place_Jetpack"
+   ],
+   "LaserDrill_Aim_Up": [
+    "Drill_contactless_Up",
+    "Drill_Place_Up"
+   ],
+   "LaserDrill_Aim_Down": [
+    "Drill_contactless_Down",
+    "Drill_Place_Down"
+   ]
+  },
+  "probe": {
+   "start": [
+    0.2021,
+    -0.7073,
+    0.2581
+   ],
+   "back": 0.9,
+   "turn": [
+    -0.00026,
+    0.10676
+   ]
+  },
+  "converge": 6.0,
+  "carry": {
+   "aim": false
+  },
+  "fire": {
+   "pivot": "eye"
+  }
+ },
+ "grinder": {
+  "clips": {
+   "FPV_LaserGrinder": {
+    "length": 2.0,
+    "frames": 60,
+    "replaces": "FPV_Grinder",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 77,
+    "stretch": 0.646,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.57,
+     "pitch": 29.4,
+     "tip_right_deg": -2.4,
+     "tip_down_deg": 6.0,
+     "tip_from_camera": [
+      -0.025,
+      0.597,
+      -0.063
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Run_F": {
+    "length": 3.3333,
+    "frames": 100,
+    "replaces": "FPV_Grinder_Run_F",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.668,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -28.95,
+     "pitch": 30.0,
+     "tip_right_deg": -1.5,
+     "tip_down_deg": 5.3,
+     "tip_from_camera": [
+      -0.015,
+      0.597,
+      -0.055
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Walk_F": {
+    "length": 3.6667,
+    "frames": 110,
+    "replaces": "FPV_Grinder_Walk_F",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.652,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.47,
+     "pitch": 29.96,
+     "tip_right_deg": -2.1,
+     "tip_down_deg": 5.3,
+     "tip_from_camera": [
+      -0.022,
+      0.594,
+      -0.055
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Equip": {
+    "length": 0.5333,
+    "frames": 16,
+    "replaces": "FPV_Grinder_Equip",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.97,
+    "move_cut": 0.8,
+    "barrel": {
+     "yaw": -33.48,
+     "pitch": -56.13,
+     "tip_right_deg": 8.2,
+     "tip_down_deg": 77.9,
+     "tip_from_camera": [
+      0.046,
+      0.321,
+      -1.498
+     ],
+     "in_game_turned": {
+      "Head1_M": 4.17,
+      "Scapula_R": 4.17,
+      "Scapula_L": 4.17
+     }
+    }
+   },
+   "FPV_LaserGrinder_UnEquip": {
+    "length": 0.5333,
+    "frames": 16,
+    "replaces": "FPV_Grinder_UnEquip",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.97,
+    "move_cut": 0.8,
+    "barrel": {
+     "yaw": -29.59,
+     "pitch": 29.41,
+     "tip_right_deg": -5.8,
+     "tip_down_deg": 3.4,
+     "tip_from_camera": [
+      -0.066,
+      0.653,
+      -0.039
+     ],
+     "in_game_turned": {
+      "Head1_M": 34.79,
+      "Scapula_R": 34.79,
+      "Scapula_L": 34.79
+     }
+    }
+   },
+   "FPV_LaserGrinder_Sprint": {
+    "length": 2.5,
+    "frames": 75,
+    "replaces": "FPV_Grinder_Sprint",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.662,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.28,
+     "pitch": 31.52,
+     "tip_right_deg": -3.2,
+     "tip_down_deg": 3.4,
+     "tip_from_camera": [
+      -0.032,
+      0.57,
+      -0.034
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Sprint_Stop": {
+    "length": 0.8667,
+    "frames": 26,
+    "replaces": "FPV_Grinder_Sprint_Stop",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.649,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.59,
+     "pitch": 29.41,
+     "tip_right_deg": -2.4,
+     "tip_down_deg": 6.0,
+     "tip_from_camera": [
+      -0.025,
+      0.597,
+      -0.063
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Jump": {
+    "length": 0.8333,
+    "frames": 25,
+    "replaces": "FPV_Grinder_Jump",
+    "events": [
+     {
+      "Time": 0,
+      "EventName": "Jump"
+     }
+    ],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.646,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.59,
+     "pitch": 29.41,
+     "tip_right_deg": -2.4,
+     "tip_down_deg": 6.0,
+     "tip_from_camera": [
+      -0.025,
+      0.597,
+      -0.063
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Landing": {
+    "length": 0.8333,
+    "frames": 25,
+    "replaces": "FPV_Grinder_Landing",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.655,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -29.59,
+     "pitch": 29.41,
+     "tip_right_deg": -2.4,
+     "tip_down_deg": 6.0,
+     "tip_from_camera": [
+      -0.025,
+      0.597,
+      -0.063
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Active": {
+    "length": 2.0,
+    "frames": 60,
+    "replaces": "FPV_Grinder_Active",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.355,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -1.51,
+     "pitch": 2.35,
+     "tip_right_deg": 13.7,
+     "tip_down_deg": 23.1,
+     "tip_from_camera": [
+      0.145,
+      0.593,
+      -0.254
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "FPV_LaserGrinder_Grinding": {
+    "length": 3.3333,
+    "frames": 100,
+    "replaces": "FPV_Grinding",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.355,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -1.51,
+     "pitch": 2.35,
+     "tip_right_deg": 13.7,
+     "tip_down_deg": 23.1,
+     "tip_from_camera": [
+      0.145,
+      0.593,
+      -0.254
+     ],
+     "in_game_turned": {
+      "Head1_M": 37.9,
+      "Scapula_R": 37.9,
+      "Scapula_L": 37.9
+     }
+    }
+   },
+   "LaserGrinder_Idle": {
+    "length": 2.0,
+    "frames": 60,
+    "replaces": "A_Austro_Idle_Grinder",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.751,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -0.74,
+     "pitch": 4.64
+    }
+   },
+   "LaserGrinder_Grinding": {
+    "length": 2.0,
+    "frames": 60,
+    "replaces": "A_Austro_Grinding",
+    "events": [],
+    "reference": "FirstKeyframe",
+    "reference_source": null,
+    "bones": 76,
+    "stretch": 0.836,
+    "move_cut": 0.0,
+    "barrel": {
+     "yaw": -1.11,
+     "pitch": 4.55,
+     "on_probe_line": 0.0
+    }
+   }
+  },
+  "also": {},
+  "probe": null,
+  "converge": 6.0,
+  "carry": {
+   "aim": false
+  },
+  "fire": {
+   "at": [
+    13.5,
+    20.5,
+    0.66
+   ],
+   "spin": -30.0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "50164509-5ab2-0b07-88f4-58dee9fe4f7c",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "tZYXJaoiZsaAxM/WLU4w3g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "a6AfMobaGAlZm5gQi1iajg==",
+            "FileName": "BellPlasmaRailgun_S2.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(9>=8).",
+            "Description": "Model of size 1.7347001m has too many materials, lod 0 has 9 materials, but should not exceed 8.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(9>=8).",
+            "Description": "Model of size 1.7347001m has too many mesh parts, lod 0 has 9 mesh parts, but should not exceed 8. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "099b766c-c870-3398-0fa3-825cc547079f",
+            "Hash": "D2p6jDlzZXvhkBD1V8vRvA=="
+          },
+          {
+            "Guid": "0c3af3f7-553f-2ff6-5d13-d817d2dda040",
+            "Hash": "KusB3DQ92a6s+9c93gRrJg=="
+          },
+          {
+            "Guid": "12351f47-dcc3-1ccf-c340-03832a79a21f",
+            "Hash": "cKSrg1biKjHCvi/9sOyb8A=="
+          },
+          {
+            "Guid": "807d1b70-79fb-20d6-4e6e-564a33a3a5ee",
+            "Hash": "joMBsnvXPuQcUmzvJQbnAg=="
+          }
+        ],
+        "AssetHash": "tZYXJaoiZsaAxM/WLU4w3g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

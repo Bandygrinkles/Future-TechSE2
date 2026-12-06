@@ -1,0 +1,62 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.4",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.4"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.Effects.IntegrityToolEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "34370dc9-68ea-4631-53a1-f14e1c68c311",
+    "OnActivationParticleEffect": {
+      "ParticleEffect": "ccd256ea-a0c3-6294-843f-75bb3b6b4bac",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionParticleEffect": {
+      "ParticleEffect": "07153f4f-d1ac-9c45-f1f8-49661924e4d8",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionConstructionParticleEffect": {
+      "ParticleEffect": "07153f4f-d1ac-9c45-f1f8-49661924e4d8",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "OnPrimaryActionContactPointParticleEffect": {
+      "ParticleEffect": null,
+      "Dummy": null,
+      "Scale": 0
+    },
+    "Barrel": null,
+    "EnableEffectArray": false,
+    "NumEffectsHorizontally": 1,
+    "NumEffectsVertically": 1,
+    "EffectArrayWidth": 0,
+    "EffectArrayHeight": 0,
+    "DistanceScale": 0,
+    "OnUseAudio": "event:/LASER/IonBeam",
+    "OnOffParameterName": "End",
+    "OnParameterValue": 0,
+    "OffParameterValue": 1,
+    "StartAudioOnActive": false,
+    "ForceRestartOnIntegrityChange": false,
+    "NoGround": "NoContact",
+    "VoxelMaterial": "Voxel",
+    "GridMaterial": "GridPhysicsMaterial",
+    "UseV2Audio": true,
+    "NoContactAudio": "event:/LASER/IonBeam",
+    "NoContactStartAudio": null,
+    "NoContactStartFromContactAudio": null,
+    "NoContactEndAudio": null,
+    "ContactAudio": "event:/LASER/LaserGrind",
+    "ContactStartAudio": null,
+    "ContactEndAudio": null,
+    "OnDamagingEntityParticleEffect": {
+      "ParticleEffect": "31807aaa-dd18-6d13-d814-2879e7e90109",
+      "Dummy": "0cdc5a5e-8d33-4f57-b7b3-010102591463",
+      "Scale": 1
+    },
+    "CharacterMaterial": "Character",
+    "Blade": null
+  }
+}

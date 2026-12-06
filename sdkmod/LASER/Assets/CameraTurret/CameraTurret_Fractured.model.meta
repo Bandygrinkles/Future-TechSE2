@@ -1,0 +1,84 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "d878983b-db84-935f-43ca-c76b47d06088",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": false,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": false,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": true,
+            "UnlockFracturesLimits": true,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "1uUpDGyBggaZEROi6tm05w=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "zO0cqxEYIruWs+cLaRnzrQ==",
+            "FileName": "CameraTurret_Fractured.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Fractured model contains too many colliders",
+            "Description": "The model contains 2 fracture colliders which is above the limit of 1 for a block of size {X:0.30 Y:0.33 Z:0.30}",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model contains too many fractures",
+            "Description": "The model contains 2 fractures which is above the limit of 1 for a block of size {X:0.30 Y:0.33 Z:0.30}",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "0ce4ac94-c4c7-984e-56bf-9b2d8f31de8c",
+            "Hash": "WT/59+EY8wwdRmmfSAd64Q=="
+          },
+          {
+            "Guid": "6b0505fb-b6b4-ff5c-be8b-1b149e7ad505",
+            "Hash": "r4fbPLYrLimlRny/ZDsmGQ=="
+          },
+          {
+            "Guid": "e221cca3-dd24-d8e4-640e-471a0331e2c4",
+            "Hash": "c/ga3CfNeYut0gy0EC0/lA=="
+          },
+          {
+            "Guid": "fa27a7a5-6c59-2ea5-994e-15adb2e27677",
+            "Hash": "MYgGtopYzXn6AKOre3SJyw=="
+          }
+        ],
+        "AssetHash": "1uUpDGyBggaZEROi6tm05w==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

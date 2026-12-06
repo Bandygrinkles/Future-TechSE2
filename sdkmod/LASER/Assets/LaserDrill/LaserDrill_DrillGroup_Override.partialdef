@@ -1,0 +1,34 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "47d08ec0-bf78-4ca4-8ed8-83a49839f612",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "Tools": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "91e5d7a4-ea26-6680-1c7a-ce56c0fa90aa",
+          "0c0da26e-1355-41df-b54c-8a17d0fb1eee",
+          "be7541e1-3080-4eac-9861-46cb577a550b",
+          "db3eb941-d1ef-47dd-bd4b-89f1a37deeb9",
+          "22356fe7-5bb7-4a9a-babd-104aefd352e4"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": "d72f87c3-a826-0db5-0ef1-d85aee20771d"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.MultiToolTileDefinition",
+    "PriorityOverride": false
+  }
+}

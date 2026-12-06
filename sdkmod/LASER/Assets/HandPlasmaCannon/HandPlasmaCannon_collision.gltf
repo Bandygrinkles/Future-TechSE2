@@ -1,0 +1,117 @@
+{
+ "asset": {
+  "generator": "L.A.S.E.R forge_hand_cannon.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Outline"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Outline",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 31,
+   "type": "VEC3",
+   "min": [
+    -0.9244999885559082,
+    -0.10500003397464752,
+    -0.31468436121940613
+   ],
+   "max": [
+    0.6413999795913696,
+    0.10500004887580872,
+    0.06793928146362305
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 174,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 372,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 348,
+   "byteOffset": 372,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 720,
+   "uri": "data:application/octet-stream;base64,DGJqv3hQur1IBAG+C2Jqv3hQur1lLJO+DGJqv4pQuj1IBAG+C2Jqv4pQuj1lLJO+SDUjvzgK172u9Xa9RzUjvzgK171PHqG+kr/dPkIK171/9Xa9lL/dPkIK171KHqG+SDUjv0QK1z2u9Xa9RzUjv0QK1z1PHqG+kr/dPjoK1z1/9Xa9lL/dPjoK1z1KHqG+AdlvvZCnyL3AI4s9/dhvvZKnyD3AI4s9nMQgPwAAAACIhZq+nMQgP6uthj1Ak4y+nMQgP8l2vj2rz1W+nMQgP6uthj3VeBK+nMQgPwwYUiONKO29nMQgP6uthr3VeBK+nMQgP8l2vr2rz1W+nMQgP6uthr1Ak4y+CKxsvwAAAABQ/Ji+CKxsv3xVgj00fYu+CKxsv+xRuD2rz1W+CKxsv3xVgj3tpBS+CKxsvxRRSyNqTfO9CKxsv3xVgr3tpBS+CKxsv+xRuL2rz1W+CKxsv3xVgr00fYu+yjIkPwAAAACrz1W+BQAWAAkAFgADAAkAAwACAAgAAwAIAAkACAAKAAsACAALAAkACwAHAAUACwAFAAkABAAAAAEABAABAAUAAQAWAAUABwAGAAQABwAEAAUAFwADABYAAQAdABYAHQAcABsAHQAbABoAHQAaABkAHQAZABgAHQAYABcAHQAXABYAFwAYAAMAGAACAAMADQAKAAgAAgAaAAgAGgANAAgACgAQAAsAEAAPAAsADwAOAAsADgAHAAsABgAMAAQADAAaAAQAGgAAAAQAAAAcAAEAHAAdAAEADgAVAAcAFQAUAAcAFAAGAAcAGQACABgAGQAaAAIAGgAMAA0ADAAGAAoADAAKAA0ABgASAAoAEgARAAoAEQAQAAoAGwAAABoAHgAPABAAEQAeABAAHgAOAA8AHgAVAA4AFAATAAYAEwASAAYAGwAcAAAAHgAUABUAHgATABQAEwAeABIAHgARABIA"
+  }
+ ]
+}

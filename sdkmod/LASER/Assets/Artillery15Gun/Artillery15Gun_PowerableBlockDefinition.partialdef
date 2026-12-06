@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "6b0c1dca-3004-10d3-7812-15d35b1392d5",
+      "UIData": {
+        "Name": "15m Artillery Gun",
+        "Icon": "{G}6223f830-4271-0817-3dd5-64b9dd4cf456"
+      },
+      "Fragility": "28d3b3bf-23bf-079f-90fe-26d36f9c8654",
+      "ConsumedResource": {
+        "Amount": 725
+      },
+      "Recipe": "c4ccad54-0162-f29a-cf34-6efbb24fcae2",
+      "Density": "81a992d6-0cac-8058-b49d-bcead20ce31b",
+      "BlockKind": "ae70ba0a-8ede-45c2-589f-55b058b56768",
+      "PCU": 300
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

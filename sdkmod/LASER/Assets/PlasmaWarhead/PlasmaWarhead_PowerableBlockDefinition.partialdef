@@ -1,0 +1,24 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.113",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.113"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "defddef2-10cb-43ab-af3c-f59090b0509d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4ae84a66-4596-2663-24ad-11b1ca6efd70",
+      "UIData": {
+        "Name": "Plasma Warhead (Future Tech)",
+        "Icon": "{G}74129299-c11d-af35-3740-2b73a7006144"
+      },
+      "Recipe": "e046cb6e-e8af-016b-3789-7ec57d4e6967",
+      "BlockKind": "1e03c322-dfb5-261e-8890-c349b9d68067",
+      "DisplaySizeOverride": 5.0
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "EmissiveWhite",
+        "MaterialReference": "d5616763-821e-7124-b1e5-bf8ab289a32b"
+      },
+      {
+        "MaterialName": "HandDrill",
+        "MaterialReference": "e58f87dd-365a-4667-98ee-d649037b9e5c"
+      },
+      {
+        "MaterialName": "HandDrill_LOD1",
+        "MaterialReference": "97ad7b6a-45a9-4e74-bb39-d4fd822499c3"
+      },
+      {
+        "MaterialName": "HandDrill_LOD2",
+        "MaterialReference": "a679f7c0-1570-4ead-b290-fabcb872894c"
+      },
+      {
+        "MaterialName": "HandDrill_LastLOD",
+        "MaterialReference": "0a95f857-f7e9-46d2-a4c1-d3b0143784a9"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}29a742c9-568d-73c8-3651-b20b9b5ba1ad",
+        "UsedMaterials": [
+          "EmissiveWhite",
+          "HandDrill"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}09b72588-c92d-34a0-962c-b621a8962b4e",
+        "UsedMaterials": [
+          "EmissiveWhite",
+          "HandDrill_LOD1"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}282ed887-3ef7-020b-8a7e-4018074cbee2",
+        "UsedMaterials": [
+          "HandDrill_LOD2"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}89e3f89c-858b-f179-a0b0-a1777ae08167",
+        "UsedMaterials": [
+          "HandDrill_LastLOD"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}a3db9d18-3711-e7ad-9caa-f7a1c8e8ad3f",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+ "asset": {
+  "generator": "L.A.S.E.R forge_laser_grinder.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Outline"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Outline",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 17,
+   "type": "VEC3",
+   "min": [
+    -0.03810511901974678,
+    -0.04399999976158142,
+    -0.032999999821186066
+   ],
+   "max": [
+    0.03810511901974678,
+    0.0451200008392334,
+    0.032999999821186066
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 90,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 204,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 180,
+   "byteOffset": 204,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 384,
+   "uri": "data:application/octet-stream;base64,HRScPFk5tDwCKwc9HRQcPVg5tDyeR+SwHRScvFk5tDwCKwc9HRQcvVg5tDyeR+SwHRScvFc5tDwCKwe9HRScPFc5tDwCKwe9HRScPFc5tLwCKwc9HRQcPVg5tLyeR+QwHRScvFc5tLwCKwc9HRQcvVg5tLyeR+QwHRScvFk5tLwCKwe9HRScPFk5tLwCKwe9b8xGIlg5NL2eR2Qx4C2Qu8DPOD3ZLZA74C2Qu8DPOD3nLZC74C2QO8DPOD3nLZC74C2QO8DPOD3ZLZA7BQAPAAEADwAQAAEAEAAAAAEAAAAGAAcAAAAHAAEABwALAAUABwAFAAEACwAKAAQACwAEAAUABAAOAA8ABAAPAAUADgANABAADgAQAA8ADQACAAAADQAAABAAAgAIAAYAAgAGAAAABgAMAAcADAALAAcADAAKAAsACgAJAAMACgADAAQAAwAOAAQAAwANAA4AAwACAA0AAwAJAAgAAwAIAAIACAAMAAYACQAKAAwACAAJAAwA"
+  }
+ ]
+}

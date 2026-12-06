@@ -1,0 +1,127 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "0e8c3dbe-6c83-10af-6104-d44a2cd05903",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "CGoB52hT49ocY4DVAQXN9g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "hl3/R8/JxYpH5EEskTjg7A==",
+            "FileName": "LorentzCannonSmall_Eye.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model exceeded material limit(3>=1).",
+            "Description": "Model of size 0.09819117m has too many materials, lod 2 has 3 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(3>=1).",
+            "Description": "Model of size 0.09819117m has too many mesh parts, lod 2 has 3 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(3>=1).",
+            "Description": "Model of size 0.09819117m has too many materials, lod 3 has 3 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(3>=1).",
+            "Description": "Model of size 0.09819117m has too many mesh parts, lod 3 has 3 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded material limit(2>=1).",
+            "Description": "Model of size 0.09819117m has too many materials, lod 4 has 2 materials, but should not exceed 1.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model exceeded mesh part limit(2>=1).",
+            "Description": "Model of size 0.09819117m has too many mesh parts, lod 4 has 2 mesh parts, but should not exceed 1. Number of mesh parts can be reduced by lowering the number of materials.",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          },
+          {
+            "Summary": "Model does not have correct number of LODs",
+            "Description": "The model geometry should have exactly 3 LODs, currently has 5. Surface area: 0.05002968, Triangles: 21252, Fractured: False",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "13b3df50-831b-266d-69f8-972ee4bb4e53",
+            "Hash": "1w82Z1TVsGiJLnLQIw0pAg=="
+          },
+          {
+            "Guid": "280f7e87-2095-921e-7fce-284dbd77f44c",
+            "Hash": "0jKTaGcafc4GaJc1+MuxnQ=="
+          },
+          {
+            "Guid": "5e31a692-011e-c034-df84-791758e85e74",
+            "Hash": "hWOn/RWEG+3hcoXcojmV8Q=="
+          },
+          {
+            "Guid": "9d68e01d-b0cd-7c43-ccbc-d64eee33fbbd",
+            "Hash": "gPeFxN1vNlqbsk7stc1U/Q=="
+          },
+          {
+            "Guid": "be99f990-7a5f-f55d-06fe-e2b579f0464e",
+            "Hash": "9Y8lOKtCBjdA+HmG3+zTDQ=="
+          },
+          {
+            "Guid": "f1be0798-3931-66fd-b8e1-1365ac4bd999",
+            "Hash": "LhS8xFqa2/swKsdDEJZaFA=="
+          }
+        ],
+        "AssetHash": "CGoB52hT49ocY4DVAQXN9g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

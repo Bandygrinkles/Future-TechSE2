@@ -1,0 +1,85 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "eb5a8b85-e4c4-278a-706f-216128e6b243",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "9E5zdM48RGh6VRxgfB6Luw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "hy9AULEIw9YgxRejJZPwXw==",
+            "FileName": "BellFixedPlasmaRailgun5_Oculus.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model does not have correct number of LODs",
+            "Description": "The model geometry should have exactly 4 LODs, currently has 5. Surface area: 6.197014, Triangles: 25523, Fractured: False",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "414fb3c0-c5b8-d0a0-e269-d373c59cf4ec",
+            "Hash": "qAAz78Gy+p6g0eyUB0wk0w=="
+          },
+          {
+            "Guid": "43557380-1844-b530-af11-d3cf834fa8e0",
+            "Hash": "k9B6M8K+H+42xspOagE27A=="
+          },
+          {
+            "Guid": "b65192e6-1234-d51d-c69e-33e608f3153b",
+            "Hash": "tzqzLrxi/oYtD8xFSDFenA=="
+          },
+          {
+            "Guid": "be8110e4-4190-f94e-4383-de448b709582",
+            "Hash": "MsZWFHcQ9/8iOYrd+ZNvXQ=="
+          },
+          {
+            "Guid": "e20a70ba-a435-7ee5-522b-7182398f9d70",
+            "Hash": "fRPh6J/gBFK7bMQ53kWHAw=="
+          },
+          {
+            "Guid": "fae36e2b-13c1-f864-6435-0dbdc9dbf5dc",
+            "Hash": "Lb193Sumu6LlBTlllHkAqg=="
+          }
+        ],
+        "AssetHash": "9E5zdM48RGh6VRxgfB6Luw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

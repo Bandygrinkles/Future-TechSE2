@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.3134",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.3134"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ab78d02f-7a9f-4b53-b112-68d1ed7fca23",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b99388d0-f23e-0d4e-eeb5-61f9cf69cecf",
+      "PrimaryDrillingTimeModifier": 0.5,
+      "SecondaryDrillingTimeModifier": 0.3,
+      "MaxCastDistance": 15.0,
+      "ThirdPersonMaxCastDistance": 15.9,
+      "MaxShoulderDistance": 16.5,
+      "ThirdPersonProbeYaw": -0.00026,
+      "ThirdPersonProbePitch": 0.10676,
+      "ThirdPersonProbeOffsetRight": 0.2021,
+      "ThirdPersonProbeOffsetUp": -0.7073,
+      "ThirdPersonProbeOffsetForward": 0.2581
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Tools.Voxels.DrillToolDefinition",
+    "PriorityOverride": false
+  }
+}

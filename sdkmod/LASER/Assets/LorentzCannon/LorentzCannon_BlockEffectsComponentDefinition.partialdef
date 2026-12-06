@@ -1,0 +1,91 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2528",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2528"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ecbd7d97-e151-4fd8-8ee8-667bbbe4940f",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b39b5048-aca5-5f76-7fc0-8a77133c3374",
+      "OnDamagedBlockParticleEffect": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "cb8e07c1-4b4f-4847-9113-74587fe25f63",
+          "3ce2745e-0989-4256-86e6-76d5fa6100b7",
+          "e5e3400b-ce3e-4ae7-8e4d-a00642dec735"
+        ],
+        "Changed": [
+          {
+            "Kind": "Insert",
+            "Index": 0,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0,
+              "HealthIntegrityUpperThreshold": 0.95,
+              "ParticleEffects": [
+                {
+                  "Key": "1b2092dc-1577-47fa-bf58-c99e67035151",
+                  "Value": {
+                    "ParticleEffect": "2113ece5-6d63-4753-b12a-83664c3b22e9",
+                    "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                    "Scale": 1
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 1,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0.9,
+              "HealthIntegrityUpperThreshold": 0.95,
+              "ParticleEffects": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "34f51798-45e7-45fd-b686-2193aa107733"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "ParticleEffect": "153c14c0-07c3-4bc2-b73e-0d848202dde7",
+                      "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a"
+                    }
+                  }
+                ],
+                "Removed": [
+                  "92d61473-88b0-416b-a1f0-272b0e1c4c8f"
+                ]
+              }
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 2,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0,
+              "HealthIntegrityUpperThreshold": 0.65,
+              "ParticleEffects": [
+                {
+                  "Key": "7f666419-3db4-4a28-9a57-29d81f43f65b",
+                  "Value": {
+                    "ParticleEffect": "3ccf2891-968b-47c2-998d-fb60ea82b514",
+                    "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+                    "Scale": 1
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.109",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.109"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b964f0a4-0eba-4645-ae8c-7271a168c0c3",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "370900e6-fd89-16b7-0345-4f6f9c786216",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "PriorityTargetComponent",
+            "$Value": "da55fea3-6de9-4bb1-b724-aaec65d55918"
+          },
+          {
+            "$Key": "RocketEffectComponent",
+            "$Value": "8ba975ab-e835-4d0e-98de-81455e937d09"
+          },
+          {
+            "$Key": "SpatialAudioComponent",
+            "$Value": "d3446b02-1449-4912-a535-0593ff7a6d11"
+          },
+          {
+            "$Key": "ProjectileHitReceiverComponent",
+            "$Value": "9cfc5e24-513a-4f47-ba3b-8ba45969b8d3"
+          },
+          {
+            "$Key": "OwnershipComponent",
+            "$Value": "798f5128-ce76-4590-b853-6db271c14c66"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "ff7db431-b48f-4828-88ba-2ef2dd3feb1f",
+          "a28d7c78-016b-417a-96aa-f1bc570bccb8",
+          "06641a8a-4c51-4cc4-aa1e-70c1eb3ea95e",
+          "db2e79ff-456e-4f5f-93cc-ef275edd2986",
+          "f1ac175f-b01a-4b31-8120-6d1bd3f246b2",
+          "5aa5c0e3-ca14-46ca-9a53-7649348b4123",
+          "0d6cc020-d560-4d21-8110-3defc693298c",
+          "da55fea3-6de9-4bb1-b724-aaec65d55918",
+          "8ba975ab-e835-4d0e-98de-81455e937d09",
+          "d3446b02-1449-4912-a535-0593ff7a6d11",
+          "8df786cc-225c-4894-b091-e108e1125794",
+          "9cfc5e24-513a-4f47-ba3b-8ba45969b8d3",
+          "798f5128-ce76-4590-b853-6db271c14c66"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "ac86f9f8-4a9b-14f4-9e59-a53b4fbc275d"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 7,
+            "Value": {
+              "Definition": "81303ba7-fefc-4bf4-be5c-fe1222a4a9c2",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.PriorityTargetComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 8,
+            "Value": {
+              "Definition": "1f361727-d7c9-f28d-31d5-8cb5379794ca",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.RocketEffectComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 9,
+            "Value": {
+              "Definition": null,
+              "Type": "VRage:Keen.VRage.Audio.Components.SpatialAudioComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.ProjectileHitReceiverComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Simulation.GameSystems.Ownership.OwnershipComponent"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

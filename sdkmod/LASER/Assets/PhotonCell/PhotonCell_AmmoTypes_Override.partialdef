@@ -1,0 +1,30 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1847",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1847"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "07ee91a5-d57d-420e-a5e2-7c912cc26120",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "AmmoTypes": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "fce5f76b-225a-7922-b191-9ae0868910bb",
+            "$Value": "c80d68e0-cfc4-e47c-08f6-e7144e3d07ec"
+          },
+          {
+            "$Key": "c2fb1c71-e8cf-2cad-cc27-5bc0cc0ccd45",
+            "$Value": "72f8644a-2399-b0df-c299-8cd8e3283fb1"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.GameSystems.ProjectileSystems.AmmoDefinitionsConfiguration",
+    "PriorityOverride": false
+  }
+}

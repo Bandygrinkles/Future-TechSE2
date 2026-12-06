@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "950c9c91-8de8-cc9e-8c59-355fa3f4859f",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "+dsTP8jfnKV/gHOYkdM65Q=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "IoAOrUgEx/z2eRJpTLSrFA==",
+            "FileName": "PlasmaWarhead_Base.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "0629ba4e-edef-3538-45ee-1b4160bbddb7",
+            "Hash": "QqyA8/KKPESZXXYcwYwk+A=="
+          },
+          {
+            "Guid": "20320e09-88ec-26c1-4c00-939ab63e28a6",
+            "Hash": "5fota7/ecPw2o1EvIQ80+g=="
+          },
+          {
+            "Guid": "23869b99-bfd1-0854-a2f6-c4b9081e4254",
+            "Hash": "MrhL3scEBmVTkmHV395Zsg=="
+          },
+          {
+            "Guid": "376fa6eb-808e-624a-3408-3409ca378937",
+            "Hash": "pDNzt9IgUVxRExrcMAv55Q=="
+          },
+          {
+            "Guid": "72aa53ae-35d1-38df-7042-ee2835061101",
+            "Hash": "nYFgSvVsmjd3aPEEqhi/GQ=="
+          },
+          {
+            "Guid": "b57d872e-6191-eb7a-6850-cc00a889ae46",
+            "Hash": "0RxgbhRbjJhbE/LHRggf2Q=="
+          }
+        ],
+        "AssetHash": "+dsTP8jfnKV/gHOYkdM65Q==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2718",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2718"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponEffectsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "5f8433db-e55f-bb70-c38d-bbb96952ff59",
+    "BarrelOrientationOffsetEuler": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "OnFireParticle": {
+      "ParticleEffect": "0fdc39d6-a143-43d2-ebb2-87c4b6ee5b81"
+    },
+    "BarrelOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "BarrelOrientationOffset": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0,
+      "W": 1
+    },
+    "MaxMuzzleEffectsAtTheSameTime": 11,
+    "AlwaysSpawnEffectAtDummy": false
+  }
+}

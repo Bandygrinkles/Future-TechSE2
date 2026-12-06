@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "98723585-edf6-3495-9071-985295443ab7",
+      "UIData": {
+        "Name": "Tesla Coil Turret (Future Tech)",
+        "Icon": "{G}e8a921d4-6ef7-10a9-e8c2-2f4352f807c7"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 400
+      },
+      "Recipe": "c315d5d6-d344-5b09-71b6-714b41e8e41f",
+      "Density": "ae541bb2-6fc8-d957-36a0-6d5e77f808a1",
+      "BlockKind": "1bb880cf-b689-05c7-5060-5d1d28611320",
+      "DisplaySizeOverride": 2.5
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "eef8dd23-6600-4fc8-bebb-3c50d3d34e37",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a223d136-a92f-bb22-5285-a978b549ed8d",
+      "CriticalItems": [
+        {
+          "Key": "e8ef2f29-3de8-4b0d-8297-00a4d7ed759d",
+          "Value": {
+            "Item": "292eba9e-e5f8-4951-8038-e476a677b584",
+            "Amount": 3
+          }
+        },
+        {
+          "Key": "62748179-1d36-459b-a509-921f5785f26f",
+          "Value": {
+            "Item": "b4216d5c-5c05-4788-a737-e6cd42c9f635",
+            "Amount": 8
+          }
+        },
+        {
+          "Key": "95eb7b1f-5e33-442e-88f7-a77d0af04e59",
+          "Value": {
+            "Item": "13fe6b89-4d27-4291-88c0-d0ba06065fa0",
+            "Amount": 5
+          }
+        },
+        {
+          "Key": "7ab4c7f6-5f6a-4ac2-9e99-95e03699a898",
+          "Value": {
+            "Item": "3df97616-e714-4ddc-baa6-d8fa2df800ce",
+            "Amount": 3
+          }
+        },
+        {
+          "Key": "2bddd7ae-c827-9261-7a82-292b4300252f",
+          "Value": {
+            "Item": "a97511dc-b3a9-4761-8249-7a48ab329e53",
+            "Amount": 3
+          }
+        },
+        {
+          "Key": "880de3cf-a6af-c3d9-d2d9-50a666c5b3f6",
+          "Value": {
+            "Item": "6349a444-c59e-4478-9f0c-bac84690feb8",
+            "Amount": 3
+          }
+        }
+      ],
+      "OptionalItems": [
+        {
+          "Key": "1649a946-d8d6-473f-9565-09c056ccecf6",
+          "Value": {
+            "Item": "292eba9e-e5f8-4951-8038-e476a677b584",
+            "Amount": 8
+          }
+        }
+      ]
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.CubeBlockRecipeDefinition",
+    "PriorityOverride": false
+  }
+}

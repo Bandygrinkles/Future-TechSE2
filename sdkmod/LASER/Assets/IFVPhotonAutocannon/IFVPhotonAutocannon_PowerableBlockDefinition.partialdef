@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e0511406-dbe1-4000-db1a-4acb922e3b45",
+      "UIData": {
+        "Name": "IFV Photon Autocannon (Future Tech)",
+        "Icon": "{G}f2b4f003-c8b9-f0cd-5fa7-d74259ed06e8"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 400
+      },
+      "Recipe": "d1a8639e-cd89-835e-5991-fbe97a4136ef",
+      "Density": "4ec8d049-41b1-75e3-c841-0e9d3bd21cbf",
+      "BlockKind": "5f9f585b-7a1a-18b0-b868-67c8e773f8d9",
+      "DisplaySizeOverride": 2.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

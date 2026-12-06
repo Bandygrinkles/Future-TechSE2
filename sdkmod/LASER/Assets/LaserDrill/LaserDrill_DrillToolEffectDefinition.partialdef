@@ -1,0 +1,222 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3005",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3005"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "50d8beef-ec32-4b4a-8980-91b8c9c5461e",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a9635e9b-ad3b-a8a0-0609-b5f7737be44a",
+      "DecalRevealTime": 6000000,
+      "OnActivationParticleEffect": {
+        "ParticleEffect": "b455f44d-1416-a4ed-0ee4-37da7e2fa05e",
+        "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+        "Scale": 1
+      },
+      "OnUseOnVoxelsParticleEffect": {
+        "MaterialEffects": null,
+        "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a"
+      },
+      "OnVoxelMinedParticleEffect": "9af0346e-6ac8-33ac-44c7-208f88bf96e9",
+      "OnVoxelMinedEffectScale": 1,
+      "AmountMultiplier": 0,
+      "OnMineVoxelAudio": "event:/LASER/Atomize",
+      "OnUseOnEntitiesParticleEffect": {
+        "ParticleEffect": "361292e6-03d8-b72c-c71a-5f11d837cf2b",
+        "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+        "Scale": 1
+      },
+      "OnUseOnFloraParticleEffect": {
+        "ParticleEffect": "361292e6-03d8-b72c-c71a-5f11d837cf2b",
+        "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+        "Scale": 1
+      },
+      "OnUseOnCharacterParticleEffect": {
+        "ParticleEffect": "361292e6-03d8-b72c-c71a-5f11d837cf2b",
+        "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+        "Scale": 1
+      },
+      "PerMaterialFloraParticleEffect": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "4d845b41-6965-40f4-94ca-f667631290b6",
+            "$Value": {
+              "ParticleEffect": "361292e6-03d8-b72c-c71a-5f11d837cf2b",
+              "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+              "Scale": 1
+            }
+          },
+          {
+            "$Key": "d7459919-32b7-4bb1-bcc0-9ba1a94d7bca",
+            "$Value": {
+              "ParticleEffect": "361292e6-03d8-b72c-c71a-5f11d837cf2b",
+              "Dummy": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+              "Scale": 1
+            }
+          }
+        ]
+      },
+      "OnDrillAudio": "event:/LASER/IonBeam",
+      "PerMaterialDrillAudio": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "2a32e418-fe92-43bd-9379-15e346f2d49d",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "39c1cfce-31fa-4503-b99a-50511d73ab64",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "3ff6604f-9e3d-477e-b70a-d883a01443c7",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "4d845b41-6965-40f4-94ca-f667631290b6",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "56dd2b0b-15d2-479f-a33e-f49129afe00a",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "a6ec4448-db7e-4446-8a28-7ace385919bd",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "b0daa08e-c571-4d3f-bdc6-7b25dcc5baea",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "d14e99db-54fc-411a-91f9-3d3db7212c76",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "d7459919-32b7-4bb1-bcc0-9ba1a94d7bca",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          },
+          {
+            "$Key": "e2431cdd-c4d1-4455-a303-06fde11a922c",
+            "$Value": {
+              "Path": "event:/LASER/IonBeam"
+            }
+          }
+        ]
+      },
+      "OnContactImpactAudio": "event:/LASER/BeamHit",
+      "PerMaterialContactImpactAudio": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "2a32e418-fe92-43bd-9379-15e346f2d49d",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "39c1cfce-31fa-4503-b99a-50511d73ab64",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "4d845b41-6965-40f4-94ca-f667631290b6",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "56dd2b0b-15d2-479f-a33e-f49129afe00a",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "602aea05-429e-4f7b-a696-997ad656e97f",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "a6ec4448-db7e-4446-8a28-7ace385919bd",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "b0daa08e-c571-4d3f-bdc6-7b25dcc5baea",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "bdcb6026-d19e-49ba-a98c-9a51c2cb5d21",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "cb39081f-c52d-4a0e-ae5f-106e218f76eb",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "d14e99db-54fc-411a-91f9-3d3db7212c76",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "e2431cdd-c4d1-4455-a303-06fde11a922c",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "ef4babe2-f6c6-4446-8318-f818528b065b",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          },
+          {
+            "$Key": "efecf560-669a-40fc-b33f-11a45806ea33",
+            "$Value": {
+              "Path": "event:/LASER/BeamHit"
+            }
+          }
+        ]
+      },
+      "DecalPlacementDistance": 16.0,
+      "FirstPersonDecalPlacementDistance": 16.0
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Tools.Effects.DrillToolEffectDefinition",
+    "PriorityOverride": false
+  }
+}

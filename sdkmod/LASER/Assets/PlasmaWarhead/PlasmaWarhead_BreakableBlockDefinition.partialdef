@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2095",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2095"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "a74c6fd1-fa39-4f24-89cb-17a46e65cfd7",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "25821b85-6f2a-fc54-4c8d-cffdfe87e7b5",
+      "CriticalFractures": {
+        "$DeltaEncoded": true,
+        "Removed": [],
+        "Added": [
+          {
+            "Id": "Fracture_03"
+          },
+          {
+            "Id": "Fracture_04"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.BreakableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

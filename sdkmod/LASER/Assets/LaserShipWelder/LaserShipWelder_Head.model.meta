@@ -1,0 +1,81 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "ac898ba3-1f7e-edea-035a-90ddc7b7dc1a",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "BOwFiRsLRJD3yb9ByQU93g=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "XMK8zjbQqy4UFzDq6ejI1Q==",
+            "FileName": "LaserShipWelder_Head.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [
+          {
+            "Summary": "Model does not have correct number of LODs",
+            "Description": "The model geometry should have exactly 5 LODs, currently has 4. Surface area: 34.76513, Triangles: 18232, Fractured: False",
+            "MemberPath": null,
+            "Severity": "Warning",
+            "Suppressed": true
+          }
+        ],
+        "DependenciesHashes": [
+          {
+            "Guid": "13318593-b7e0-61bf-6b8f-91c0bdf692e5",
+            "Hash": "b0fddr9OeQviEQE1POt5Uw=="
+          },
+          {
+            "Guid": "44778944-eb1c-2a5a-e18f-c93e020f85d1",
+            "Hash": "gEHgYUUpcqZeelOpKqsTbw=="
+          },
+          {
+            "Guid": "aaf8a509-c888-d284-9324-cd02cf9facce",
+            "Hash": "RmcsVYOgINpC2mhgOINcZg=="
+          },
+          {
+            "Guid": "e20a70ba-a435-7ee5-522b-7182398f9d70",
+            "Hash": "fRPh6J/gBFK7bMQ53kWHAw=="
+          },
+          {
+            "Guid": "fe1978fc-5f56-7d07-6d82-254f6dc8dca1",
+            "Hash": "MrpDAiKuwLvSr1024fs+/Q=="
+          }
+        ],
+        "AssetHash": "BOwFiRsLRJD3yb9ByQU93g==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

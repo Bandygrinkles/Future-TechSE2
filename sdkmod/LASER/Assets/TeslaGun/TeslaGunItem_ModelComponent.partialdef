@@ -1,0 +1,41 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.530"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b7873afc-7cb7-491f-8252-e6dc7bb1a5fd",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e29fee3b-48a4-0fd6-a881-2385bf2bfce5",
+      "Model": "{G}0129698d-f1a9-3895-2b0d-ac5ac432a428",
+      "Dummies": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "e065d268-e959-429c-b994-674ef35d05f8"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Transform": {
+                "Transform": {
+                  "Position": {
+                    "X": 0.19393174,
+                    "Y": 0,
+                    "Z": 0
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Components.Models.ModelComponentDefinition",
+    "PriorityOverride": false
+  }
+}

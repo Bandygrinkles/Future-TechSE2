@@ -1,0 +1,82 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2633",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2633"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ee074838-e8b5-4958-96f7-2dba578110eb",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "96b3a2de-e0a7-52b4-32a9-ce28e71128f2",
+      "OnDamagedBlockParticleEffect": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "9647c4c1-b0a5-4a3a-b70e-92df5b17d844",
+          "3ce2745e-0989-4256-86e6-76d5fa6100b7",
+          "362606c3-ea69-4e0e-aba4-8fccf16b0261"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "HealthIntegrityUpperThreshold": 0.95,
+              "ParticleEffects": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "6ab4db53-f196-430c-b224-8d78f74d462b"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "Scale": 1
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 1,
+            "Value": {
+              "HealthIntegrityLowerThreshold": 0.65,
+              "HealthIntegrityUpperThreshold": 0.9,
+              "ParticleEffects": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "34f51798-45e7-45fd-b686-2193aa107733"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "ParticleEffect": "c1842a82-8c15-41fa-a468-e77257470d7e"
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "HealthIntegrityUpperThreshold": 0.65
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.BlockEffectsComponentDefinition",
+    "PriorityOverride": false
+  }
+}

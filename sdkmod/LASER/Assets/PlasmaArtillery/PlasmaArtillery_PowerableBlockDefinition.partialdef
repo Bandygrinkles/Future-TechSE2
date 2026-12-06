@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "31200594-c18a-cb7f-a736-663afb1f530d",
+      "UIData": {
+        "Name": "Plasma Artillery (Future Tech)",
+        "Icon": "{G}9c35bb86-cdc8-10de-27d2-0bf68c976c0a"
+      },
+      "Fragility": "4d2de1e5-65f7-a9e6-72b5-46bcaf88f2f1",
+      "ConsumedResource": {
+        "Amount": 725
+      },
+      "Recipe": "df4a34f9-a0c0-4c91-7119-09c1e02d9027",
+      "Density": "667aa704-aaa9-e1b0-1eb0-1a38af29f8c2",
+      "BlockKind": "1263ac2a-c4d4-721d-10a5-4960925edbb6",
+      "DisplaySizeOverride": 5.0,
+      "MountPointGeneratorSettings": {
+        "Directions": "Up, Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

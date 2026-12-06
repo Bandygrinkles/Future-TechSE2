@@ -1,0 +1,24 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2223",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2223"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c66034b0-8646-436d-aaa6-66e957551e3d",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2911a319-f59a-43de-a858-deb8edf648d3",
+      "MinElevation": -90,
+      "MaxElevation": 90,
+      "MaxEngagementRange": 250,
+      "AzimuthSpeed": 1440,
+      "ElevationSpeed": 1440,
+      "AlignmentPrecisionThreshold": 3,
+      "ShootDelayOnTargetAlign": 500000
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Weapons.AutoTargetingDefinition",
+    "PriorityOverride": false
+  }
+}

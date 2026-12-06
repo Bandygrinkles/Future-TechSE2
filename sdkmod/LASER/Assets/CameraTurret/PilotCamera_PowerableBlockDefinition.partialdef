@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3019",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3019"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "33468e66-20c9-4a95-ae32-611b4b939c9b",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e2d65076-a3aa-7264-eea8-e32fb7cdc02a",
+      "UIData": {
+        "Name": "Pilot Camera (Future Tech)",
+        "Icon": "{G}095242c9-f383-c5d3-cdb4-1176b26ed063"
+      },
+      "PlacerDefinition": "26b643fd-c890-452f-bfa4-af08b7a32ee6",
+      "Density": "d8adcfdc-f8e2-467e-9d27-78deae4057da",
+      "Fragility": "30078deb-855f-4b7e-9a70-f4ae1f43711d",
+      "Recipe": "d0d732d1-fbd5-40be-a880-09979f50f3e2",
+      "BlockKind": "15fe6b95-3406-1076-c152-7748ff90164a",
+      "ConsumedResource": {
+        "Amount": 5
+      },
+      "DisplaySizeOverride": 0.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

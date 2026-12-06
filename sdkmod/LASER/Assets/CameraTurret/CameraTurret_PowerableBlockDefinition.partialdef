@@ -1,0 +1,33 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3019",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3019"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "33468e66-20c9-4a95-ae32-611b4b939c9b",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b552fcea-a3c2-7f55-b23c-08242c653483",
+      "UIData": {
+        "Name": "Camera Turret (Future Tech)",
+        "Icon": "{G}095242c9-f383-c5d3-cdb4-1176b26ed063"
+      },
+      "PlacerDefinition": "26b643fd-c890-452f-bfa4-af08b7a32ee6",
+      "Density": "d8adcfdc-f8e2-467e-9d27-78deae4057da",
+      "Fragility": "30078deb-855f-4b7e-9a70-f4ae1f43711d",
+      "Recipe": "59f531f1-db8e-9165-454f-455198f6a652",
+      "BlockKind": "77e16666-06f6-3144-946d-19c7eb4ece56",
+      "ConsumedResource": {
+        "Amount": 5
+      },
+      "DisplaySizeOverride": 0.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

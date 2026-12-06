@@ -1,0 +1,74 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1579",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1579"
+  },
+  "$Type": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "90c7e122-79ed-3d02-ea49-afdb2dacd99e",
+    "_entity": {
+      "Definition": "320f2168-9e32-9853-920f-64752949787a",
+      "ObjectBuilders": [
+        {
+          "Key": "b5196451-5408-4b12-973c-db511894904b",
+          "Value": {
+            "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+            "TransformWithEulerHint": {
+              "Transform": {
+                "Position": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0,
+                  "W": 1
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          }
+        },
+        {
+          "Key": "4e2329b2-87c2-4070-b7f7-9e1cfbeda431",
+          "Value": {
+            "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+            "Children": []
+          }
+        },
+        {
+          "Key": "c09cf99e-1e9f-463b-a8e7-c98a1a51e466",
+          "Value": null
+        },
+        {
+          "Key": "57ef5585-e86b-4cbe-af71-abed480d3940",
+          "Value": null
+        },
+        {
+          "Key": "e8e33bb4-c96c-4770-8780-2e0b3d2893d7",
+          "Value": {
+            "$Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.DynamicBoneParentedPositionObjectBuilder",
+            "BoneName": "",
+            "Offset": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            }
+          }
+        },
+        {
+          "Key": "0f071f24-a245-4bf2-a056-b8a2ce83dd2f",
+          "Value": null
+        }
+      ],
+      "DebugName": "Root"
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "107bcdfc-f977-4486-b14a-6acb61fe0f03",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "8080433f-0b7c-8c68-1926-6e925e669dbc",
+      "_entity": {
+        "Definition": "0ad68e2b-67bd-f77e-afc4-1d6e8332b782",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "27f10314-65ac-44ab-89ca-e8f300bf1130",
+            "abdad87f-d02b-4a66-9c71-7fa16e764efb",
+            "970c6c3c-a8e1-4e0a-be76-5acc73782323",
+            "270d533d-96ee-476e-af5e-510ecf1568c9",
+            "5f721af6-ecb8-4aaf-a1fc-6b89e2a99bb1",
+            "e688b2fb-33f8-44e8-bb16-226a1ec0692b"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 0,
+              "Value": {
+                "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                "Children": {
+                  "$DeltaEncoded": true,
+                  "Keys": [
+                    "0e0029f0-063f-4025-a37f-f0257345969d"
+                  ],
+                  "Changed": [
+                    {
+                      "Kind": "Insert",
+                      "Index": 0,
+                      "Value": {
+                        "$ObjectId": 0,
+                        "Definition": "2f09fef8-6150-3948-913c-5f26e7fe0344",
+                        "ObjectBuilders": [
+                          {
+                            "Key": "abdd8c46-4c11-403b-935c-86abdf5c693d",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                              "Children": [
+                                {
+                                  "Key": "75efd09f-c5da-9477-7a8a-57ecb6eb6252",
+                                  "Value": {
+                                    "$ObjectId": 1,
+                                    "Definition": "f2d38bb5-5b57-b8b3-a8ce-cd0a86826357",
+                                    "ObjectBuilders": [
+                                      {
+                                        "Key": "5c114df4-d5ec-464e-b857-37996638ef34",
+                                        "Value": {
+                                          "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                                          "Children": []
+                                        }
+                                      },
+                                      {
+                                        "Key": "8722dbb3-5ee6-452c-af85-47a600ac7da5",
+                                        "Value": {
+                                          "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+                                          "TransformWithEulerHint": {
+                                            "Transform": {
+                                              "Position": {
+                                                "X": 0,
+                                                "Y": 0,
+                                                "Z": 0
+                                              },
+                                              "Orientation": {
+                                                "X": 0,
+                                                "Y": 0,
+                                                "Z": 0,
+                                                "W": 1
+                                              }
+                                            },
+                                            "EulerHint": {
+                                              "X": 0,
+                                              "Y": 0,
+                                              "Z": 0
+                                            }
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "Key": "a0757299-ebcb-4c2f-ab60-3605bffe3493",
+                                        "Value": null
+                                      },
+                                      {
+                                        "Key": "2ec598ce-ebb4-42e8-8e81-a039d4af1488",
+                                        "Value": null
+                                      },
+                                      {
+                                        "Key": "a95db6b9-1652-4fdc-9286-b8317424f2ad",
+                                        "Value": null
+                                      },
+                                      {
+                                        "Key": "d0e8f9f4-1364-4e56-ae87-790a20ecd17c",
+                                        "Value": null
+                                      }
+                                    ],
+                                    "DebugName": "LaserGatling_S3"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "Key": "24d9cb53-c619-449c-b581-6cd762c334a4",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+                              "TransformWithEulerHint": {
+                                "Transform": {
+                                  "Position": {
+                                    "X": 0,
+                                    "Y": 0,
+                                    "Z": 0
+                                  },
+                                  "Orientation": {
+                                    "X": 0,
+                                    "Y": 0,
+                                    "Z": 0,
+                                    "W": 1
+                                  }
+                                },
+                                "EulerHint": {
+                                  "X": 0,
+                                  "Y": 0,
+                                  "Z": 0
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "Key": "314d9cfa-9f95-4a9d-827d-8c4b9bf10df7",
+                            "Value": null
+                          },
+                          {
+                            "Key": "6df707c6-2b45-4020-b6f7-abfb28318d3a",
+                            "Value": null
+                          },
+                          {
+                            "Key": "67090dbc-0104-4036-ba49-5ce72360eea8",
+                            "Value": null
+                          },
+                          {
+                            "Key": "8ba22dcc-f158-46c3-ac7e-baed2f5ec993",
+                            "Value": {
+                              "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AzimuthElevationRotationComponentObjectBuilder",
+                              "Mode": "Elevation"
+                            }
+                          },
+                          {
+                            "Key": "60c4c067-5ef7-42b7-bbd1-64384a9ddb9c",
+                            "Value": null
+                          }
+                        ],
+                        "DebugName": "InteriorTurret_S2"
+                      }
+                    }
+                  ],
+                  "Removed": []
+                }
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 5,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Weapons.AzimuthElevationRotationComponentObjectBuilder",
+                "Mode": "Azimuth"
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

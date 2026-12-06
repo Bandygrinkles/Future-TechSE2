@@ -1,0 +1,239 @@
+{
+ "barrel": [
+  0.50296295,
+  0.0210135,
+  0.002741027
+ ],
+ "oculus": [
+  0.78352,
+  0.0210135,
+  0.002741027
+ ],
+ "effects": {
+  "position": [
+   0.82104,
+   0.02101,
+   0.00274
+  ],
+  "orientation": [
+   0.0,
+   -0.707107,
+   0.0,
+   0.707107
+  ]
+ },
+ "beam_dir": [
+  1.0,
+  0.0,
+  0.0
+ ],
+ "spin": [
+  360,
+  720,
+  360
+ ],
+ "oculus_spin": [
+  540,
+  1080,
+  540
+ ],
+ "materials": {
+  "body": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "Chrome",
+    "EmissiveWhite",
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "EmissiveWhite",
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "Grinder_LastLOD"
+   ]
+  },
+  "barrel": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "PaintedMetalDarker"
+   ]
+  },
+  "oculus": {
+   "0": [
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "EmissiveWhite"
+   ]
+  },
+  "item": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "BrushedMetal",
+    "Chrome",
+    "EmissiveWhite",
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "EmissiveWhite",
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "EmissiveWhite",
+    "Grinder",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "Grinder_LastLOD"
+   ]
+  }
+ },
+ "triangles": {
+  "body": [
+   22515,
+   1248,
+   204,
+   32
+  ],
+  "barrel": [
+   13016,
+   520,
+   28
+  ],
+  "oculus": [
+   25587,
+   2358,
+   1550,
+   34
+  ],
+  "item": [
+   37081,
+   1310,
+   222,
+   32
+  ]
+ },
+ "plans": {
+  "body": {
+   "count": 4,
+   "limits": [
+    8841,
+    1486,
+    254,
+    32
+   ],
+   "surface": 1.0558,
+   "size": [
+    0.8271,
+    0.3809,
+    0.1762
+   ]
+  },
+  "barrel": {
+   "count": 3,
+   "limits": [
+    4000,
+    700,
+    32
+   ],
+   "surface": 0.1965,
+   "size": [
+    0.374,
+    0.114,
+    0.114
+   ]
+  },
+  "oculus": {
+   "count": 4,
+   "limits": [
+    4000,
+    700,
+    32,
+    32
+   ],
+   "surface": 0.049,
+   "size": [
+    0.087,
+    0.087,
+    0.0971
+   ]
+  },
+  "item": {
+   "count": 4,
+   "limits": [
+    9071,
+    1524,
+    265,
+    32
+   ],
+   "surface": 1.0882,
+   "size": [
+    0.8562,
+    0.3809,
+    0.1762
+   ]
+  }
+ },
+ "unlocks": {
+  "body": [
+   "LOD0"
+  ],
+  "barrel": [
+   "HigherLODMaterial",
+   "LOD0",
+   "Material"
+  ],
+  "oculus": [
+   "All",
+   "HigherLODMaterial",
+   "LOD0",
+   "LODCount",
+   "Material"
+  ],
+  "item": [
+   "LOD0"
+  ]
+ }
+}

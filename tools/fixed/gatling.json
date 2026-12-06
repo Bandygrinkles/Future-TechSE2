@@ -1,0 +1,488 @@
+{
+ "gun": "gatling",
+ "stem": "FixedLaserGatling",
+ "glow": "EmissiveWhite",
+ "size": "small",
+ "half": 0.25,
+ "front": 1.75,
+ "muzzle": 1.7234,
+ "muzzle_at": [
+  0.0,
+  1.7234,
+  0.0644
+ ],
+ "oculus": 0.2,
+ "oculus_scale": 1.4,
+ "tip_end": 1.7204,
+ "collision_end": 1.7034,
+ "barrel_r": 0.105,
+ "ports": {
+  "back": [
+   0.0,
+   -0.23399999999999999,
+   0.0
+  ],
+  "bottom": [
+   0.0,
+   0.0,
+   -0.239
+  ]
+ },
+ "particles": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "construction": [
+  0.0,
+  1.0,
+  0.0
+ ],
+ "eyes": [
+  [
+   0.0,
+   0.0644,
+   -1.5002
+  ],
+  [
+   -0.0558,
+   0.0322,
+   -1.5002
+  ],
+  [
+   -0.0558,
+   -0.0322,
+   -1.5002
+  ],
+  [
+   -0.0,
+   -0.0644,
+   -1.5002
+  ],
+  [
+   0.0558,
+   -0.0322,
+   -1.5002
+  ],
+  [
+   0.0558,
+   0.0322,
+   -1.5002
+  ]
+ ],
+ "eye_scale": 0.17710843373493973,
+ "barrels": [
+  [
+   0.0,
+   1.7234,
+   0.0644
+  ],
+  [
+   -0.0558,
+   1.7234,
+   0.0322
+  ],
+  [
+   -0.0558,
+   1.7234,
+   -0.0322
+  ],
+  [
+   -0.0,
+   1.7234,
+   -0.0644
+  ],
+  [
+   0.0558,
+   1.7234,
+   -0.0322
+  ],
+  [
+   0.0558,
+   1.7234,
+   0.0322
+  ]
+ ],
+ "intact_group": "Fracture_04",
+ "pieces": [
+  "Fracture_01",
+  "Fracture_02",
+  "Fracture_03"
+ ],
+ "critical": [
+  "Fracture_01",
+  "Fracture_03"
+ ],
+ "cells": 32,
+ "unlocked": [
+  "oculus",
+  "eye"
+ ],
+ "parts": {
+  "base": [
+   "Fracture_04-AtlasDecal_Parts02",
+   "Fracture_04-AtlasDecal_Stickers01",
+   "Fracture_04-AtlasDecal_Stickers02",
+   "Fracture_04-Chrome",
+   "Fracture_04-ConveyorsAtlas",
+   "Fracture_04-EmissiveWhite",
+   "Fracture_04-PaintedMetalColorable",
+   "Fracture_04-PaintedMetalDarker",
+   "Fracture_04-PaintedMetalYellow"
+  ],
+  "fractured": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalYellow",
+   "Fracture_02-Chrome",
+   "Fracture_02-EmissiveWhite",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-Chrome_Subpart",
+   "Fracture_03-EmissiveWhite",
+   "Fracture_03-EmissiveWhite_Subpart",
+   "Fracture_03-PaintedMetalDarker_Subpart"
+  ],
+  "deformed": [
+   "Fracture_01-AtlasDecal_Parts02",
+   "Fracture_01-AtlasDecal_Stickers01",
+   "Fracture_01-AtlasDecal_Stickers02",
+   "Fracture_01-ConveyorsAtlas",
+   "Fracture_01-PaintedMetalColorable",
+   "Fracture_01-PaintedMetalYellow",
+   "Fracture_02-Chrome",
+   "Fracture_02-EmissiveWhite",
+   "Fracture_02-PaintedMetalDarker",
+   "Fracture_03-Chrome_Subpart",
+   "Fracture_03-EmissiveWhite",
+   "Fracture_03-EmissiveWhite_Subpart",
+   "Fracture_03-PaintedMetalDarker_Subpart"
+  ],
+  "oculus": [
+   "Fracture_04-Chrome",
+   "Fracture_04-PaintedMetalDarker"
+  ],
+  "eye": [
+   "Fracture_04-Chrome",
+   "Fracture_04-EmissiveWhite",
+   "Fracture_04-PaintedMetalDarker"
+  ]
+ },
+ "materials": {
+  "base": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalYellow"
+   ],
+   "1": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalYellow"
+   ],
+   "2": [
+    "Chrome",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalYellow"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "fractured": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "EmissiveWhite_Subpart",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "1": [
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "EmissiveWhite_Subpart",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "2": [
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "deformed": {
+   "0": [
+    "AtlasDecal_Parts02",
+    "AtlasDecal_Stickers01",
+    "AtlasDecal_Stickers02",
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "EmissiveWhite_Subpart",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "1": [
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "EmissiveWhite_Subpart",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "2": [
+    "Chrome",
+    "Chrome_Subpart",
+    "ConveyorsAtlas",
+    "EmissiveWhite",
+    "PaintedMetalColorable",
+    "PaintedMetalDarker_Subpart",
+    "PaintedMetalYellow"
+   ],
+   "3": [
+    "PaintedMetalColorable"
+   ]
+  },
+  "oculus": {
+   "0": [
+    "Chrome",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "Chrome",
+    "PaintedMetalDarker"
+   ],
+   "3": [
+    "Chrome",
+    "PaintedMetalDarker"
+   ],
+   "4": [
+    "PaintedMetalDarker"
+   ]
+  },
+  "eye": {
+   "0": [
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "1": [
+    "Chrome",
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ],
+   "2": [
+    "EmissiveWhite",
+    "PaintedMetalDarker"
+   ]
+  }
+ },
+ "triangles": {
+  "base": [
+   3486,
+   1188,
+   396,
+   24
+  ],
+  "fractured": [
+   8686,
+   3806,
+   700,
+   24
+  ],
+  "deformed": [
+   8686,
+   3806,
+   700,
+   24
+  ],
+  "oculus": [
+   7012,
+   3304,
+   2312,
+   304,
+   20
+  ],
+  "eye": [
+   1176,
+   316,
+   51
+  ]
+ },
+ "plans": {
+  "base": {
+   "surface": 4.37,
+   "limits": [
+    12955,
+    2398,
+    607,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "counts": [
+    3486,
+    1188,
+    396,
+    72,
+    24
+   ],
+   "size": [
+    0.5,
+    1.9318,
+    0.5006
+   ]
+  },
+  "fractured": {
+   "surface": 4.44,
+   "limits": [
+    23810,
+    4418,
+    1122,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "counts": [
+    8686,
+    3806,
+    700,
+    92,
+    24
+   ],
+   "size": [
+    0.5,
+    1.971,
+    0.5006
+   ]
+  },
+  "deformed": {
+   "surface": 4.44,
+   "limits": [
+    23810,
+    4418,
+    1122,
+    58
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "counts": [
+    8686,
+    3806,
+    700,
+    92,
+    24
+   ],
+   "size": [
+    0.5,
+    1.971,
+    0.5006
+   ]
+  },
+  "oculus": {
+   "surface": 1.36,
+   "limits": [
+    11014,
+    1839,
+    354,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "counts": [
+    7012,
+    3304,
+    2312,
+    304,
+    20
+   ],
+   "size": [
+    0.21,
+    1.5157,
+    0.21
+   ]
+  },
+  "eye": {
+   "surface": 0.01,
+   "limits": [
+    4000,
+    700,
+    32
+   ],
+   "levels": [
+    0,
+    1,
+    2
+   ],
+   "counts": [
+    1176,
+    316,
+    51
+   ],
+   "size": [
+    0.0374,
+    0.0386,
+    0.0373
+   ]
+  }
+ },
+ "emitters": 0.0644
+}

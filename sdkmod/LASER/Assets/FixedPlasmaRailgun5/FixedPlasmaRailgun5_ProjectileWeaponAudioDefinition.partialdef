@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1443",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1443"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b3769b73-1829-4dcf-8749-3c6e91319d3a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1d096771-9057-2586-0af9-1ebd5ac5f3ca",
+      "OnFireAudio": "event:/LASER/RailFire",
+      "FireAudioIsLooped": false,
+      "OnReloadAudio": "event:/LASER/RailCharge",
+      "OnShootingAudio": "event:/LASER/TriggerPress",
+      "OnOutOfAmmoAudio": "event:/SFX/Weapons/RocketLauncherBlock/RocketLauncherBlockShotDry"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "3312f76c-b118-4616-bd95-adfb9b59a996"
+      },
+      {
+        "MaterialName": "Copper",
+        "MaterialReference": "87b4f3bd-8eb2-4a46-bf00-4662bed27260"
+      },
+      {
+        "MaterialName": "EmissiveColorable",
+        "MaterialReference": "5ca7a862-77ab-45eb-982c-16c384abe801"
+      },
+      {
+        "MaterialName": "Glass",
+        "MaterialReference": "30072ea8-c740-4a4c-8c5c-1276d102d939"
+      },
+      {
+        "MaterialName": "PaintedMetalGrey",
+        "MaterialReference": "9db1117a-b2a1-4fa1-a536-19a35139c3fc"
+      },
+      {
+        "MaterialName": "Rifle",
+        "MaterialReference": "ecd874a1-3ee7-482d-9e4a-6dfd96d3629d"
+      },
+      {
+        "MaterialName": "RifleIronSight",
+        "MaterialReference": "8c284d90-88d9-406a-a4a7-894db582e735"
+      },
+      {
+        "MaterialName": "RifleIronSight_LOD1",
+        "MaterialReference": "a578e8ca-77e7-425c-a25b-91152cf24dcc"
+      },
+      {
+        "MaterialName": "RifleIronSight_LastLOD",
+        "MaterialReference": "1ce05f71-3a24-4843-8e9c-c247bec7e51c"
+      },
+      {
+        "MaterialName": "TeslaGlow",
+        "MaterialReference": "dee2994d-caa3-6b32-d1fd-2672abb167fb"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}5bfc8a98-1e10-de42-6e9c-b6c0bff4b570",
+        "UsedMaterials": [
+          "Chrome",
+          "Copper",
+          "EmissiveColorable",
+          "Glass",
+          "PaintedMetalGrey",
+          "Rifle",
+          "RifleIronSight",
+          "TeslaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}5d34f99a-6a58-ad9a-affa-9c954adcdb59",
+        "UsedMaterials": [
+          "Chrome",
+          "Copper",
+          "Glass",
+          "PaintedMetalGrey",
+          "RifleIronSight_LOD1",
+          "TeslaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}e430e76b-a2ac-de79-0f39-bbaac43ec542",
+        "UsedMaterials": [
+          "Copper",
+          "RifleIronSight_LastLOD",
+          "TeslaGlow"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}69a90829-d76f-da47-aa1f-f2fae85a40fd",
+        "UsedMaterials": [
+          "RifleIronSight_LastLOD"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}9f7a7443-0d0d-46f2-bf92-37c38738a998",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

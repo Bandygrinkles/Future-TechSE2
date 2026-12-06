@@ -1,0 +1,4126 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3144",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3144"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "90c615ee-ede3-4711-aa3a-c9ad6897a5e6",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "Layers": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "0d8d5cdb-424e-45b7-b65a-c9664450148a",
+          "89f3577f-c2f2-49f8-9f12-c132b1d28f56",
+          "4943cb80-94de-427d-be8b-402ed7d8b76b",
+          "b8f09c56-845c-41ae-985d-082b68fb6813",
+          "d3855c33-695f-4e51-b1af-1bb7e2e27e1c",
+          "c91a5e28-2af7-45a5-bf98-b370e2290024",
+          "320e931d-404a-4d6a-b7ee-ed8bb768a32a",
+          "c4aa6373-2e11-4896-ad5e-2e262a2cde68",
+          "d2383ac2-7b6b-46a5-b084-f3662675ea5c",
+          "5e0612cb-0b0f-4208-b8e9-00cbf50ea598",
+          "c49e1491-3e5a-4397-bb58-52b66564ae3a",
+          "516d0f09-16b6-4551-a869-319897095e86",
+          "b86b2f3d-4a09-486c-bf09-c619faba8768",
+          "962c11c6-0ecc-4411-95c2-845ba64a3a6d",
+          "3cfb2a6f-5d8b-41f8-b915-57ec96a82e62",
+          "4d84719a-a4b6-473b-9d06-83805b5d7553",
+          "5b3d5fcf-d190-4ea2-82bf-e2ace6be1d6a",
+          "c6301f34-09f7-43f9-970e-7935cd130f59",
+          "afe2f6e5-a86f-4d05-8eb3-20c630cb40e1",
+          "0c43f273-7cdb-4af4-8a98-00e1a94cae2d",
+          "748b38dd-46ca-429f-ade0-fa33cea70d13",
+          "49158af5-c614-4fe4-8926-205f0e8785bb",
+          "a3025313-1211-4add-890c-a0d220c0b5c9",
+          "f414ca6a-0c2b-4563-a63e-db7bb060a020",
+          "cd7b8a13-3944-4a47-93b1-0117df398483",
+          "1db2698a-06e9-47fe-9070-96b6bef6c644",
+          "3ce595ae-0044-42b5-924e-abad139f4da2",
+          "d37387fb-b2ec-4373-a1f1-5b76edeb0d89",
+          "47d7f8b0-990a-49eb-b5d1-3718929a7871",
+          "e9e9b751-cb3f-4db5-a16e-6cf71938a285",
+          "9b2a2882-3568-4a47-af14-42a929e3508d",
+          "8b4bf142-f12c-4df6-9046-89d48c82cbde",
+          "aa5fc1a1-fdfb-44c1-abe5-763ae9105a34",
+          "ef00a649-97f2-4141-ac94-339568d41ce9",
+          "fb6b9edd-8581-4a64-90a9-92872f4b7ab4",
+          "9b30825e-2393-4363-b0b9-2da694b9fa0e",
+          "3b956277-b727-4f09-a060-183a4cfde4fa",
+          "dc1fa969-67f0-46d4-a67f-523d995caf3a",
+          "4368b761-0733-4f26-ad6b-ecd011833d30",
+          "b64eea8f-8b05-4ed5-8bce-3fe4cbda9e20",
+          "a49a0ed1-bb88-4b2c-ad98-e41e7770f7dd"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 15,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "3aba9f5d-ce7c-47aa-9b4a-f10d20777e64",
+                  "d3574934-43d6-408b-b002-4ea0109431f1",
+                  "19e44699-51bb-46a6-ad97-1303001a5608",
+                  "363d3051-1717-4545-b2b8-433a6587b77a",
+                  "56159158-69c1-495f-b841-7b592600ce0b",
+                  "52974f92-5615-4977-91bf-f9d17fec1336",
+                  "5de36b19-3059-c5ba-c92c-99ab0b7d7290",
+                  "2dea002b-3cc0-307b-827a-aeaa5e02b1d1"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 6,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Name": "LaserGrinder:Grinder",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "Clip": "{G}4516599a-4529-b05a-5e01-ca0005c25fe6",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 7,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "1fd21e82-3671-d5b6-3e07-b8ec6fb42d03",
+                      "Name": "LaserGrinder:Grinding",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "Clip": "{G}4936bbb1-13f1-18f6-ffd2-0b29189deba0",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "fa80f86f-0ac9-e652-20b7-ca982489e3ee",
+                  "244e93ee-059d-2788-ad6d-cdbc0c5fc48c",
+                  "ed3f4134-7a62-597f-edfb-6f9e89170126",
+                  "7df89c4a-7e2d-d622-c6f6-f25e95306449",
+                  "51df69e3-61f4-4736-aa98-fa3fa9f7699b",
+                  "edc27c17-0e5f-a528-c859-fed029f84074",
+                  "726d2e4a-ebca-40ca-ae0b-2f53ecf7cca2",
+                  "c3a8251d-b5ba-dd9b-71dc-d78ceb2c1e9f",
+                  "e465b3e1-529e-47cf-b692-6b568753a70c",
+                  "e4427dfe-7a09-b0de-5a04-1caa10eb5667",
+                  "2b8f772a-d852-49eb-b837-26a7a275e4ef",
+                  "aa27d0f8-3c56-a751-df60-638b0b8a9f62",
+                  "33364305-6a5f-4ff3-9bad-70e72c5dad5d",
+                  "913b5f6e-3083-419e-8dec-15d70c5789cb",
+                  "d78ba478-faea-d7b8-5feb-9b9b0fb845cc",
+                  "74a9f204-5f62-4a28-afe7-6078f54fbcc5",
+                  "36f2d38d-230e-28cc-81d8-fc44fe504cc3",
+                  "7906cde4-778b-4186-bc11-caedee609709",
+                  "56da35af-6824-4c42-9fd4-d0bbe9164ce4",
+                  "f4979770-44e8-45a0-9ac6-56873a7aa1d9",
+                  "b2ec8208-85ce-454b-9713-98ced6c0b93a",
+                  "6027ee3f-bfba-42c7-8509-3bed1223871f",
+                  "5540eee1-4052-31b4-0a11-cbe0b5d25e8f",
+                  "ed029223-7601-47db-84b9-3b633de0bec5",
+                  "ece099a0-d0cf-4b9c-a0b7-0e482c99b7db",
+                  "2882b7b5-9b3d-f72b-cfd1-7bdef373f7fd"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 0,
+                    "Value": {
+                      "Id": "d9abbcec-c89b-d6b4-0394-d9709d1b4198",
+                      "Name": "LaserGrinder:swap in",
+                      "SourceNodeId": "c719e2ee-34f1-41b5-adf4-3a221e4996c3",
+                      "TargetNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Conditions": [
+                        {
+                          "Key": "41f25008-ce0d-abab-a10b-985d61be2ed3",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "0dc4269c-ee73-a87d-eeac-9b0cc10041ae",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "be9ddf59-2f1b-745d-59b6-09e2b5b4b751",
+                      "Name": "LaserGrinder:swap out",
+                      "SourceNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "TargetNodeId": "c719e2ee-34f1-41b5-adf4-3a221e4996c3",
+                      "Conditions": [
+                        {
+                          "Key": "60de23d2-2106-3c92-da93-6544bd805a14",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "503bb391-505f-3ab1-3f88-aef3a9ea47e4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandGrinder"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 2,
+                    "Value": {
+                      "Id": "b885ae0c-9cb9-89af-456d-26a0d6d26b6f",
+                      "Name": "LaserGrinder:swap in",
+                      "SourceNodeId": "0e9f4db9-9710-4ae8-a39c-2220417d5367",
+                      "TargetNodeId": "1fd21e82-3671-d5b6-3e07-b8ec6fb42d03",
+                      "Conditions": [
+                        {
+                          "Key": "97e99e1d-0d81-031c-252b-d946e05c828d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "67edf3db-f160-df8d-b6e6-b9afe7bafa47",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "b75d8747-90e7-ff6a-a723-c44d0dd95efe",
+                      "Name": "LaserGrinder:swap out",
+                      "SourceNodeId": "1fd21e82-3671-d5b6-3e07-b8ec6fb42d03",
+                      "TargetNodeId": "0e9f4db9-9710-4ae8-a39c-2220417d5367",
+                      "Conditions": [
+                        {
+                          "Key": "0d552fde-f594-c602-03ec-fd8ded88db45",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "aa1351ea-ba8e-00ba-d91e-f9ae00aab4db",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandGrinder"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 5,
+                    "Value": {
+                      "Id": "87db3377-41ec-a1cf-57c9-7bd672698ef3",
+                      "Name": "LaserGrinder:Grinder->None",
+                      "TargetNodeId": "c5721ed2-e6f1-46c5-a0ef-540183b51b02",
+                      "Conditions": [
+                        {
+                          "Key": "ceef872f-21ae-3021-f3ff-a8a55bf61fc5",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "6489503d-865f-d433-36dd-bafa8a0e35f7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Sitting"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 7,
+                    "Value": {
+                      "Id": "a54d7d71-7cdb-deed-3396-97b1c512a9b9",
+                      "Name": "None->Grinder_Equip",
+                      "TargetNodeId": "00f6c66e-20b9-427b-88c7-2e8ec8f3b8a5",
+                      "Conditions": [
+                        {
+                          "Key": "852225d0-bb86-ecd1-73d2-cf190f94ecc2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "7ec2dad3-3560-ded7-278f-50419017317d",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "417d6c2d-be80-dc48-1962-2cc3d4b85469",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "2a10e523-ba3b-0dd5-3b14-0bd625735eff",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "c5721ed2-e6f1-46c5-a0ef-540183b51b02",
+                      "Duration": 1999999,
+                      "MinTime": 1999999,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "Id": "65464a55-770b-cca0-997a-427359431d46",
+                      "Name": "Grinder_Equip->Grinder",
+                      "TargetNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Conditions": [
+                        {
+                          "Key": "7700eaeb-abc5-b224-bae0-12f38b1c9f03",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ac1af1ef-87fb-6d97-e209-141444bb8a21",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "00f6c66e-20b9-427b-88c7-2e8ec8f3b8a5",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 11,
+                    "Value": {
+                      "Id": "e7e5ba47-f58c-5732-c482-9bc7dbffcf2f",
+                      "Name": "LaserGrinder:Grinder->Grinder_UnEquip",
+                      "TargetNodeId": "bb198bac-4a82-4fa9-b205-003745fae9fe",
+                      "Conditions": [
+                        {
+                          "Key": "46f6e6fc-1678-d2bd-fec0-971967f511cf",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "bb6dbc4c-4743-8a38-479b-154008f22d49",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 12,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "1120d538-9f99-4a83-835f-fbf9a42934ad",
+                          "51037e4e-bb48-7f98-8227-cf695a92e0e5"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "d4b0f78d-2386-0722-b733-282237499b1c",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserGrinder"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "Id": "07626635-d338-b3dd-154d-f77a8a84e6b7",
+                      "Name": "LaserGrinder:Grinder->Grinding",
+                      "TargetNodeId": "1fd21e82-3671-d5b6-3e07-b8ec6fb42d03",
+                      "Conditions": [
+                        {
+                          "Key": "a4b3979a-0ea1-53a7-9443-2297cde42651",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "66e05090-c6b9-89fe-1c06-92e26f788e2e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 16,
+                    "Value": {
+                      "Id": "4f4ad2de-80b5-3354-a1c0-60ab210770c4",
+                      "Name": "LaserGrinder:Grinding->Grinder",
+                      "TargetNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Conditions": [
+                        {
+                          "Key": "87ed777b-158f-4c81-1855-deb4f647c9a8",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "ec4b1ee7-302a-a8bf-e49f-8dccd779e63a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "1fd21e82-3671-d5b6-3e07-b8ec6fb42d03",
+                      "Duration": 1500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 21,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "66c61705-3e5c-468e-ab58-4a2391b92ded",
+                          "381b01a9-38d2-553f-07f2-bacab71237eb"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "70f33044-97c4-4753-474a-c02488884baa",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserGrinder"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 22,
+                    "Value": {
+                      "Id": "8f8e2dc9-55f3-7ff6-1fcf-c68153afd83e",
+                      "Name": "LaserGrinder:Grinder->New Empty Node",
+                      "TargetNodeId": "437c84fa-7fa9-46ba-af61-9c7b89398ea7",
+                      "Conditions": [
+                        {
+                          "Key": "83145375-2147-9608-dc66-9f258285a5ed",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "153a9d57-1b53-dcd8-5f19-b917bd14f37e",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 25,
+                    "Value": {
+                      "Id": "e05579a5-0db6-03a1-ddbd-64473b3c02ae",
+                      "Name": "None->Grinder",
+                      "TargetNodeId": "bf23221f-a1f4-d27f-75e1-ea0d85526401",
+                      "Conditions": [
+                        {
+                          "Key": "49146e04-c0fd-31b6-6229-d54230c118f7",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "8721574c-5d60-1234-202c-0fb630e1008f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        },
+                        {
+                          "Key": "c75c9e88-bc9f-7e05-cbd6-09fc1b933495",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "950b037d-dfb4-ac1e-267f-3a8d9dee4dc7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "5d739dec-b995-c782-1ce8-1de1c58e35aa",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "3f95d7b4-8422-3a14-46de-47c2e5a8b56b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "c5721ed2-e6f1-46c5-a0ef-540183b51b02",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 16,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "6649bc8d-29a9-48c7-a152-efb9ea6864b4",
+                  "fb2d80a5-68b3-96be-2cb2-9531695a7aaa",
+                  "44150624-845b-41fa-ace7-4d52a7ff9ecb"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "bbcbdeab-63ac-2db7-bef5-3bfa898ec719",
+                      "Name": "None->",
+                      "TargetNodeId": "a37615d4-e1f6-44d0-841a-71fe08cce1b1",
+                      "Conditions": [
+                        {
+                          "Key": "9ee97bf2-2a27-4617-5c1c-e593eea26d83",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "b063d433-6d49-2aae-c322-eab32ba1e651",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "dfaaf9aa-8c6f-4ecb-8384-ddb9cf6074df",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 2,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "9182a4bc-5426-4b73-b4c0-71778312ba67",
+                          "e77501d2-ec07-a8b9-1f5d-891bff0efb84"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "1b8f8c89-2956-9579-7078-c33c0465ada5",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserGrinder"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 17,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "f47db0b8-1715-4b2e-91e4-1e1746f5fb7f",
+                  "cc3484f3-9614-449d-8b1d-b033839ab84a",
+                  "e19651ec-b8eb-4ad1-a19e-2f06f33e5735",
+                  "35ab11d9-68b5-48ab-a878-70de864eac40",
+                  "6dead7cb-21bd-49d7-8422-8821530fed72",
+                  "0d325875-bae2-4af7-a8ef-42ef47c60b24",
+                  "49b0baf0-f3d7-4731-9511-a873b4266dc0",
+                  "2d6eca86-c17f-491f-96fe-0c57cec70ee6",
+                  "23a16030-3cc9-4469-a8ed-c6ecabf41714",
+                  "09762518-ff18-4146-80fe-e1e29099b6d9",
+                  "8bbb85b1-3a04-87ee-d35f-0e41c6081ee8",
+                  "c58dc913-30d6-cd45-a5b2-5e28a34ddb41",
+                  "38a7f8f8-831f-32a8-277f-2fc25c89988d",
+                  "d250729c-588d-a286-7656-8bc1d0f288d8",
+                  "1d8b0bf7-c17b-225a-1cb9-3c7378e8eec5"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 10,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Name": "LaserDrill:Drill_Idle",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "Clip": "{G}8fdd7488-b482-3f39-c031-4256e8e8cf64",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 11,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.Mixer1DNodeObjectBuilder",
+                      "Id": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Name": "LaserDrill:Place_1D",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "InterpolationTime": 300000,
+                      "CaptureAndHold": false,
+                      "SmoothingType": "Exponential",
+                      "ClipData": [
+                        {
+                          "Key": "08600c10-60bc-8224-fb0e-f7107e41132c",
+                          "Value": {
+                            "Id": "35ef11ad-c6b3-4a34-4a7e-5da0c1d54f23",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "2ed1ee8c-70f4-b57c-c041-2b6a8a3b4a32",
+                              "Name": "Up",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}6ed8f9e8-9be2-4d7a-6136-ff946b3ca045",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 1
+                          }
+                        },
+                        {
+                          "Key": "85d5674e-2435-cec9-4e4b-41dd049c2d1c",
+                          "Value": {
+                            "Id": "ce9f71d8-5a43-af1e-f35e-b8816cd154e3",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "610d3510-e26b-904c-9f03-0167297ff374",
+                              "Name": "Center",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 0
+                          }
+                        },
+                        {
+                          "Key": "3a29fa4b-698f-bfc6-1be1-6200140586f2",
+                          "Value": {
+                            "Id": "ada9fdbb-3ffa-751a-71ce-6f9291930d6b",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "886fa468-63f8-6d1c-3e4e-e718b7a801e5",
+                              "Name": "Down",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}29709218-5a7d-8c96-fbff-7e681aa56713",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": -1
+                          }
+                        }
+                      ],
+                      "DriverValue": "LookOffsetVertical"
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 12,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.Mixer1DNodeObjectBuilder",
+                      "Id": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Name": "LaserDrill:Drilling_1D ",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "InterpolationTime": 300000,
+                      "CaptureAndHold": false,
+                      "SmoothingType": "Exponential",
+                      "ClipData": [
+                        {
+                          "Key": "dcbc2989-d104-bc99-5dd6-564abd2e6937",
+                          "Value": {
+                            "Id": "d5c79dcd-1366-eb7b-1351-d790a7c993fb",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "357401d2-bfd8-da25-e3aa-ac02608f80d9",
+                              "Name": "Up",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}6ed8f9e8-9be2-4d7a-6136-ff946b3ca045",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 1
+                          }
+                        },
+                        {
+                          "Key": "51a24c6f-1979-0ba7-f793-01d262359db2",
+                          "Value": {
+                            "Id": "ab24d7c5-adf7-0c0c-a922-ad006bc935ac",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "b3a807f6-4cdd-49af-0143-24eb8780b614",
+                              "Name": "Center",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}61860e62-2cab-3e88-5127-7015a088b68b",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 0
+                          }
+                        },
+                        {
+                          "Key": "fb83388b-8bf5-8e16-ea28-abaced972371",
+                          "Value": {
+                            "Id": "6384a6a8-4b1e-23c5-7fed-95762cc995a1",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "f1884dfd-ece2-2a24-2983-399938c4545d",
+                              "Name": "Down",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}29709218-5a7d-8c96-fbff-7e681aa56713",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": -1
+                          }
+                        }
+                      ],
+                      "DriverValue": "LookOffsetVertical"
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 13,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "Name": "LaserDrill:Jetpack_Place",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.Mixer1DNodeObjectBuilder",
+                      "Id": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Name": "LaserDrill:Contactless_1D",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "InterpolationTime": 300000,
+                      "CaptureAndHold": false,
+                      "SmoothingType": "FixedStep",
+                      "ClipData": [
+                        {
+                          "Key": "b456b521-9de6-de46-f5bb-b330ee07f5f7",
+                          "Value": {
+                            "Id": "1f149f87-2a85-f0e4-4b8d-c2d601fb3d35",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "3b8273be-0879-b5e1-bd3b-6622831c6459",
+                              "Name": "Up",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}6ed8f9e8-9be2-4d7a-6136-ff946b3ca045",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 1
+                          }
+                        },
+                        {
+                          "Key": "e19e56bc-64f4-5af2-8fd1-3b7524457390",
+                          "Value": {
+                            "Id": "f5fee004-74de-f176-80be-a28ab939b334",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "b080ecd3-56b7-184e-9b4e-cca5593694f0",
+                              "Name": "Center",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 0
+                          }
+                        },
+                        {
+                          "Key": "44584e06-8cff-217d-7b85-e1db7691e529",
+                          "Value": {
+                            "Id": "568dfeb2-d810-789c-f48b-1f2ce3168837",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "04bbbbb5-9f91-f448-6c91-b2e626cf3407",
+                              "Name": "Down",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}29709218-5a7d-8c96-fbff-7e681aa56713",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": -1
+                          }
+                        }
+                      ],
+                      "DriverValue": "LookOffsetVertical"
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "4686652e-b9fd-3887-481f-6b4a36d24312",
+                  "c90b4785-74a3-9d16-fd6c-be2ce938deff",
+                  "85771e15-bb47-5efe-2493-870d5faccfa2",
+                  "132e4925-c792-529b-5b99-ad7672cc8b70",
+                  "2a1d5f48-eae1-f37a-9dfe-f8010c1606e3",
+                  "9a77f561-88d4-c827-22b5-024516bda89f",
+                  "485af285-1609-da3c-73bd-0f1b27815a26",
+                  "9e70df30-1bed-b1f0-5c26-6563885b9e4f",
+                  "5ba30deb-5b39-4326-1be0-ad38a374df8b",
+                  "a767f4df-c074-af1a-e116-0b8d1bacae77",
+                  "205b3096-a99d-486f-a021-c4e8d5f04f60",
+                  "a9e7165f-7f15-4396-4342-4a3b7d729cca",
+                  "605272f8-5c21-44f1-9a78-4de3438861e3",
+                  "266257dd-4bb5-47ac-ab01-357c65972083",
+                  "7474a23e-fde9-1a7f-beae-a6cf4539fa33",
+                  "e456f77f-80e4-46d4-9d5e-c2fe878f1d60",
+                  "672153ec-6ad5-d9c4-72b7-e17cb78d7b05",
+                  "2f7f17d1-2ead-4d7b-8661-87a429dc1e53",
+                  "8cc635a7-3306-d0e2-f9f5-9ee08878d1b4",
+                  "ffea439b-1404-4883-ad2e-9c6e01a39894",
+                  "ea93a8f7-0f5b-4aa5-ab50-f2c780f90b7f",
+                  "4d63a0b4-5175-6724-1014-159025fb7ff0",
+                  "b5b9f4aa-010e-484d-bc0f-772ddbea2383",
+                  "4f6291d5-99a9-466c-f860-3d899e4c1de3",
+                  "4fe67b71-3dfd-49e7-b64f-559e8e93682e",
+                  "b53a6995-8499-1c31-a2c5-f9f0e97ad6e7",
+                  "62bc9572-76d7-4765-9b92-03275997d1ea",
+                  "d8a26481-1510-419b-a5b0-6648f8831669",
+                  "c95ac520-8d5f-43d5-9ea9-a3718cd81540",
+                  "548e64b6-fd83-450a-bff7-ad21efa9ca94",
+                  "aac4c2d4-3664-47fd-8b50-2df9f7ca788e",
+                  "eac784fd-e9b7-fd51-44ca-e4a977c8cea7",
+                  "9d5943eb-8711-4f73-a2c7-8a01f5bf1c86",
+                  "a405e90f-27c5-4fa2-9f9e-51d5b1b406e8",
+                  "3d13f464-3d6f-0e01-5f30-ce17886e5b00",
+                  "402405c5-c9de-4751-ae88-88c9d5388f20",
+                  "5cc11d91-796e-374c-b18b-ae7466d16219",
+                  "e0f5ca2e-a2d6-42be-b0db-142ade50e45d",
+                  "0b596de7-34dd-42a3-71dc-55cfd1b4057c",
+                  "a5ddb87d-dbe3-431b-8d3a-5aedca256526",
+                  "413b19ce-4e22-d124-e411-293413f0138a",
+                  "a5b870d0-a309-45c3-b2a5-5b028390faaf",
+                  "8f443116-37c1-a5e2-bfb1-f1110b74f127",
+                  "2efb7d7d-afd3-4d1a-b1b7-080afb43be1b",
+                  "d386b5db-cc20-9637-091d-0d05c80f8a40",
+                  "3460e8dc-ad41-4139-ac9f-bc87c8469d44",
+                  "e3acc76f-4d83-6aca-2166-35967ffd1480",
+                  "1a06b16e-21f7-4ca6-b3d5-035dd76f4d48",
+                  "37316e7a-00ae-6d15-53fd-8f86d1483b45",
+                  "fbd5b4e0-0aee-4c40-a622-69b3d4eb8c73",
+                  "73a3af49-6e65-8962-402b-0ad03e5e56aa",
+                  "32bbd671-6b9e-4174-8398-02ed24737519",
+                  "4fa984db-47b1-9999-58d6-2852b655e21c",
+                  "72932c45-8d6a-4836-93e9-62864ffad86f",
+                  "b7e6b9d3-9871-91d9-266e-10314bf59eb3",
+                  "93527531-e677-4180-820d-426e0dc53c72",
+                  "98785e54-7cf8-d7b5-4314-5fc995c58ac0",
+                  "cbddfb08-063e-4c0c-9684-36ccfad659c9",
+                  "94f1fa47-be0b-3d25-00be-3ea342314dfc",
+                  "863d2291-5db3-458a-82ca-fc255a3d9f5c",
+                  "18fd3947-b6ef-2173-dc58-fbd1c8685b43",
+                  "69170d25-453c-4eeb-bd16-f52b1d89d6de",
+                  "4581a7f6-2e1e-37db-f1f2-ee9375349ae3"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 0,
+                    "Value": {
+                      "Id": "bc5e402b-62e5-3b8b-305b-6de0e4307a95",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "d8087819-922d-4671-8f39-29bdb6bf4341",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "3a24b21e-05aa-df29-48b3-e1befd7add57",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9cfe8da8-10f5-8bb1-3f64-705c954111c2",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "7aee63cd-a40f-e3fa-4867-6835771f042f",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "TargetNodeId": "d8087819-922d-4671-8f39-29bdb6bf4341",
+                      "Conditions": [
+                        {
+                          "Key": "b7a91997-344c-66d3-6a68-b6bd106dfe44",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "609f83f8-160e-c68a-3624-652094b9eed1",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 2,
+                    "Value": {
+                      "Id": "1f9021bd-438f-331a-9e73-77baba74ecfa",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "94a212f5-6153-47bb-9fd9-cd3ab369c5f8",
+                      "TargetNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Conditions": [
+                        {
+                          "Key": "3ff0a07b-982a-81cf-166a-faa42498e63d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "4564f3f6-eae9-2de5-7ec0-3859bcb7d239",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "0d8ab4bd-2d06-ca54-d1e2-62ad22d86e8b",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "TargetNodeId": "94a212f5-6153-47bb-9fd9-cd3ab369c5f8",
+                      "Conditions": [
+                        {
+                          "Key": "e755e0e5-bd37-eda2-9e69-d5d740013f1a",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "88d0a87d-ae11-1d4c-d1fe-5544ee366c98",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 4,
+                    "Value": {
+                      "Id": "af9df8da-ffc8-8d6a-104e-347428d3e277",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "b9732710-c486-4b0e-9e3c-8085f58226fe",
+                      "TargetNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Conditions": [
+                        {
+                          "Key": "7f4275ca-67cb-f46d-231b-07566610ef7b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "5cf6224d-981c-cf13-0c9f-9b599e6649b4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 5,
+                    "Value": {
+                      "Id": "86852264-ac46-2f66-0601-51085302d9f6",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "TargetNodeId": "b9732710-c486-4b0e-9e3c-8085f58226fe",
+                      "Conditions": [
+                        {
+                          "Key": "4859f410-3fe0-f9b2-d47e-3a998fb59823",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "7f7e0637-7e8e-24a1-ca2d-dac621f22b01",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 6,
+                    "Value": {
+                      "Id": "c1cfeb23-05be-616b-dcf8-04fd2c9d3195",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "67facf10-4c4f-4e18-88f4-9c376e8bdb4e",
+                      "TargetNodeId": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "Conditions": [
+                        {
+                          "Key": "bb2b9862-9422-3689-462a-3632fefeffed",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "00381ce8-ae07-1d10-f6f4-07a45651c599",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 7,
+                    "Value": {
+                      "Id": "e670b4bf-00bf-f239-2d83-2719eebaca09",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "TargetNodeId": "67facf10-4c4f-4e18-88f4-9c376e8bdb4e",
+                      "Conditions": [
+                        {
+                          "Key": "0d209fee-eef1-b858-cc5d-d3fd9c5a8fba",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "48001ff5-2c62-c488-a346-dc0b88c8e55e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 8,
+                    "Value": {
+                      "Id": "2aa2e47e-1e81-97b9-bdfc-f742b52403db",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "6b3db444-10ff-4597-9c7c-31f1927a07f4",
+                      "TargetNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Conditions": [
+                        {
+                          "Key": "d8bc2df0-2e8c-1f3e-e4ca-7849a8ad4ec6",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "f589c00c-0318-7328-ec0f-af3422e5f7a7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "Id": "501b7003-65f8-348a-932a-0c5bce59da6f",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "TargetNodeId": "6b3db444-10ff-4597-9c7c-31f1927a07f4",
+                      "Conditions": [
+                        {
+                          "Key": "c078eb7d-c557-1a23-dcf9-dd1aa9744cf2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "820a4c27-0d82-e71f-b6c3-6c2919718f22",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 11,
+                    "Value": {
+                      "Id": "859b5223-d81e-342f-b53d-1df046821df9",
+                      "Name": "None->Drill_Equip",
+                      "TargetNodeId": "874026c8-050f-476b-95d0-d10464cb940a",
+                      "Conditions": [
+                        {
+                          "Key": "3a5a3c3b-1dec-8ae1-226f-4185349b10e2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "57df9fef-f258-9d3b-78fc-93090dab4c81",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "86f419fb-a73e-12ce-4e54-f15988261a95",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "1097f834-4661-f2b8-dd50-ff9c85e7d45b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f65da100-b9f1-4728-8aed-3acad6d52461",
+                      "Duration": 1999999,
+                      "MinTime": 1999999,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "Id": "57885fb3-3708-0680-b6d8-5cbcd944be7b",
+                      "Name": "Drill_Equip->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "8b69fb39-d04c-e70c-e57b-bb9e6abc24fd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "3a605223-ce27-c1a9-787c-31f0dcaf200a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "874026c8-050f-476b-95d0-d10464cb940a",
+                      "Duration": 2999998,
+                      "MinTime": -2999998,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 16,
+                    "Value": {
+                      "Id": "cc501463-6647-a788-d5f7-79ec759d13ed",
+                      "Name": "LaserDrill:Contactless_1D->Drilling_1D ",
+                      "TargetNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Conditions": [
+                        {
+                          "Key": "32b23cbf-ad9e-2261-78a6-ac2f6b8f3da6",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "a57856f7-dd66-4aaf-8dc6-d5d61e9d3700",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Duration": 1000000,
+                      "MinTime": 3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 18,
+                    "Value": {
+                      "Id": "47d49330-6795-133c-31d9-cee05c9b6470",
+                      "Name": "LaserDrill:Drill_Idle->Drill_UnEquip",
+                      "TargetNodeId": "203db722-215d-4590-8153-6d3a61981eb3",
+                      "Conditions": [
+                        {
+                          "Key": "3e8cb321-6b69-80c8-b663-22110171b444",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "f57093f2-2890-7978-a4a1-f43796d5f7ff",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 1999999,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 21,
+                    "Value": {
+                      "Id": "da581c70-62de-12ad-14a4-84ed93965ff9",
+                      "Name": "LaserDrill:Drill_Idle->None",
+                      "TargetNodeId": "f65da100-b9f1-4728-8aed-3acad6d52461",
+                      "Conditions": [
+                        {
+                          "Key": "50cfa8a8-d007-a863-4363-59b1c36836b0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "d55dbb9b-866b-df1a-891b-f46d7473df6c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Sitting"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 23,
+                    "Value": {
+                      "Id": "c24199bb-abdf-2224-b3b0-48e295d31964",
+                      "Name": "LaserDrill:Drill_Idle->Drill_Sprint.animation",
+                      "TargetNodeId": "21aa6eb4-5cc5-4ef3-a9f1-904f0701a721",
+                      "Conditions": [
+                        {
+                          "Key": "1f999076-804d-588f-74b6-de3d78dd7299",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "d305bf38-fb5d-7ac0-d93b-7f2de948b825",
+                            "ComparisonType": "GreaterThan",
+                            "ValueKey": "VelY_driver",
+                            "TargetValue": 0.7
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 24,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "362fa68d-0482-47c2-a815-b8ed003ba314",
+                          "aae4ed3f-f11a-4855-84a8-87cff844f380",
+                          "8dd0ca2c-a744-f7a8-7ec3-69ecc9724879"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "3765b6a2-2386-0d87-0e78-a73f50331beb",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 25,
+                    "Value": {
+                      "Id": "5eef02fe-64cf-6b7d-66d8-ecc186847614",
+                      "Name": "LaserDrill:Drill_Sprint.animation->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "b4219741-0f36-ce62-cc31-158a419d3e7a",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "28be6b2c-870b-4293-2bb4-d9be6795cdeb",
+                            "ComparisonType": "LessThan",
+                            "ValueKey": "VelY_driver",
+                            "TargetValue": 0.7
+                          }
+                        },
+                        {
+                          "Key": "fcd06913-8f02-622e-4669-35e517392959",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "699a7c9f-9c20-3b76-a3d4-27bb7274cfbb",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "GroundMovementIntent",
+                            "TargetValue": "Sprinting"
+                          }
+                        },
+                        {
+                          "Key": "7ccf9e0d-87f2-d3d0-fa79-41f6ab2f68ee",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "76ab3f80-81c5-f603-73e9-ae370f0408ac",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "21aa6eb4-5cc5-4ef3-a9f1-904f0701a721",
+                      "Duration": 1000000,
+                      "MinTime": -1999999,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 30,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "1ce4bc58-8283-48b9-b558-0366701ebefe",
+                          "370eefd3-e2af-8724-384f-2a02e3b046e7"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "e5de5e7a-8cda-c119-26b9-7ccc0e9190c5",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 31,
+                    "Value": {
+                      "Id": "abcaa91b-5b7c-f2c6-7d0a-486356173c51",
+                      "Name": "LaserDrill:Drill_Idle->DropTool-Transition",
+                      "TargetNodeId": "4cd77b32-6715-4c94-be40-6d10e59738cc",
+                      "Conditions": [
+                        {
+                          "Key": "dbf660f5-2b54-9fc8-d9ba-da777e22560e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "a075242b-35c9-0c65-de51-9d29b496afd4",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 34,
+                    "Value": {
+                      "Id": "f0c985a5-23f7-a56e-ef8a-51f0edd32681",
+                      "Name": "None->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "9d7a1df5-51f3-7b84-16f0-59d4852d1cd2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "3649b20f-d96f-529e-2641-3c21f0e7b8d7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "61913ce3-5a8e-8991-1c0f-1dd6aa6de7da",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "086cca58-629e-f907-79cd-b32d29380013",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "e580c158-0800-3304-28b5-b52e0d7ee7ee",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9c0e422e-5cf5-ba0c-a552-3359a37b9979",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f65da100-b9f1-4728-8aed-3acad6d52461",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 36,
+                    "Value": {
+                      "Id": "2843dfe9-5303-023a-66fa-586f86cf1576",
+                      "Name": "LaserDrill:Drill_Idle->",
+                      "TargetNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Conditions": [
+                        {
+                          "Key": "72758aae-27d1-e029-7e9b-824837150277",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "6a5cca4a-4e54-2b61-ff5c-6686316c5b89",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "99182db7-dcd0-5d60-49e1-f3278496296e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "f2f443dd-9f14-b73e-d0d6-f0b870536c23",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Floating"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 37,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "6a546e20-a28d-40cf-aa3a-aa4e3f403e56",
+                          "f1c868d0-8738-5677-44cd-e6f03f14dc26"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "5638b364-be2f-f5b5-86ce-e0155c1dc650",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 38,
+                    "Value": {
+                      "Id": "dddc2000-dec6-6423-fc28-dd092738f568",
+                      "Name": "LaserDrill:Drill_Sprint.animation->",
+                      "TargetNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Conditions": [
+                        {
+                          "Key": "e9ed6832-1c53-db57-8829-8370ea8de4d0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "b0bdced5-2f8c-9083-62ba-04becf83228e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "c4f9e92c-3b81-3cea-b8aa-b15a28c32a28",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "1b8955ab-03f0-18cc-19ae-b20e6e936106",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "21aa6eb4-5cc5-4ef3-a9f1-904f0701a721",
+                      "Duration": 300000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 40,
+                    "Value": {
+                      "Id": "eda38c34-ffa2-22f7-38ff-d68292c2166d",
+                      "Name": "LaserDrill:->Drill_UnEquip",
+                      "TargetNodeId": "203db722-215d-4590-8153-6d3a61981eb3",
+                      "Conditions": [
+                        {
+                          "Key": "bde0a458-c718-dc77-67ef-697bb5dfbf8b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "175dd510-4801-7abd-dc6c-3ef4658054ba",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 42,
+                    "Value": {
+                      "Id": "bd652e9d-afb7-48fc-4069-de22c93f8ec4",
+                      "Name": "LaserDrill:->Drill_UnEquip",
+                      "TargetNodeId": "203db722-215d-4590-8153-6d3a61981eb3",
+                      "Conditions": [
+                        {
+                          "Key": "170f579d-4054-9ffd-9f01-a3d132068559",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "81631109-5bd2-48b0-b42f-3c440bcb901e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Duration": 500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 44,
+                    "Value": {
+                      "Id": "8cc12081-4988-1ccb-1b0a-772defc817c4",
+                      "Name": "LaserDrill:->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "5c262c21-ab36-e7b6-9d02-827f7decf91a",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "40856d6a-3954-fcbd-f2ac-d5346c671ac2",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 46,
+                    "Value": {
+                      "Id": "d4146983-540f-e393-6613-c2f895d07c7b",
+                      "Name": "LaserDrill:->",
+                      "TargetNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Conditions": [
+                        {
+                          "Key": "95a2fc51-c63e-720e-ce81-5fe81865f7d7",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "2867c869-e898-b27f-2319-30255bdbe4f7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        },
+                        {
+                          "Key": "47832490-a2ff-3834-8827-39c78fb57295",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "edd15ebc-74f3-21f4-c635-6957a665be1c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillHasTarget",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Duration": 1000000,
+                      "MinTime": 7330000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 48,
+                    "Value": {
+                      "Id": "35c0afca-5a14-e4d5-f4fe-237faa52fb0e",
+                      "Name": "LaserDrill:->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "d80fcf46-6dbe-645c-1cdb-574fe16e2e9f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e13e503b-4d09-2a14-5a94-38382386697e",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Duration": 2500000,
+                      "MinTime": 4000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 50,
+                    "Value": {
+                      "Id": "cd986c3a-1570-e1a1-d76d-ec5dfd622ad2",
+                      "Name": "LaserDrill:Drill_Idle->Jetpack_Place",
+                      "TargetNodeId": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "Conditions": [
+                        {
+                          "Key": "5797ecce-fd4b-d6e1-a46e-837dc963e760",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "a1ae1379-1a05-be0a-cffc-96b6f5c893be",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "bb7fa558-b9b4-90ad-5014-33e555a302a2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "f4b31460-c190-9a73-ec62-9848e22c02c8",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Floating"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 52,
+                    "Value": {
+                      "Id": "0db4f5a9-1fdb-3493-786e-c2a12b145d17",
+                      "Name": "LaserDrill:Jetpack_Place->",
+                      "TargetNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Conditions": [
+                        {
+                          "Key": "52a8ab7f-d98f-c9c9-6c3a-ef2100c31bfc",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "0b4afeb0-72a0-1928-e995-76240e6c8673",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        },
+                        {
+                          "Key": "ca0d8fa8-f6ee-bc6d-2aa8-14351c14ab63",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "bb1bfdd8-9ddb-5418-e3ac-c3d64291d8d0",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillHasTarget",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "Duration": 200000,
+                      "MinTime": 8000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 54,
+                    "Value": {
+                      "Id": "b43fae52-4a0e-8fcd-1d66-43f71a87175e",
+                      "Name": "LaserDrill:Jetpack_Place->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "c6713558-fce3-ecad-9da1-27a6534bc8b6",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "8bd65f05-96b4-2f26-1b37-30463d3152c0",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "c77e0c1a-a85a-47c5-a936-5deeb3423e78",
+                      "Duration": 2500000,
+                      "MinTime": 4000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 56,
+                    "Value": {
+                      "Id": "b8cb34b2-effc-c32a-81e5-838ace717cd1",
+                      "Name": "LaserDrill:->",
+                      "TargetNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Conditions": [
+                        {
+                          "Key": "bf0468fe-1aa3-9884-867c-ad12359c2709",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ca40eb84-3d72-62b5-884c-01f6be0fa770",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "cb61b790-88eb-0ba8-be17-9147ec2896c3",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 58,
+                    "Value": {
+                      "Id": "3d4b1e68-5664-d858-3fc1-b85d0bbc111e",
+                      "Name": "LaserDrill:->Drill_UnEquip",
+                      "TargetNodeId": "203db722-215d-4590-8153-6d3a61981eb3",
+                      "Conditions": [
+                        {
+                          "Key": "56ad4198-61bf-a694-abc9-3626373f8330",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "d70a9f25-1bfe-3715-91b4-ec4b0d5a0f44",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Duration": 3000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 60,
+                    "Value": {
+                      "Id": "ebd16489-362b-ceae-47a7-495089d5678e",
+                      "Name": "LaserDrill:->Drill_Idle",
+                      "TargetNodeId": "0fa5bb51-0e7b-05dc-e8eb-c17d227b8fa5",
+                      "Conditions": [
+                        {
+                          "Key": "5bb9d94f-f391-ff80-2883-6bc2ff5bc2d6",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "36a2549c-4a90-29a4-935f-57be854a54ee",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Active"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 62,
+                    "Value": {
+                      "Id": "6b9f3108-bdaa-1bfc-3c4a-1077d8b409aa",
+                      "Name": "LaserDrill:->",
+                      "TargetNodeId": "2907889f-9e2a-0712-aeba-dcf544cc934f",
+                      "Conditions": [
+                        {
+                          "Key": "5613cdb7-febc-1d28-b832-76f5bff74b86",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "b92bf326-d807-ac6d-47fd-80442bfaf758",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "364610b1-21ae-7854-4984-19c372407e7f",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 18,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "99f50862-efea-4948-93b8-95be38d72d03",
+                  "bca14464-8d1d-4870-92bb-64d540b103c2",
+                  "9275fa2e-0e3a-444d-a6d4-9e5d2e5539e3",
+                  "16aa19b7-b49e-4065-b2d4-3cdeffe28822",
+                  "64b51c22-f5e2-471d-a9d4-7624d3fae8a1",
+                  "71f81aed-6d27-459f-89af-b2fcab783420",
+                  "d5d93f95-1056-4b75-b8cd-88f185210d8a"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "1e6898f9-ef8d-78cb-f463-8a4d048f0052",
+                      "Name": "None->",
+                      "TargetNodeId": "9f03dbfe-4f38-4d79-8e04-b2542ae9e015",
+                      "Conditions": [
+                        {
+                          "Key": "771513f2-9489-5088-3a33-78bfe741c889",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "8b2078aa-62c0-98f9-2300-fe8dc6dd961a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "d6731c00-7346-3c8b-4fcd-bee047dd209f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "776d45b6-ae45-873c-d463-099421b9434c",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        },
+                        {
+                          "Key": "9fd85e68-785d-9411-f1ef-eb372fa8aea8",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "19dbf1c8-1a6d-b16f-8e31-55b0b3a0d13e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "fb0178f9-96de-4989-8b1c-f48288d34dbf",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 3,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "b3bb9120-6fe9-4702-965e-17038ebb8a81",
+                          "53b94825-b76f-ba02-b913-87ac04415e17"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "b78bdbc9-34dd-8244-487f-2d86d0adfd09",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 19,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "97b37af8-2c12-467b-b359-6f555b1ba66e",
+                  "1a4f1d23-4b18-44d9-9132-2aa858241038",
+                  "0377cc4b-0ab3-49db-a912-a1602c622e9d",
+                  "3f6fa7a4-e0bf-4c36-856b-fd9b1178bf7c",
+                  "695d8aed-4411-4001-b936-6326c2c371b8",
+                  "1204963a-f57d-4c5e-ab32-6e531e7366b7",
+                  "3cf672b4-395e-4ecb-9885-cc1e284611d7",
+                  "ba59b663-3f4c-4bcd-bf9e-2c67ab23b133",
+                  "75e2b9dd-dec0-4fa1-8308-f524a5c5c39e",
+                  "90ee7aee-899e-497c-bdc5-2a2a0bba4829",
+                  "b9a7a13d-d554-4499-920b-4d6085594e99",
+                  "68495f71-b7a3-4da4-97fa-9cadf4fcfc86",
+                  "e79e02c3-28ec-4750-8255-6649e72ed52a",
+                  "02a65c25-e37f-7807-8e8b-ea73409f8623",
+                  "23b08549-ed59-24a7-b4a9-202351445260",
+                  "e3161832-6503-dbd3-84ff-ff9ecd2bcef1"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 13,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Name": "LaserDrill:Contactless",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.Mixer1DNodeObjectBuilder",
+                      "Id": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Name": "LaserDrill:Place_1D (Copy)",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "InterpolationTime": 0,
+                      "CaptureAndHold": false,
+                      "SmoothingType": "Exponential",
+                      "ClipData": [
+                        {
+                          "Key": "7d756854-b736-8d90-f30e-4083716c0e20",
+                          "Value": {
+                            "Id": "27b449c3-476c-76a8-0d25-1a5bdea99f59",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "dd15c7b0-e3ee-7a6d-9c2d-c597b84496f7",
+                              "Name": "Up",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}6ed8f9e8-9be2-4d7a-6136-ff946b3ca045",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 1
+                          }
+                        },
+                        {
+                          "Key": "568cbff8-c83b-3b6b-348d-15108196374f",
+                          "Value": {
+                            "Id": "6bfc74a2-638f-f7d3-bdb8-3fe0e06d3cc7",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "25aac4f4-08ac-4cff-b27e-410ff0b029fc",
+                              "Name": "Center",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 0
+                          }
+                        },
+                        {
+                          "Key": "cbd6aa5e-3526-0877-608f-2e69b06a27f1",
+                          "Value": {
+                            "Id": "c713f062-cf4c-9b6e-4755-e2fec8c375ae",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "d46e573a-13b0-af49-25c6-1a6ea447e334",
+                              "Name": "Down",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": false,
+                              "Speed": 1,
+                              "Clip": "{G}29709218-5a7d-8c96-fbff-7e681aa56713",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": -1
+                          }
+                        }
+                      ],
+                      "DriverValue": "LookOffsetVertical"
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 15,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.Mixer1DNodeObjectBuilder",
+                      "Id": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Name": "LaserDrill:Drilling_1D  (Copy)",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "InterpolationTime": 0,
+                      "CaptureAndHold": false,
+                      "SmoothingType": "FixedStep",
+                      "ClipData": [
+                        {
+                          "Key": "0ba2cd38-abd1-284f-b4b5-4c8093a7cc14",
+                          "Value": {
+                            "Id": "86f1126b-9cef-8416-b9af-83ea84f24916",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "082d0b69-d3e8-dae2-6c20-ec863716ee6d",
+                              "Name": "Up",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}6ed8f9e8-9be2-4d7a-6136-ff946b3ca045",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 1
+                          }
+                        },
+                        {
+                          "Key": "4ee0e9f5-8fc8-153a-3c8b-34057138d39a",
+                          "Value": {
+                            "Id": "ed734806-d739-b4d5-2f2f-1214058cc31e",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "3985f45a-cc3d-cc3d-0d27-4c135bfa761c",
+                              "Name": "Center",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}61860e62-2cab-3e88-5127-7015a088b68b",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": 0
+                          }
+                        },
+                        {
+                          "Key": "de98b199-2ead-5c4c-0eb0-c484d14879ad",
+                          "Value": {
+                            "Id": "fa7353a4-8f0c-4faf-b008-3d587f2726e4",
+                            "NodeObjectBuilder": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                              "Id": "6450dee7-2453-9e2b-eec7-7bf1571ae6b2",
+                              "Name": "Down",
+                              "RagdollRequests": {
+                                "RagdollLegs": null,
+                                "RagdollLeftArm": null,
+                                "RagdollRightArm": null
+                              },
+                              "Loop": true,
+                              "Speed": 1,
+                              "Clip": "{G}29709218-5a7d-8c96-fbff-7e681aa56713",
+                              "FPVClip": null,
+                              "RandomizationClips": []
+                            },
+                            "TimeScaled": false,
+                            "Position": -1
+                          }
+                        }
+                      ],
+                      "DriverValue": "LookOffsetVertical"
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "82e62833-744d-e4cb-5269-5c2f972219bd",
+                  "a66df7e3-49e0-4d3a-db87-0c54d7f6548b",
+                  "1bb2db52-f1b1-95fa-639c-406616295103",
+                  "1883b48a-c8a2-126c-47a3-5270ab04c128",
+                  "182c6813-2ad7-905c-2221-913e0edebe44",
+                  "10135880-2ffb-5dd4-2170-507a83c64499",
+                  "fa04abdb-28b8-47af-8b46-37ad08ee20ae",
+                  "238fdda4-6ce5-0f85-154e-a514b43e535d",
+                  "c0f2aa61-616a-4121-ad7e-6a30b381d818",
+                  "d173c94a-cd12-2f00-8d45-5277a9cdd792",
+                  "51a6c792-d2df-4292-ae35-fbb00a38ecc1",
+                  "043a86b5-9eb7-4952-bc7f-dc3d9ba803c5",
+                  "b6bc9028-22cc-46d1-a6d0-4d6a1b530739",
+                  "507d215f-d3b6-4136-8cf6-87545d32e417",
+                  "030481cf-b7ec-49ea-b51d-1c563c93b883",
+                  "63f404c3-783e-41ee-98a1-87ccb5d2d381",
+                  "9f2752c2-4600-4c1b-b86c-fed79f0ee7e6",
+                  "39d2f004-4ec0-f9f4-14f5-90280a776f5a",
+                  "4baa8622-e6b5-4a18-997b-b06f6d8e6046",
+                  "ac6dce9f-23db-4261-baf4-a18af71b2d4e",
+                  "faa36a37-d634-8f76-c9c7-b382818e7647",
+                  "0fa7873e-39b5-4178-97a6-a7bd427ad578",
+                  "e3bffda7-3d1f-450c-b010-72f003e06800",
+                  "098854c7-cabc-44ee-82cc-f18fc2b7da4c",
+                  "f083d9d8-f4b1-593d-5351-5a312d93108d",
+                  "68627289-2e8b-4727-9d51-c63ea49a3ec5",
+                  "99ccd9e0-6618-4ce5-b1ab-985cd85033e7",
+                  "dbf2aad0-62dc-4669-9445-7d779369c91a",
+                  "9b215214-dc8e-60c4-682e-6b3fcfe16a46",
+                  "f731df2a-4a22-413f-93e3-975edb82f575",
+                  "35c90d09-d09c-423d-baa8-9e459a20a847",
+                  "56c14f95-ec76-45f3-a720-c5817304d922",
+                  "aa56c0d9-0d28-4d74-bd84-7e87f537ecb4",
+                  "52556f06-7c3d-4a8e-a310-8a992f628656",
+                  "50c883a6-9ec1-4b03-97e2-497aa4f6e1d1",
+                  "4f0ee07b-c6a0-403a-8a76-fb0b502270f0",
+                  "ab51a4b5-3522-ba68-10cf-d3a53e8b42a6",
+                  "3221efcc-6678-4f2b-9dc4-a9aab6316654",
+                  "2a3807a8-8b31-8363-113a-23098257c61d",
+                  "463bed65-0e3f-4702-8cb4-e1f605b24736",
+                  "dcdecfd9-04f8-7c76-d339-b7654f919e32",
+                  "845357a5-ff32-4ab5-9d10-55412d65280e",
+                  "f82c4630-be99-f931-bc4c-526e5bb93b63",
+                  "82080dcc-6aaa-4f03-9a53-d0b358be1a77",
+                  "230f05e9-0dca-8af3-33ef-8641b7c8e21b",
+                  "e12901f7-ba82-4260-9a5e-15519bccdd79",
+                  "4ccebc82-a561-7b94-366c-df0b88827e1e",
+                  "b4f707e8-aa3a-41d9-ab86-f9e19a5d9a0a",
+                  "ce47c5fe-3a26-423e-1d17-8e68953e979a",
+                  "90679dc7-f4e9-4f93-aba7-59c1f65d92c4",
+                  "bf1494b4-4a1c-42b1-8389-f5cb3d90d2d6",
+                  "fb454b9a-aa90-dc26-cb24-d7c0ade807f2"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 0,
+                    "Value": {
+                      "Id": "8a6ee095-eb4b-77e1-ff85-9bf2f50f4a48",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "1856777b-199a-48a7-a180-a0d9d9577284",
+                      "TargetNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Conditions": [
+                        {
+                          "Key": "6e821c59-aa6c-b53a-34bb-4d063b8ee3e4",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "13107789-35e4-4c59-a52d-65373af44e89",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "083bd631-80ee-fdc8-0a48-fc9e7e527329",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "TargetNodeId": "1856777b-199a-48a7-a180-a0d9d9577284",
+                      "Conditions": [
+                        {
+                          "Key": "b871f6d0-605c-0370-c9d6-746603820bd0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "251022d6-6141-2357-abf5-3d4d2f5abb8a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 2,
+                    "Value": {
+                      "Id": "53e4b6b0-436a-02a4-ce52-dd9a762b4fc3",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "aa135e55-9b94-4c05-816a-8fc220bb6d2f",
+                      "TargetNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Conditions": [
+                        {
+                          "Key": "78af232c-0f48-9df9-9c13-8e7b9b96349b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9e4fb231-5e8d-339e-5d7e-dbb732e288f7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "443f728e-2328-3e6b-c990-458fa3c32dfb",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "TargetNodeId": "aa135e55-9b94-4c05-816a-8fc220bb6d2f",
+                      "Conditions": [
+                        {
+                          "Key": "aea1e18d-34bd-40a8-5dab-ba04326009a2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "37723bee-06c6-9040-2b03-7b1b76d287d2",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 4,
+                    "Value": {
+                      "Id": "9baac5fa-7d10-a96b-60ae-aef45ea5fe33",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "71ed21ff-4299-468c-a0b1-064ecdf6b080",
+                      "TargetNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Conditions": [
+                        {
+                          "Key": "8422c5e6-5de2-bd79-439f-e80796455db7",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "19aa1aff-608c-38a1-5b25-4a732d01ca37",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 5,
+                    "Value": {
+                      "Id": "ef0cdcb6-e801-5926-46db-b563fea2ba83",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "TargetNodeId": "71ed21ff-4299-468c-a0b1-064ecdf6b080",
+                      "Conditions": [
+                        {
+                          "Key": "20f5eb1a-0c17-cc27-acdd-a8c89e981f74",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "6c046001-9f3f-39bf-a6c8-5f60b2fd6591",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 7,
+                    "Value": {
+                      "Id": "68dc39cf-f988-ded8-e1b9-234a83d7decd",
+                      "Name": "None->Equip",
+                      "TargetNodeId": "d4b9bb6d-38dd-490b-86dc-e64651785aa9",
+                      "Conditions": [
+                        {
+                          "Key": "d3b438fa-24df-ff9b-e747-43dc7cb444e4",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "3980899e-dfb6-10b1-c4c8-44dc66852535",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "62f75e8c-3902-0311-a27c-7b7439ad4745",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "a6c84f01-8217-071b-14d6-5dc6ad45f9c1",
+                            "ComparisonType": "LessThan",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0.1
+                          }
+                        },
+                        {
+                          "Key": "c779674c-df99-0c73-5e0b-443a3ada7e9c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "47b36617-22c2-8f4c-a189-cddb65021a01",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "d656ad17-6225-c730-f8e0-8ea211a451e0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "256ed57d-795f-ca1a-60b8-1b6a68c809db",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Jetpack",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "328f784a-bc6a-a694-6368-383ea7f1db22",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "16fa9867-8b8a-eed8-0949-77cb10cb432e",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Falling"
+                          }
+                        },
+                        {
+                          "Key": "6ddce15c-dfb8-5078-1766-f3c4348ce8e9",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e9e09a25-b953-7f0c-af6b-b8e037f5b4ab",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Jumping"
+                          }
+                        },
+                        {
+                          "Key": "b4257619-c5c6-92d3-6e2b-e7cd5955e323",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "fc743a2a-7666-e374-64e5-00c80926f080",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "8b78f087-d8cc-4dc5-a2f0-bb34529dfb9b",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "Id": "5e5cf6b2-6261-cfc4-879e-58c406694048",
+                      "Name": "Equip->Idle",
+                      "TargetNodeId": "b0745204-f159-4aac-9bcb-56891ac64f93",
+                      "Conditions": [
+                        {
+                          "Key": "e8ba5903-6471-f458-9241-db9846291969",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ba5b332f-6d6b-ec02-d38d-d249808c7974",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "d4b9bb6d-38dd-490b-86dc-e64651785aa9",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 14,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "22e314a2-ee36-41de-a713-d4bbb33c39d8",
+                          "be5acef0-9919-4f8c-99f8-849edef06b1d",
+                          "9ff9c586-3e88-ac83-e85b-efafd380dd91"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "2142e360-4d90-3480-ae7b-601058b89732",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 17,
+                    "Value": {
+                      "Id": "cbcc16c3-163f-d817-92be-8a765ba80c72",
+                      "Name": "None->Idle",
+                      "TargetNodeId": "b0745204-f159-4aac-9bcb-56891ac64f93",
+                      "Conditions": [
+                        {
+                          "Key": "b10f2ae8-3a49-a6ea-92e7-4202b8e1632c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "3c6db60f-2420-cbba-41c4-175b4c7af1bd",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "5e12a288-f922-6b40-758a-f05039706c91",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "f5c37a7e-86fc-5228-02dd-98816eb0ab82",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        },
+                        {
+                          "Key": "00310a4f-4f5f-d859-bf4c-c9ba2c46b9b8",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "927e64aa-7894-ad95-267c-b0f8c9f09a95",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "7cd96a29-17e5-963e-385e-19ede29c14b5",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "0f4286c0-8d96-f933-5121-a852a4ca786a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "OnGround"
+                          }
+                        },
+                        {
+                          "Key": "46251e38-ca40-4a36-76e0-b946e847938d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "41ca7e7e-d2d2-b67f-bc61-000923c0b870",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "12b0002f-ea92-fbf0-d731-2d7b82adefcd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "b05fb46b-aee3-4974-1a37-6af137e7587a",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "8b78f087-d8cc-4dc5-a2f0-bb34529dfb9b",
+                      "Duration": 3000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 20,
+                    "Value": {
+                      "Id": "d4fe8233-578d-7fd2-a28b-b485f7131359",
+                      "Name": "None->",
+                      "TargetNodeId": "99283aab-4462-4388-9b29-4963f2fc6f4f",
+                      "Conditions": [
+                        {
+                          "Key": "bafdcaf6-3d00-062b-a389-ccbfb16aa550",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ef862687-9a9f-c9e5-97e0-b49586afef4c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "GroundMovementIntent",
+                            "TargetValue": "Idle"
+                          }
+                        },
+                        {
+                          "Key": "b78d4d79-e50d-3890-436a-8e9ce962d60b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ca975992-c3a9-bd2a-9052-ae29562f39ab",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "02c2d385-4d6f-9952-22c8-ef1cd9b74155",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "37720440-0daa-60cb-cc48-aaf149a2d65b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "8b78f087-d8cc-4dc5-a2f0-bb34529dfb9b",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 24,
+                    "Value": {
+                      "Id": "26fda3c8-8c2b-a0eb-235d-15bd17512c9e",
+                      "Name": "None->Sprint",
+                      "TargetNodeId": "fed309ba-17a1-443a-bd48-1ecb99fe8d30",
+                      "Conditions": [
+                        {
+                          "Key": "c74af996-de7e-a4a3-dc89-609281b2979b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "fafe8aea-dc28-b222-6c1b-008f8e972611",
+                            "EqualityType": "Equals",
+                            "ValueKey": "GroundMovementIntent",
+                            "TargetValue": "Sprinting"
+                          }
+                        },
+                        {
+                          "Key": "b26ccfab-48be-e553-9f21-155c6cea635c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "c62a89cc-515a-22d0-c71c-352d7e31ef06",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "8b78f087-d8cc-4dc5-a2f0-bb34529dfb9b",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 28,
+                    "Value": {
+                      "Id": "6f2da492-8d49-f849-37a3-633c18cf0480",
+                      "Name": "LaserDrill:Contactless->Idle",
+                      "TargetNodeId": "b0745204-f159-4aac-9bcb-56891ac64f93",
+                      "Conditions": [
+                        {
+                          "Key": "86b928f6-48b5-e77b-2706-1ba7b1f7381e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "5805723a-d3dc-8dfa-93a6-02d93007cf95",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 32,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "2c86befd-c120-4e54-9a43-4ac7ee3cf217",
+                          "6e52009e-e963-e451-e06a-5c8396ac4ce4"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "f55f9066-7388-a47b-04bf-45ef5e84be1f",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 36,
+                    "Value": {
+                      "Id": "2c3b2df3-d5ab-c5df-1de9-19a0087c4f31",
+                      "Name": "LaserDrill:->None",
+                      "TargetNodeId": "8b78f087-d8cc-4dc5-a2f0-bb34529dfb9b",
+                      "Conditions": [
+                        {
+                          "Key": "1d89cbe7-7946-a747-416e-aeddf2352d3b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "1b496421-45dc-6d06-ea29-968d760f4197",
+                            "ComparisonType": "GreaterThan",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 37,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "48fbd2b7-9d48-4925-8e35-1e38867f7773",
+                          "9f2db9d3-8cb9-473d-80ca-4412f3657b17",
+                          "c532394a-5bf0-eb65-943d-6acdc7e24f6c"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "27387b2e-6c7c-4732-efe6-3956135a2678",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 38,
+                    "Value": {
+                      "Id": "ab7a1997-e961-3aa8-3ada-09c1910e0290",
+                      "Name": "LaserDrill:Idle->",
+                      "TargetNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Conditions": [
+                        {
+                          "Key": "c8a6b21d-4d7f-f97a-cee3-cadbf09551cb",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "1722f45e-d5f0-4276-cfc4-a84c99024b14",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "43291ded-0ab5-1661-9c5d-caee8890ed99",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "404c9f87-ad9c-9c5f-778d-a432f7b7e258",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "d30705b9-85a0-76d2-470c-2f6211c04377",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "bcdbb1c1-d5ff-f08d-e51d-f9ee812afcfc",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "b0745204-f159-4aac-9bcb-56891ac64f93",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 40,
+                    "Value": {
+                      "Id": "15fa4fb7-eaec-dbe3-43e5-ee9e06246626",
+                      "Name": "LaserDrill:->",
+                      "TargetNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Conditions": [
+                        {
+                          "Key": "c0d505ee-ac69-13fa-e147-ee199c3be741",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "539fab07-d867-f9d7-ee2e-d7edb41eb616",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Duration": 200000,
+                      "MinTime": 8000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 42,
+                    "Value": {
+                      "Id": "cb5755db-2182-3780-f292-a4d6ac548822",
+                      "Name": "LaserDrill:Contactless->",
+                      "TargetNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Conditions": [
+                        {
+                          "Key": "4d324ab8-4b0f-d114-ac8d-e757500dd1c2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "059e6069-c73f-9ead-ee56-e18546c2df92",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Duration": 1000000,
+                      "MinTime": 3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 44,
+                    "Value": {
+                      "Id": "396ae1bc-60b6-7ccb-0031-d23f9d07bd9e",
+                      "Name": "LaserDrill:->Contactless",
+                      "TargetNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Conditions": [
+                        {
+                          "Key": "61891163-04e9-1e2d-2f4d-951d6ae7383c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "c8091dbf-fd77-6e8e-358d-3350121df193",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 46,
+                    "Value": {
+                      "Id": "5376ac06-6777-fdab-ee70-fa670a505eb5",
+                      "Name": "LaserDrill:->Idle",
+                      "TargetNodeId": "b0745204-f159-4aac-9bcb-56891ac64f93",
+                      "Conditions": [
+                        {
+                          "Key": "bb9fcc37-b989-2700-10a3-ccf7bfe063c1",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "f1fc6417-4417-6d32-d58b-e8e0f0eb3552",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f1997fdd-0960-67e8-525b-5951353c967f",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 48,
+                    "Value": {
+                      "Id": "8758ad67-a4c8-8ddb-74e1-f1c826520a6c",
+                      "Name": "LaserDrill:->Contactless",
+                      "TargetNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Conditions": [
+                        {
+                          "Key": "abb815ae-c7bb-49c8-a4ae-81ebaf23df13",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "b233406b-129c-5f00-5fc2-c8d593a01f68",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Duration": 1000000,
+                      "MinTime": 2000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 51,
+                    "Value": {
+                      "Id": "33c97039-0163-c520-0e01-6b0bdc034dc6",
+                      "Name": "LaserDrill:Contactless->",
+                      "TargetNodeId": "ffd11c9b-348f-de41-1485-921323559f3e",
+                      "Conditions": [
+                        {
+                          "Key": "3da95abc-de0b-277d-3153-81c06d9c901e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "0d0ef995-6eb7-ea79-207a-a6988683c83d",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DrillPunching",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2fc81c9e-ab58-dba1-01f4-c91919df1cb8",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 20,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "27da9465-b2c4-4597-9e73-048d2ebe2ab7",
+                  "4b927638-b955-97b3-7c59-777321e756c8",
+                  "bbc74ae0-4b23-446d-b07d-8746f977392f",
+                  "a8d34d7b-23c4-40d8-89a5-2cd94a92d62c",
+                  "a3fd28da-abf4-4266-bd3d-1a37f4cabab0",
+                  "6edac80d-9262-42fa-9152-21c308c8bb93",
+                  "490424af-c7a5-4e08-b614-738b4b5b406d",
+                  "43dfdadd-6246-40ef-91e6-44932ac08fe7",
+                  "48ea22ef-40cf-40a2-b796-21b8de025d1d",
+                  "d24ccf88-f461-406d-bb76-66d359ce8770",
+                  "2e8c9249-2761-436a-aaaa-6d942ced9af5"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "68e8f297-6034-7c38-638a-489173e8a3b8",
+                      "Name": "None->Drill",
+                      "TargetNodeId": "9c7d0fce-3e32-4326-8aa7-e0098a7f6cdc",
+                      "Conditions": [
+                        {
+                          "Key": "d436c362-a3c3-c094-f5be-938e362704dd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "769e8cd1-a42f-b0fd-1de2-edd8711504fe",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "e53a7ef1-7860-0006-0aa6-a4a4dae99289",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "5cd19f4f-64ec-6159-380d-58613945731a",
+                            "ComparisonType": "LessThan",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0.1
+                          }
+                        },
+                        {
+                          "Key": "537bb94e-3a10-8c97-2ead-1ff28e6a3b5f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "c379dd74-20d2-f429-95d1-27d669e38ed7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "OnGround"
+                          }
+                        },
+                        {
+                          "Key": "316b778b-8eff-85b6-6d82-9e2f6c2f3683",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "583471a5-92e6-6438-f295-e43c6b18f4eb",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a1b2f6c2-0997-42a6-bb31-9be37fba066f",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 4,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "8c7dc775-5d0b-44bf-a792-ca3f3d01f508",
+                          "d6041636-c15d-4218-b23a-2a7dd0248b9c",
+                          "1bc711de-1a88-4a7e-9aa9-8b6e946c33a2",
+                          "92bb0be2-7b6a-4fb2-b5a9-9814a7b6752f",
+                          "5cccaab9-8b99-9120-b0d9-ed54453e624d"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 4,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "67a59a51-f2de-f309-80c4-1b78e78c1223",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 29,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "c76ccaf8-b917-4d81-8df4-4940a37bab0a",
+                  "f7767f55-21cb-4f08-83d8-fba4ca1e25a3",
+                  "7849d61b-d029-4650-bd0a-de0da5e68aae",
+                  "34e2536f-c2a7-4118-8c7d-cad45ba1c2aa",
+                  "b4b5230d-5fdc-4e90-b356-4bad0369be17",
+                  "d380a1a5-b4c8-47d6-83f9-c500ff646b57",
+                  "6fe02a49-70fc-4690-8b3b-14a1e5003768",
+                  "428258fc-17b8-4036-905b-2b6954f75550",
+                  "3bd43d65-f24c-228a-b315-140413cbcb4c",
+                  "d12ee68f-7c5c-ef59-cde1-f6269309456f"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 8,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Name": "LaserDrill:Drilling",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": true,
+                      "Speed": 1,
+                      "Clip": "{G}61860e62-2cab-3e88-5127-7015a088b68b",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "Name": "LaserDrill:Drill_Contactless",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}903a20b9-6a3b-13b4-2c3b-a966b3e336cd",
+                      "FPVClip": null,
+                      "RandomizationClips": []
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "9754f592-a3e1-b2a8-af30-141402adafb7",
+                  "85bfa869-9e2f-baa0-c35a-4f82ce4b818d",
+                  "cf062e66-f524-3eeb-0919-b6004a58a223",
+                  "e97a9cf4-b343-fc99-13c8-294048670a53",
+                  "9b2ad1a5-ddbf-4c68-afc6-7ee6464305c6",
+                  "80b36c77-f382-803e-0e4b-79708ecbffef",
+                  "cc8b6128-53e0-4eba-b289-385207a8e5b7",
+                  "5fafc100-0357-267a-235d-d4621c12d267",
+                  "fd61a6b9-160c-4f76-b215-66b69054b8a6",
+                  "3b91fbaf-5d19-a5e7-0818-e965445dc4da",
+                  "3124e755-f7de-4fcc-8d16-4bca7b9fc003",
+                  "38c0d23f-2459-d476-bf22-8c0d11a82345",
+                  "1f62d1ea-7f17-4c1f-9491-f77d7c7cc79b",
+                  "289f9307-ae16-4da2-9f1d-bacdfdd37c09",
+                  "14e3d46a-0735-68db-f7dc-1b646aaac478",
+                  "1f576cb4-5ca9-4179-a116-a758bc49ca07",
+                  "48f1ad0f-179e-5f3f-cb46-2c4a4cfa22a3",
+                  "f3e1c230-9e4c-4242-a812-b4e409b2d293",
+                  "c52b2c19-d079-4d7c-b976-69b969d336da",
+                  "0bbe9204-b269-437c-9ced-5ae94f82fb8c",
+                  "778a6f5a-d777-4c96-b7b2-984626126a6d",
+                  "7b3acab0-0fe2-45cb-b040-a90a8096759e",
+                  "1dd08973-51fc-4688-b139-38d75940e9f6",
+                  "1d2f0ebc-aa1d-4fe5-9980-13981a375016",
+                  "abba3cc6-dc71-49dc-828f-3c6190248ded",
+                  "709b103d-4f27-4d44-99e6-f0e690ad2e17"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 0,
+                    "Value": {
+                      "Id": "b49a0258-2447-2b7b-46cd-16b07548466b",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "cf55df55-d762-4752-b6db-7db4fb519991",
+                      "TargetNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Conditions": [
+                        {
+                          "Key": "dc169dab-8966-c38e-c212-44d2b94d2ae8",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "6da1c19e-c48e-07bc-cf8e-35f8a771657c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "3d2d11af-8c39-f694-82c9-e805907d3967",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "TargetNodeId": "cf55df55-d762-4752-b6db-7db4fb519991",
+                      "Conditions": [
+                        {
+                          "Key": "ea4155e5-b231-4529-bb89-3ff002bcc2d0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "02d78752-26db-6c50-dc7f-6703703e08b7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 2,
+                    "Value": {
+                      "Id": "0390ef9b-4b3d-19c3-c697-e3574e8e8faf",
+                      "Name": "LaserDrill:swap in",
+                      "SourceNodeId": "f329c242-a0b6-486f-9c8f-3b5a14d95522",
+                      "TargetNodeId": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "Conditions": [
+                        {
+                          "Key": "0bbebbdf-9ac0-1056-e915-bd8d73de4ac0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "130e5a24-262b-76a9-1e6a-0f8fdee275b0",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "2ba20ed1-8100-a56f-fd77-8b75c4ba67bb",
+                      "Name": "LaserDrill:swap out",
+                      "SourceNodeId": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "TargetNodeId": "f329c242-a0b6-486f-9c8f-3b5a14d95522",
+                      "Conditions": [
+                        {
+                          "Key": "6760b96d-2593-a7a8-11a3-e196b8a0f962",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "a23f93b4-bd94-620a-b891-b55fc9d3e31f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandDrill"
+                          }
+                        }
+                      ],
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 5,
+                    "Value": {
+                      "Id": "17f36535-d5ab-0939-6ef0-b429eafe7306",
+                      "Name": "LaserDrill:Drilling->Drill_Contactless",
+                      "TargetNodeId": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "Conditions": [
+                        {
+                          "Key": "9d5ae10e-38bc-e5f6-33f3-6a0db665b8df",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9709197e-eac7-4518-1792-b3f588bbc916",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        },
+                        {
+                          "Key": "ad76b3eb-315a-4838-ebcc-8765f9b388fa",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9abb0b45-f9c7-4faa-12fd-cb420170f844",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Active"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 6,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "dc487581-bbee-42d7-a75d-af7a5a78fd55",
+                          "ea09fdff-4f13-9192-f074-043b87641322"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "5c74b732-750c-f884-93c4-8e17fad6f5f0",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 7,
+                    "Value": {
+                      "Id": "d37791dc-bc38-7b90-e3e7-50eef21968b3",
+                      "Name": "LaserDrill:Drill_Idle->Drilling",
+                      "TargetNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Conditions": [
+                        {
+                          "Key": "27a3d1b5-a3e0-089e-87c5-b7180c0c3aff",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "acf60a1f-47d3-8c88-66e0-23e7bff8aad6",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        },
+                        {
+                          "Key": "9a7c33ab-b08c-9327-09b1-0a6ec922f0b7",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "67c4b886-4547-9880-cc53-ab7e6ac85a20",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "27753e98-9eec-442a-b955-7f6e05476f1c",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "Id": "185f7676-6426-b6c1-c19a-2aecdd226f52",
+                      "Name": "None->Drill_Idle",
+                      "TargetNodeId": "27753e98-9eec-442a-b955-7f6e05476f1c",
+                      "Conditions": [
+                        {
+                          "Key": "3b74f028-4836-1bf8-a13a-ab088ec58875",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "d7016132-cf86-bf23-c10a-4012352ada10",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "b32d95e2-ff13-42b9-acfe-1a5e034b3ef4",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 11,
+                    "Value": {
+                      "Id": "a460c0a6-bf8d-4ad2-0c7f-dc292b244595",
+                      "Name": "LaserDrill:Drill_Contactless->Drilling",
+                      "TargetNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Conditions": [
+                        {
+                          "Key": "6a628ffc-382b-044a-c3ae-744eec04fcda",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "379e7a39-a3f7-de21-e009-f1e094322e6c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 12,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "a0da0fb2-54c1-4c7a-9a07-f860650ba328",
+                          "b938b12d-1be4-84ac-8984-862379aa48f8"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "74ad08bc-c264-7619-156e-258da265cf5d",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "Id": "689d17c4-d0b3-cce3-c206-71e66714f59a",
+                      "Name": "LaserDrill:Drilling->Idle",
+                      "TargetNodeId": "27753e98-9eec-442a-b955-7f6e05476f1c",
+                      "Conditions": [
+                        {
+                          "Key": "bfdf3f30-dd44-1e33-8111-997805fb5759",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "f991756d-17f8-20bb-db37-92318291ecd3",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandToolActive",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "239571b9-ddf4-117c-7d3d-a1275794aec4",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "51f18db5-e5e3-02b6-d060-f5434cd4f826",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "96c941f4-ef55-143d-484b-d1fdf29777c7",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 16,
+                    "Value": {
+                      "Id": "e6610964-752c-a68c-9d2f-065805614ba4",
+                      "Name": "LaserDrill:Drill_Contactless->Idle",
+                      "TargetNodeId": "27753e98-9eec-442a-b955-7f6e05476f1c",
+                      "Conditions": [
+                        {
+                          "Key": "eca2f4d7-f40a-df54-db33-73e36c24496b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "6062505e-26d6-df09-e56a-18ef79291aac",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippedHandToolState",
+                            "TargetValue": "Working"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "f4b40b36-7fab-0531-f7e4-af99b51154e6",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 36,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "d1f70bae-44ad-4c5b-b104-600050d21ca0",
+                  "416f5968-c869-452f-b514-36095becb5c3",
+                  "27cf4631-5d9c-4478-b088-bba559e87fef",
+                  "de68cc84-0473-40c4-acde-044291040706",
+                  "76df1311-37ad-4f14-8cb0-f10140d21086",
+                  "6d40b5ad-27a6-417e-9ee6-699507889308",
+                  "b6164077-8caa-4cee-8707-d710908428b5",
+                  "54b1c33e-1fa5-45cb-aac6-f026c4da9900",
+                  "67685e75-9914-4b68-abe9-6d6977a4134c",
+                  "e0e0d2ef-a890-40e5-a00b-102e5d9ef74a",
+                  "411ca5b5-1ee8-4eab-9629-6583b8af236b",
+                  "93f15b9d-20e1-4b8b-87ab-eba1eeb0fecb",
+                  "33bb0eee-2f4f-4098-848c-bf64200563b8",
+                  "458c3085-bc54-48ba-9e45-fb1acd643194",
+                  "74c63d9e-7c08-44dc-a4d0-8786ae214ae1",
+                  "41fe1aef-1a88-51bb-ad28-fd4b51061eaf",
+                  "a128ed6b-361d-40e5-ae21-dd7a829139e1",
+                  "0a8c4d19-58fc-45c2-9a8b-610450ac1542",
+                  "d8d33e41-9d2e-26b1-4d09-b1287aa9057a",
+                  "f01071be-f67d-4137-94cc-a89d5d8d64fd",
+                  "e0cbeb52-4d39-470e-848e-1ad12656f0eb",
+                  "8556ee54-d2f7-45f8-bbf8-5cd88e2fd368",
+                  "0ca2c849-54ce-40f4-8159-7beeeac29ec6",
+                  "873ab5ac-6ea8-4e46-9444-e2c16dda5851",
+                  "8439428c-2cee-482a-8a75-85eb68335515",
+                  "229bf919-dc78-44cc-ba9f-589016b86b8f",
+                  "3a941ddf-21fa-4e1c-8157-dcec76a57df0",
+                  "605fe997-b629-4241-8264-fc761005a2bd",
+                  "3f2221c9-713a-4d18-88aa-b726e2852347",
+                  "6b58fbfb-6136-b01f-d8f8-e777f706b671",
+                  "9c6d65e7-ba88-461c-8bc2-482224bc0018",
+                  "09a73992-99e1-415e-89c2-163c10b4570f",
+                  "2bc70e7b-1ccf-47ce-be63-962911550b5d",
+                  "77c32bc3-154f-48f2-8e39-c7c1094f9bf6",
+                  "81c30105-683b-4d53-be24-8d79d1dd035f",
+                  "5150403b-9722-4aae-94a9-6d08bd0d0923",
+                  "8dabed1f-978a-46f8-94dd-3d92b4cec5fc",
+                  "e8dfef06-aa53-416d-8d40-8f287363d287"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 15,
+                    "Value": {
+                      "Id": "974a8753-e6e0-abe7-06d2-5aca938c5e5a",
+                      "Name": "Hard_Landing->Idle_Drill",
+                      "TargetNodeId": "f466999f-9db7-4094-9265-72b8cd2d25c6",
+                      "Conditions": [
+                        {
+                          "Key": "20073834-5f4d-38b9-3f0f-f16169f888d1",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "6a985623-10c8-3337-0bf1-2a31f21e7cbd",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "20620489-5e50-439c-8a72-ca3c7cb530bd",
+                      "Duration": 3000000,
+                      "MinTime": 7000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 18,
+                    "Value": {
+                      "Id": "0d554f0a-df4c-9d44-5d0e-04c26aa4f0e8",
+                      "Name": "Soft_Landing->Idle_Drill",
+                      "TargetNodeId": "f466999f-9db7-4094-9265-72b8cd2d25c6",
+                      "Conditions": [
+                        {
+                          "Key": "f0546588-3c87-8967-00ac-4b333b6ee3be",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "88e36734-a3b0-ec74-c772-313600338999",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "8a490d29-810e-7a4e-a0cc-8da0d620c7d6",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "3ca8e7b1-2afb-a557-c2d6-a71e2c564557",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ea135085-77e8-4b5d-8374-732a1e2d0e8d",
+                      "Duration": 2000000,
+                      "MinTime": 5000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 29,
+                    "Value": {
+                      "Id": "1beccdf7-7be2-206d-ad16-cc9ab51a01cb",
+                      "Name": "None->Drill",
+                      "TargetNodeId": "6814043d-c08f-4f75-9174-1bb89ba068a2",
+                      "Conditions": [
+                        {
+                          "Key": "961f2d05-5a27-f543-b050-fc71e363f207",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e7f007f5-849d-370e-f9a1-4c94e2352efe",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2cddc060-a43c-4754-a50c-9458054a36ba",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "AnyNodeTransitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "fda17b64-15f5-4cb6-9e62-f2a4194bc0dc",
+                  "82cf09a1-739a-4736-9538-a4a26eb0374e"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "c4e764ae-ca4d-4bab-b165-78652cceafc9",
+                          "2b9df1eb-7043-4613-8c95-fdfb40d47bf0",
+                          "cd19cc00-4aa3-48b9-8b1d-81273ebbb5be",
+                          "bb799442-a829-41e1-9a21-d352a0c699da",
+                          "f7fa7b0e-7ca8-430f-b514-4ae7262ee6e7",
+                          "f885fc06-97e6-bcfe-dfd3-fe1b186dd12d"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 5,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "0e9b9014-ef9c-b384-d573-035897391405",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 38,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "514e9560-453a-498c-bedf-4ab0c8c1deb6",
+                  "7e8a7b07-60ed-ab89-4236-9fbeed5c3721",
+                  "81fd53ae-17a0-43aa-b063-ce727075baa7",
+                  "29726758-5496-57bf-4d92-ae6c4f2e26e6",
+                  "99e6b111-3714-4a60-a4c8-d06b6cfe9561",
+                  "a8cdba8d-7c09-44c2-8dd3-aaf9a710b89e",
+                  "61da4868-315d-4439-b05a-0459f6fed2a3",
+                  "958a8726-1952-4582-ac4f-269215f0880f",
+                  "ea3b7fc4-5b75-4a08-89ea-4c943abd5d17",
+                  "8f5173fe-05a0-490f-a974-d2d3577f5deb",
+                  "230d4645-724c-4308-92c6-2af7eba0857f",
+                  "2127b823-54a0-4064-97f7-8b7944cc30f9",
+                  "e18ef208-90af-fb82-a836-0c5e2cc79257",
+                  "409137fc-11ac-422a-9a7b-4ef214caa700",
+                  "e94359f7-0659-48b4-bd6d-ee4c4c0a4bc4",
+                  "a50e56d5-3641-4b1d-a474-fadd9d21d9c6",
+                  "c8ed96e3-ee10-46db-9e00-6e877acaa3d1",
+                  "03b97e3e-d11f-454f-9118-8c913ca136e2",
+                  "20ffa50b-a2f6-4556-bd1d-d784b4d5f985",
+                  "787f64fc-0af7-4a46-ba32-d62635943ba4",
+                  "177d4fa3-3614-4cb6-b65b-69eba8248f3b",
+                  "f14d610b-9f3e-4b35-867d-9487c948fadd",
+                  "9fe72329-a390-413c-87d2-a156a0e8df37",
+                  "99195a25-23d6-4e63-b217-1bb408e1e128",
+                  "72f9155f-38e0-43f2-aa63-b1505851f96e",
+                  "afef3872-2556-4229-9114-6d1e6b8bf685",
+                  "3a9f5546-355f-4c77-877a-d8476a81b938",
+                  "ed9cda27-2436-4d71-b619-66fa920d7b02",
+                  "aabe8c20-3308-4611-96aa-23e0a9270bd8",
+                  "6a7031f4-7306-4a19-9471-47384e595435",
+                  "79f833af-a09f-40bf-9ab4-2e1da34cb998"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "627a6d22-eee8-f3e6-8b8d-8bdfe71d932c",
+                      "Name": "None->DrillDetection Mixer1D",
+                      "TargetNodeId": "b4bd337f-64ba-4fc5-af79-34a91f4b38da",
+                      "Conditions": [
+                        {
+                          "Key": "98b55987-9131-5e43-a236-dc1a8e06d18c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "f8ccf4f2-e6e7-e0e1-30fa-f882c9190313",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "d8874c59-d358-b38b-9f58-eed33f1afa3f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "52edbc23-7e31-62c6-b08b-f428af4c73b7",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "Jetpack",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "c32f6eb9-b004-d46d-73c8-132660291fb0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "a907f7e4-275a-e197-1b66-968d92e0e532",
+                            "ComparisonType": "GreaterThan",
+                            "ValueKey": "ObstacleObstruction",
+                            "TargetValue": 0
+                          }
+                        },
+                        {
+                          "Key": "fb029fe7-6d5d-3a47-5f9f-0ad18d28e371",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "f8cdaa5f-2486-dafe-3db2-3ac7ecd7aada",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "02016736-b0e3-4d4a-977a-7e87dddfd222",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "f9173868-73f9-c49d-0cb7-4521a22028a7",
+                      "Name": "None->DrillJetpack",
+                      "TargetNodeId": "b32c3cb8-a6c6-4a3c-bfe2-4434fd6e10f4",
+                      "Conditions": [
+                        {
+                          "Key": "3c655e8a-ee5d-4c3e-4165-587dc2e5fc88",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "1227f5a7-5c88-ae49-4051-906de533c53b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserDrill"
+                          }
+                        },
+                        {
+                          "Key": "5dd51e6e-4b2b-15c3-3752-0dbdbccd74c2",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "2bf82aaa-01f3-198b-e731-02b18b67a80b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Jetpack",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "02016736-b0e3-4d4a-977a-7e87dddfd222",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 6,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "d8c0d3ce-94b6-437c-88db-fb016ada07b0",
+                          "b55bc5b9-e048-926b-3075-3c10a745d80f"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "7e5ba09f-ebf4-fc6a-0d8f-617fd5e84d27",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 12,
+                    "Value": {
+                      "Id": "745f7fd7-8b6f-28ab-201d-41f1b84d30f2",
+                      "Name": "None->",
+                      "TargetNodeId": "2e3a5838-dabd-4859-ba85-57c878e10b8c",
+                      "Conditions": [
+                        {
+                          "Key": "25b6ed71-c270-c3d1-d866-529606687f00",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "4b24c330-8bfb-addb-3998-c2632577c4f3",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "LaserGrinder"
+                          }
+                        },
+                        {
+                          "Key": "bc371d14-ea5f-3411-26b6-56df5d17edca",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9ddb430d-657e-3016-8c16-e06e28b65c3a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "02016736-b0e3-4d4a-977a-7e87dddfd222",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 13,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "d7ecb53f-c9eb-45da-bfcc-4f1f73a85b07",
+                          "a4785e7f-a153-cedd-49e7-311668c0e8d2"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "804a27e7-cee9-f6f3-f206-4484473789cd",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserGrinder"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 24,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "fe4439f8-c992-4daf-869f-2b6c5cf33e68",
+                          "9687229d-c44f-25ef-5a30-4c8cdb4f2fc6"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "b16e12c8-062b-917d-e584-cef837a0228c",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "LaserDrill"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Animation.Client.Data.AnimationControllerDefinition",
+    "PriorityOverride": false
+  }
+}

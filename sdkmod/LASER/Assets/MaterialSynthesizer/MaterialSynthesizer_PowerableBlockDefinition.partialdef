@@ -1,0 +1,30 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.4490",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.4490"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "f4e9b825-be77-4ab1-8ac4-1cf55c9ae62c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a6186a64-0ed3-845c-ed58-63507d6024c0",
+      "UIData": {
+        "Name": "Material Synthesizer (Future Tech)",
+        "Icon": "{G}3cf6c557-2cb7-fb9a-0290-42ad7c289edf"
+      },
+      "MountPointGeneratorSettings": {
+        "Directions": "All"
+      },
+      "Recipe": "41e5af0d-8604-da24-a41b-15b0434f15ab",
+      "BlockKind": "89d65ce6-c534-9450-06cc-6c93a6b63f07",
+      "ConsumedResource": {
+        "Amount": 0
+      },
+      "PCU": 550
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

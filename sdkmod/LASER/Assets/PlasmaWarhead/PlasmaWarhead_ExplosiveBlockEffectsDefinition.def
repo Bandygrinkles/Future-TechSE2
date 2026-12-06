@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1401",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1401"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ExplosiveBlockEffectsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "b31b4f41-1737-bc27-1b04-f81efd86fd99",
+    "ExplosionEffects": "2b0c2357-d7ad-7e17-9ffd-95c9f701e51a",
+    "Disarmed": {
+      "PlayRigidAnimations": false,
+      "Effects": "d2750cd8-1aa9-4e4b-9f34-3fa7accfa1ca"
+    },
+    "Armed": {
+      "PlayRigidAnimations": true,
+      "Effects": "2b81322a-865c-4a4f-a1b2-1e002536ca58"
+    }
+  }
+}

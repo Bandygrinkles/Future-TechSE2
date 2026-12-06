@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "ee03a9de-1960-6301-5f97-7b3e59b15e01",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": false,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": false,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": false
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "lp5RwnfffR8sd15PsH+vVg=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "HVWNzUm9LWQ4aKEja3BjqA==",
+            "FileName": "LaserDrill_Body.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "09b72588-c92d-34a0-962c-b621a8962b4e",
+            "Hash": "wfC6nixkyXHRuTOLvR7QGQ=="
+          },
+          {
+            "Guid": "282ed887-3ef7-020b-8a7e-4018074cbee2",
+            "Hash": "30X//HVroj/Qd8xlJAQQXw=="
+          },
+          {
+            "Guid": "29a742c9-568d-73c8-3651-b20b9b5ba1ad",
+            "Hash": "gMwGdl+bY74V9MODV358Rg=="
+          },
+          {
+            "Guid": "89e3f89c-858b-f179-a0b0-a1777ae08167",
+            "Hash": "6+lxOpfXG1Ov6IhChq5n8w=="
+          },
+          {
+            "Guid": "a3db9d18-3711-e7ad-9caa-f7a1c8e8ad3f",
+            "Hash": "0dvNTp8xsMyAAKYvvOj8yQ=="
+          }
+        ],
+        "AssetHash": "lp5RwnfffR8sd15PsH+vVg==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

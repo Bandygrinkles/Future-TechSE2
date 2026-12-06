@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1445",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1445"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "6e9935d5-8557-de59-1062-c289a41d3d37",
+    "SubParts": {
+      "6dfcd750-db7d-73bb-e9d9-710b6096a0b8": "47148b41-a930-1a7a-d200-9b817ebadc75"
+    },
+    "MeshPartsToHideWhenActive": [
+      {
+        "Key": "ceef09cc-5c3e-d309-e966-d491ad5843b7",
+        "Value": "Fracture_03-Chrome_Subpart"
+      },
+      {
+        "Key": "552ce4b8-e36b-4a82-1941-87491f8bad6c",
+        "Value": "Fracture_03-EmissiveWhite_Subpart"
+      },
+      {
+        "Key": "57949b33-e400-d4ba-fcfd-242c0120919c",
+        "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+      }
+    ]
+  }
+}

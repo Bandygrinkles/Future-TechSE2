@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "e0f9eab5-bd70-438b-801c-b1fb88932f0a",
+      "UIData": {
+        "Name": "Dual Heavy Photon Autocannon (Future Tech)",
+        "Icon": "{G}7f31c3d8-5d38-03bc-c609-c743a6aff3e4"
+      },
+      "Fragility": "e40b0c7e-0fd0-1942-6b0c-1ec758fba718",
+      "ConsumedResource": {
+        "Amount": 725
+      },
+      "Recipe": "319e035f-260c-b148-36a4-bea9ef614094",
+      "Density": "17ae3cf5-e64e-9927-6892-993e998abb86",
+      "BlockKind": "332fc770-c2bd-524f-5319-d725c62e7b00",
+      "DisplaySizeOverride": 5.0,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

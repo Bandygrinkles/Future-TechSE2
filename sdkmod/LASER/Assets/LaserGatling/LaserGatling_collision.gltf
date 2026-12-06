@@ -1,0 +1,257 @@
+{
+  "asset": {
+    "generator": "L.A.S.E.R forge_laser_gatling.py",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "MSFT_collision_primitives",
+    "MSFT_rigid_bodies"
+  ],
+  "extensions": {
+    "MSFT_collision_primitives": {
+      "colliders": [
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 0
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 1
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 2
+          }
+        }
+      ]
+    },
+    "MSFT_rigid_bodies": {
+      "physicsMaterials": [
+        {
+          "staticFriction": 0.5,
+          "dynamicFriction": 0.5,
+          "restitution": 0
+        }
+      ]
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 0,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 0,
+      "name": "Collar"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 1,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 1,
+      "name": "Ball"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 2,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 2,
+      "name": "Mountpoints_Collider"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Collar",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Ball",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "Mountpoints_Collider",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.6467157006263733,
+        -0.75,
+        -0.6467157006263733
+      ],
+      "max": [
+        0.6467157006263733,
+        -0.4000000059604645,
+        0.6467157006263733
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 84,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 28,
+      "type": "VEC3",
+      "min": [
+        -0.39109688997268677,
+        -0.4000000059604645,
+        -0.39109688997268677
+      ],
+      "max": [
+        0.39109688997268677,
+        0.14000000059604645,
+        0.39109688997268677
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 156,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        -0.75,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        -0.75,
+        0.5
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 192,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 168,
+      "byteOffset": 192,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 336,
+      "byteOffset": 360,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 312,
+      "byteOffset": 696,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 48,
+      "byteOffset": 1008,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 12,
+      "byteOffset": 1056,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1068,
+      "uri": "data:application/octet-stream;base64,KY8lPwAAQL9cJ4m+XCeJPgAAQL8pjyW/XCeJvgAAQL8pjyW/KY8lvwAAQL9cJ4m+KY8lvwAAQL9cJ4k+XCeJvgAAQL8pjyU/XCeJPgAAQL8pjyU/KY8lPwAAQL9cJ4k+XoPsPs3MzL4V70O+Fe9DPs3MzL5eg+y+Fe9Dvs3MzL5eg+y+XoPsvs3MzL4V70O+XoPsvs3MzL4V70M+Fe9Dvs3MzL5eg+w+Fe9DPs3MzL5eg+w+XoPsPs3MzL4V70M+CQAIAAAACQAAAAEAAAAHAAYAAAAGAAUAAAAFAAQAAAAEAAMAAAADAAIAAAACAAEAAgAKAAkAAgAJAAEACgALAAwACgAMAA0ACgANAA4ACgAOAA8ACgAPAAgACgAIAAkACAAPAAcACAAHAAAAAwALAAoAAwAKAAIADwAOAAYADwAGAAcABAAMAAsABAALAAMADgANAAUADgAFAAYABQANAAwABQAMAAQA2j3IPs3MzL614iW+teIlPs3MzL7aPci+teIlvs3MzL7aPci+2j3Ivs3MzL614iW+2j3Ivs3MzL614iU+teIlvs3MzL7aPcg+teIlPs3MzL7aPcg+2j3IPs3MzL614iU+2j3IPgrXI7614iW+teIlPgrXI77aPci+teIlvgrXI77aPci+2j3IvgrXI7614iW+2j3IvgrXI7614iU+teIlvgrXI77aPcg+teIlPgrXI77aPcg+2j3IPgrXI7614iU+hqqJPszMTD25F+S9uRfkPczMTD2Gqom+uRfkvczMTD2Gqom+hqqJvszMTD25F+S9hqqJvszMTD25F+Q9uRfkvczMTD2Gqok+uRfkPczMTD2Gqok+hqqJPszMTD25F+Q9eOy9PSlcDz547L29eOy9vSlcDz547L29eOy9vSlcDz547L09eOy9PSlcDz547L09CAAAAAEACAABAAkAAQACAAoAAQAKAAkACgASABEACgARAAkAEQAQAAgAEQAIAAkAEAAXAA8AEAAPAAgADwAHAAAADwAAAAgAAAAHAAYAAAAGAAUAAAAFAAQAAAAEAAMAAAADAAIAAAACAAEAAgADAAsAAgALAAoACwATABIACwASAAoAGAAQABEAEgAZABgAEgAYABEAGAAbABcAGAAXABAAFwAWAA4AFwAOAA8ADgAGAAcADgAHAA8AEwAZABIAAwAEAAwAAwAMAAsADAAUABMADAATAAsAGQAaABsAGQAbABgAGwAWABcAFgAVAA0AFgANAA4ADQAFAAYADQAGAA4AFAAaABkAFAAZABMADQAVABQADQAUAAwABAAFAA0ABAANAAwAGgAVABYAGgAWABsAFQAaABQAAAAAvwAAQL8AAAA/AAAAPwAAQL8AAAA/AAAAPwAAQL8AAAC/AAAAvwAAQL8AAAC/AAACAAEAAAADAAIA"
+    }
+  ]
+}

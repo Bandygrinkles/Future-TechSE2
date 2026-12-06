@@ -1,0 +1,78 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2204",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2204"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d22655c8-0c13-4c6c-b874-27d60b58c5a9",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1c6f29e1-74a3-eb26-4042-180e26fc338a",
+      "CriticalItems": [
+        {
+          "Key": "545be3f6-3eee-d649-8133-7df15bbfed4a",
+          "Value": {
+            "Item": "292eba9e-e5f8-4951-8038-e476a677b584",
+            "Amount": 12
+          }
+        },
+        {
+          "Key": "90ace908-af6d-8a05-1901-be37b2be93f8",
+          "Value": {
+            "Item": "b4216d5c-5c05-4788-a737-e6cd42c9f635",
+            "Amount": 36
+          }
+        },
+        {
+          "Key": "8f60893c-4f0c-28c1-cd0c-b11671af9a9c",
+          "Value": {
+            "Item": "13fe6b89-4d27-4291-88c0-d0ba06065fa0",
+            "Amount": 24
+          }
+        },
+        {
+          "Key": "a209cfc2-626b-ed5a-e24a-09a613dfc37f",
+          "Value": {
+            "Item": "828c2c1e-25e0-44c7-870a-a20810725726",
+            "Amount": 12
+          }
+        },
+        {
+          "Key": "a6010137-1b96-4c57-297b-1bb6843e27dc",
+          "Value": {
+            "Item": "a97511dc-b3a9-4761-8249-7a48ab329e53",
+            "Amount": 8
+          }
+        },
+        {
+          "Key": "63dc4f78-5879-94a6-abd0-5278c47f0da4",
+          "Value": {
+            "Item": "6349a444-c59e-4478-9f0c-bac84690feb8",
+            "Amount": 8
+          }
+        },
+        {
+          "Key": "2cfd729a-bf30-c6b2-e158-3967f7c1f19f",
+          "Value": {
+            "Item": "47c67c0d-e811-4cd5-836f-d038bbd6335a",
+            "Amount": 8
+          }
+        }
+      ],
+      "BuildTimePerItem": 1000000,
+      "OptionalItems": [
+        {
+          "Key": "3088c047-560c-b1b2-a00d-68bff06e2bed",
+          "Value": {
+            "Item": "292eba9e-e5f8-4951-8038-e476a677b584",
+            "Amount": 36
+          }
+        }
+      ]
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.CubeBlockRecipeDefinition",
+    "PriorityOverride": false
+  }
+}

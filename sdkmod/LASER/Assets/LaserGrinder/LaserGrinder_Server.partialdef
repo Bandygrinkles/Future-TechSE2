@@ -1,0 +1,53 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1735"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "efacf7cd-db36-4176-a899-7ec973733a51",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "73ef95e2-c0c9-402a-4ff7-6da09365d127",
+      "_entity": {
+        "Definition": "bcd35829-58b5-c0a1-7d1d-7cc5184748d0",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+            "5151e5fe-b622-40c5-b803-a4da31dea311",
+            "8ac86cbe-53fa-43f0-8a04-aba95940294c",
+            "ebe84a18-61d6-4989-83fe-97f62095d30f",
+            "5ba3f482-07ee-4d17-abe9-cff4ce0369bb",
+            "85191662-140a-42e5-9730-897bc808b284",
+            "81b27ff9-97c2-4b66-be51-6970992ac056",
+            "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+            "3e8e9a92-3b85-43be-945e-94c9a90ce45e",
+            "e8a16cfb-a519-4f17-aecd-c2780ddefda7",
+            "1007fe3c-f37d-4dbd-a7fb-30a66670d1bb",
+            "d470838d-55dd-47c8-a5ea-327a18b78ce0",
+            "f229d7de-78a9-d9de-3874-7224e42a6f08",
+            "a702b83c-8414-1aee-db2b-efcb6322a9d9"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 14,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 15,
+              "Value": null
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

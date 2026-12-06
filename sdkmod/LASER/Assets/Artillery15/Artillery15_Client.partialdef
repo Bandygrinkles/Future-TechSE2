@@ -1,0 +1,57 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.473",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.976"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "fe4e8bc0-8969-46c2-88f7-cccf2e88c283",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b0f86bc7-2cff-6f7a-1a93-fdd1ff303377",
+      "_entity": {
+        "Definition": "384d00a4-6715-aff0-9e60-6ba6455f80e1",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "72e2ef60-d699-48a2-9959-4e246eecdacc",
+            "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+            "6572b132-d2cf-474b-a169-fa5c6b88f427",
+            "48c52753-ca07-4a6c-9b90-545021361b01",
+            "7d834388-42d9-40dd-8dbc-7e63c93a184d",
+            "4b0a858c-8686-47df-8f69-87c8eafd0468",
+            "5cd42791-6c4a-4082-badd-cfa456237edd"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 10,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks.HingeObjectBuilder",
+                "ConnectedEntity": null,
+                "AttachSpawnTopOnSpawn": true,
+                "Velocity": 0,
+                "DirectControlVelocity": 0.5236,
+                "Force": null,
+                "EnableLocalLimits": false,
+                "LocalMinLimit": null,
+                "LocalMaxLimit": null,
+                "VerticalOffset": 0
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

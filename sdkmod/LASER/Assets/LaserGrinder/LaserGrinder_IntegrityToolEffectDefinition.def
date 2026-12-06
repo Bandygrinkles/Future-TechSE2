@@ -1,0 +1,62 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1619",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1619"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.Effects.IntegrityToolEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "afe84af5-5211-abac-767c-97fde6e60c0f",
+    "OnActivationParticleEffect": {
+      "ParticleEffect": "3753eae0-1bc2-9bc1-02b8-2b40cdd5df8e",
+      "Dummy": "1a2d1774-94f9-4f4b-8e13-d778dc646f79",
+      "Scale": 1
+    },
+    "OnPrimaryActionParticleEffect": {
+      "ParticleEffect": "c4b6b30f-815a-d47a-61df-9506fb7c430e",
+      "Dummy": "1a2d1774-94f9-4f4b-8e13-d778dc646f79",
+      "Scale": 1
+    },
+    "OnPrimaryActionConstructionParticleEffect": {
+      "ParticleEffect": "c4b6b30f-815a-d47a-61df-9506fb7c430e",
+      "Dummy": "1a2d1774-94f9-4f4b-8e13-d778dc646f79",
+      "Scale": 1
+    },
+    "OnPrimaryActionContactPointParticleEffect": {
+      "ParticleEffect": null,
+      "Dummy": null,
+      "Scale": 0
+    },
+    "OnDamagingEntityParticleEffect": {
+      "ParticleEffect": "f6f9f68f-842b-8c13-0083-be39039a5971",
+      "Dummy": "1a2d1774-94f9-4f4b-8e13-d778dc646f79",
+      "Scale": 1
+    },
+    "Barrel": null,
+    "Blade": null,
+    "EnableEffectArray": false,
+    "NumEffectsHorizontally": 1,
+    "NumEffectsVertically": 1,
+    "EffectArrayWidth": 0,
+    "EffectArrayHeight": 0,
+    "DistanceScale": 0,
+    "OnUseAudio": "event:/LASER/IonBeam",
+    "OnOffParameterName": "End",
+    "OnParameterValue": 0,
+    "OffParameterValue": 1,
+    "StartAudioOnActive": true,
+    "ForceRestartOnIntegrityChange": false,
+    "NoGround": "NoContact",
+    "VoxelMaterial": "Voxel",
+    "GridMaterial": "GridPhysicsMaterial",
+    "CharacterMaterial": "Character",
+    "UseV2Audio": true,
+    "NoContactAudio": "event:/LASER/IonBeam",
+    "NoContactStartAudio": null,
+    "NoContactStartFromContactAudio": null,
+    "NoContactEndAudio": null,
+    "ContactAudio": "event:/LASER/LaserGrind",
+    "ContactStartAudio": null,
+    "ContactEndAudio": null
+  }
+}

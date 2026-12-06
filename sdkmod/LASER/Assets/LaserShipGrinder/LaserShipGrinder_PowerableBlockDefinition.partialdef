@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1336",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1336"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "edb605b1-986b-4b0b-bc04-14776b103c2f",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "b5604851-80e1-fa1a-b31e-89d03c90b2a7",
+      "UIData": {
+        "Name": "Laser Grinder (Future Tech)",
+        "Icon": "{G}07dd9152-c843-50d7-807a-d22dae079f3e"
+      },
+      "Recipe": "f2ae80a7-b7ab-07ec-3e0d-f3af9254e606",
+      "Density": "3115b417-8ab4-52e5-93c3-7db9beed2166",
+      "BlockKind": "1d748112-5954-5147-0b33-4569c206f57f",
+      "ConsumedResource": {
+        "Amount": 2000
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

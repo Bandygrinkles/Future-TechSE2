@@ -1,0 +1,77 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "2f967af9-d3f1-c6ae-ac82-462734d86efe",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "DgRniYBBy/IabQmK1O+2+Q=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "SXEhEdaInMYREYoux84Xrg==",
+            "FileName": "LorentzCannon_Base.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "2ab91313-c22a-92f2-35ab-2299b0107dd8",
+            "Hash": "vZIJVn6cZTokZHayAncAUA=="
+          },
+          {
+            "Guid": "64cb0960-4ef6-7926-e3bf-d44e5384478d",
+            "Hash": "tS47NMEmKoT3je0nzY91Bg=="
+          },
+          {
+            "Guid": "73a12f1c-3034-51dc-c1f5-cc208ee14749",
+            "Hash": "WK0KglkNUO4jpJvM0Ohsow=="
+          },
+          {
+            "Guid": "a57c5518-1aab-f43a-4fe8-b586da3b4de0",
+            "Hash": "9N947OzcG13w2sGYES05JA=="
+          },
+          {
+            "Guid": "c5272228-24cd-1551-dbc0-ca41a59539d2",
+            "Hash": "ZPL8Xy0wtt0yaUZX2UYUQw=="
+          },
+          {
+            "Guid": "fb6cafd0-583c-6010-2350-19e094b3146d",
+            "Hash": "bmYREitvC1aDlc0Ij4H20A=="
+          }
+        ],
+        "AssetHash": "DgRniYBBy/IabQmK1O+2+Q==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

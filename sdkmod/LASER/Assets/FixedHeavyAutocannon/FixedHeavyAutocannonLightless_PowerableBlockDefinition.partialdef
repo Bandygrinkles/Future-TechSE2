@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "4bc4eac8-55e3-dd09-9093-8e778207ee00",
+      "UIData": {
+        "Name": "Fixed Heavy Photon Autocannon Lightless (Future Tech)",
+        "Icon": "{G}4206742e-5ebd-d254-1ca9-1ff5b2d4f770"
+      },
+      "Fragility": "75b30d41-f2cc-2ee3-0a62-f6bea4c3e901",
+      "ConsumedResource": {
+        "Amount": 500
+      },
+      "Recipe": "fe6e4f50-38bd-fbf8-3020-cba6574a9892",
+      "Density": "2e577d10-59ef-5844-aaf3-52d3e8f5f048",
+      "BlockKind": "50c04ae4-3467-86b1-4a7a-c5202f377c6a",
+      "PCU": 300,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

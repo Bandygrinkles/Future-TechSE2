@@ -1,0 +1,18 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1609"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "c585e67d-d419-4440-a8a3-49aa6bfb89e9",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2b0c2357-d7ad-7e17-9ffd-95c9f701e51a",
+      "AudioEffect": "event:/SFX/Explosions/ExplosionWarhead250",
+      "ParticleEffectDefinition": "47d1a621-156b-ea7f-7c7a-8ee4e76e96a7"
+    },
+    "DefinitionType": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "VRage:Keen.VRage.Render.Data.ParticleEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "f4e452b2-1b89-2e09-6f18-13144dd12176",
+    "EffectDuration": 1.0,
+    "EffectDurationVariation": 0,
+    "EffectMaxDistance": 3000,
+    "IsLooping": true,
+    "IsParameterDriven": false,
+    "ParticleEmitters": [
+      {
+        "Key": "7766cda2-c308-574c-0fa4-5f72d5b9264b",
+        "Value": {
+          "Definition": "7766cda2-c308-574c-0fa4-5f72d5b9264b",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      },
+      {
+        "Key": "2d610c0c-b548-c191-d2d6-b2b28ddeec7a",
+        "Value": {
+          "Definition": "2d610c0c-b548-c191-d2d6-b2b28ddeec7a",
+          "Parameters": {
+            "GlobalScaleFactor": 1,
+            "EmitterLifeTime": 1.0,
+            "EmitterStartTime": 0,
+            "GravityMultiplier": 0,
+            "WindMultiplier": 0
+          }
+        }
+      }
+    ],
+    "ParticleAudio": null,
+    "ParticleLight": [
+      {
+        "Key": "e4861e69-a524-3a97-299c-8a21209744e1",
+        "Value": "c865ac13-32a4-410e-9736-b6c0fb0b1804"
+      }
+    ]
+  }
+}

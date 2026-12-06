@@ -1,0 +1,89 @@
+{
+  "HandPlasmaCannon_Fire": {
+    "length": 0.8667,
+    "frames": 26,
+    "source": "Tools/RocketLauncher/RocketLauncher_Shoot.fbx",
+    "source_frames": [
+      1.0,
+      21.0
+    ],
+    "events": [],
+    "bones": 75,
+    "grip_drift_cm": 0.0
+  },
+  "FPV_HandPlasmaCannon_Fire": {
+    "length": 0.8667,
+    "frames": 26,
+    "source": "FPV/FPV_RocketLauncher/FPV_RocketLauncher_Shoot.fbx",
+    "source_frames": [
+      1.0,
+      21.0
+    ],
+    "events": [],
+    "bones": 75,
+    "grip_drift_cm": 0.0
+  },
+  "FPV_HandPlasmaCannon_IronSight_Fire": {
+    "length": 0.6667,
+    "frames": 20,
+    "source": "FPV/FPV_RocketLauncher/FPV_RocketLauncher_IronSight_Shoot.fbx",
+    "source_frames": [
+      1.0,
+      21.0
+    ],
+    "events": [],
+    "bones": 76,
+    "grip_drift_cm": 0.0
+  },
+  "HandPlasmaCannon_Reload": {
+    "length": 3.3333,
+    "frames": 100,
+    "source": "Tools/RocketLauncher/RocketLauncher_Reload.fbx",
+    "source_frames": [
+      1.0,
+      91.0
+    ],
+    "events": [
+      {
+        "Time": 0.76,
+        "EventName": "ReloadStart"
+      },
+      {
+        "Time": 2.42,
+        "EventName": "ReloadEnd"
+      }
+    ],
+    "bones": 75,
+    "handle": {
+      "times": [
+        2.45,
+        2.68,
+        2.8,
+        2.9,
+        3.3333
+      ],
+      "stretch": 0.841
+    }
+  },
+  "FPV_HandPlasmaCannon_Reload": {
+    "length": 3.3333,
+    "frames": 100,
+    "source": "FPV/FPV_RocketLauncher/FPV_RocketLauncher_Reload.fbx",
+    "source_frames": [
+      1.0,
+      91.0
+    ],
+    "events": [],
+    "bones": 75,
+    "handle": {
+      "times": [
+        2.45,
+        2.68,
+        2.8,
+        2.9,
+        3.3333
+      ],
+      "stretch": 0.978
+    }
+  }
+}

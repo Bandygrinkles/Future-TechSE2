@@ -1,0 +1,162 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.892",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.892"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "70af0379-9eb0-4251-bd8f-73667d10379b",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2ac5c283-0d8f-c4e0-514c-e98afffeba40",
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [
+          "AreaIntegrityToolEntityDetectorComponent",
+          "SphereShapeEntityDetectorComponent",
+          "AreaToolDetector"
+        ],
+        "ModifiedKeys": [
+          {
+            "$Key": "ToolEffectsComponent",
+            "$Value": "ee1ab344-2fbd-4437-975b-9d52edeb2bdb"
+          },
+          {
+            "$Key": "IRenderParent",
+            "$Value": "be99858c-b512-4bd3-92ea-e0a25068c49d"
+          },
+          {
+            "$Key": "New Tag",
+            "$Value": "be99858c-b512-4bd3-92ea-e0a25068c49d"
+          },
+          {
+            "$Key": "ConditionalSubPartsComponent",
+            "$Value": "b15ebbf9-d54a-68f2-8760-239f6df059cb"
+          },
+          {
+            "$Key": "DrillAnimatorComponent",
+            "$Value": "67c2f867-2099-dd44-e04e-e73f2fa480eb"
+          },
+          {
+            "$Key": "LightComponent",
+            "$Value": "569ce990-cb2b-47a0-abdd-19c462773bae"
+          }
+        ]
+      },
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "72e2ef60-d699-48a2-9959-4e246eecdacc",
+          "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "edf05368-ff4f-4b26-9f0c-8b9b50c90694",
+          "695e29f7-ace2-453f-95d3-39df70a99677",
+          "f862f6a7-9118-4ea5-95f6-274be654dbd1",
+          "ee1ab344-2fbd-4437-975b-9d52edeb2bdb",
+          "be99858c-b512-4bd3-92ea-e0a25068c49d",
+          "b15ebbf9-d54a-68f2-8760-239f6df059cb",
+          "67c2f867-2099-dd44-e04e-e73f2fa480eb",
+          "569ce990-cb2b-47a0-abdd-19c462773bae",
+          "1bb0bc9a-352f-434f-85bb-8f141bb14bf0"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "9bff7f62-e7b5-9dcb-708b-cab45f23e534"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "6e383b8e-3467-ff38-702b-d930271b8275"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "96b3a2de-e0a7-52b4-32a9-ce28e71128f2"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 7,
+            "Value": {
+              "Definition": "fb7fe2b9-e839-eb2d-7559-0080dc82bb45"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "c5664df6-9225-4ddf-9e89-b6603427c89f"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": {
+              "Definition": "cef0f0ed-76e9-03c1-bfb5-caed31ca87d3",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.Effects.IntegrityToolEffectsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 12,
+            "Value": {
+              "Definition": null,
+              "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ParentRenderAdapterComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 13,
+            "Value": {
+              "Definition": "12d6d4bf-cb3f-d6be-b63d-79850e680de6",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 14,
+            "Value": {
+              "Definition": "c5bef786-c5e4-4673-9f10-317c6d57338c",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.Shared.Render.Drills.DrillAnimatorComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 15,
+            "Value": {
+              "Definition": "8c0407e3-d727-668b-1bba-5f72c6746237",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.Point.PointLightComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 16,
+            "Value": {
+              "Definition": "c0bff5cc-e4d5-73ee-743f-95d12f87d632",
+              "Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Render.ColoringMaterialSwapperComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "404906a7-ffcc-4eb5-82c1-ef5bbe8ae7d2",
+          "4e8f232b-78b1-489a-956f-e35b6063c53f"
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

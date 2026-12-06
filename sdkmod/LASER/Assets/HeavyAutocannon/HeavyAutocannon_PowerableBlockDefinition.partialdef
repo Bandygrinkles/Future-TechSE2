@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "2b15e18a-6176-3e07-80ff-8d5b97f2ee6e",
+      "UIData": {
+        "Name": "Heavy Photon Autocannon (Future Tech)",
+        "Icon": "{G}f3147cef-0061-c7a6-29c2-e4dcdf2b4659"
+      },
+      "Fragility": "5246984b-20cd-c552-859c-163dba46f826",
+      "ConsumedResource": {
+        "Amount": 600
+      },
+      "Recipe": "6adf168b-66db-1ef1-d52b-adb8e8d45d3b",
+      "Density": "b5e40a2c-c172-c53a-adc7-110356a48232",
+      "BlockKind": "6b0ba0e3-820d-0d6a-e4f9-5c7482ba797a",
+      "DisplaySizeOverride": 3.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2312",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2312"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.GameSystems.Explosions.ExplosionDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "32c643ac-6667-2fbb-cd19-11303ff66c32",
+    "ExplosionRadius": 13,
+    "BlastWaveCoefficient": 1.5385,
+    "DamageTypeToDamage": {
+      "235c92de-c788-46f2-aab0-972b2e305115": 3000.0,
+      "a28e367b-9919-4601-99f6-d333fcbdb0ba": 214.29,
+      "1a83ac16-b2e3-4fa5-869f-fa1cd63b290e": 428.57,
+      "9fc2643b-1e26-4aa6-957d-e72b7292d505": 964.29,
+      "798fe06a-94c8-4b50-9732-c7e957941646": 535.71
+    },
+    "MaximumVoxelHardnessAffected": 10,
+    "CollisionMaterial": "860801fc-528a-9018-4a72-36e559353146",
+    "ExplosionDecal": "9929a8be-ff5f-4342-90b9-aaafa912ae3e"
+  }
+}

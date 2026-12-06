@@ -1,0 +1,35 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2204",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2204"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "82c7094d-886a-4fd0-a7db-2b519d6deb63",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "1dcf74a9-f90e-0270-1bb9-eaf19a8e8541",
+      "RoundsPerMinute": 194.6,
+      "ReloadTime": 30000000,
+      "MaxCapacity": 1,
+      "MaxAngleDeviation": 0,
+      "AmmoTypes": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "13f649fa-9a55-4d3c-9252-cb5d726c4902"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": "6181fa31-ebec-f0b9-1476-db3d6965115f"
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponDefinition",
+    "PriorityOverride": false
+  }
+}

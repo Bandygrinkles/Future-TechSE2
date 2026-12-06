@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1847",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1847"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "08468404-9b25-4c66-809a-16fa3963e178",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "CompositionToCameraPrefabs": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "a2cc6365-fcbd-267d-50cb-81e91560fc9c",
+            "$Value": [
+              "abebac26-b026-412f-b22b-47fdc89e0ef4"
+            ]
+          }
+        ]
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.GameSystems.CameraSystems.CameraSystemDefinition",
+    "PriorityOverride": false
+  }
+}

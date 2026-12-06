@@ -1,0 +1,58 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.109",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.109"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d8970349-a325-4b56-be1e-cf4768925416",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f506b66b-842e-cdea-e0fc-3ba0fdb62735",
+      "_entity": {
+        "Definition": "11b8f381-0d34-c9c4-8ced-599de22329c2",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "ff7db431-b48f-4828-88ba-2ef2dd3feb1f",
+            "a28d7c78-016b-417a-96aa-f1bc570bccb8",
+            "06641a8a-4c51-4cc4-aa1e-70c1eb3ea95e",
+            "db2e79ff-456e-4f5f-93cc-ef275edd2986",
+            "80dcfc1c-fce3-4815-bb17-074fb2329811",
+            "f1ac175f-b01a-4b31-8120-6d1bd3f246b2",
+            "da55fea3-6de9-4bb1-b724-aaec65d55918",
+            "8df786cc-225c-4894-b091-e108e1125794",
+            "9cfc5e24-513a-4f47-ba3b-8ba45969b8d3",
+            "798f5128-ce76-4590-b853-6db271c14c66"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 6,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 8,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 9,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.GameSystems.Ownership.OwnershipObjectBuilder",
+                "Owner": {
+                  "_id": 0
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

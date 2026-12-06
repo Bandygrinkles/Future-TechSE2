@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "44d3bab2-566a-e5b4-0371-de80053d7681",
+      "UIData": {
+        "Name": "Fixed Ion Cannon (Future Tech)",
+        "Icon": "{G}4151e1e0-f04e-8bc3-5c51-924614f9fdb1"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 250
+      },
+      "Recipe": "6954018f-5e8f-cff4-33fd-0c685af583f6",
+      "Density": "5bd90dc2-21d2-f494-8781-884ec466eca7",
+      "BlockKind": "91c0cf87-a64c-520a-98d1-7a6663b50c8a"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

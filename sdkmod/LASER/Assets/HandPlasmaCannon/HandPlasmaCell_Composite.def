@@ -1,0 +1,81 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1579",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1579"
+  },
+  "$Type": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "320f2168-9e32-9853-920f-64752949787a",
+    "TagSlots": [
+      {
+        "$Key": "ChildTransformComponent",
+        "$Value": "b5196451-5408-4b12-973c-db511894904b"
+      },
+      {
+        "$Key": "HierarchyComponent",
+        "$Value": "4e2329b2-87c2-4070-b7f7-9e1cfbeda431"
+      },
+      {
+        "$Key": "ModelComponent",
+        "$Value": "c09cf99e-1e9f-463b-a8e7-c98a1a51e466"
+      },
+      {
+        "$Key": "ModelRenderBaseComponent",
+        "$Value": "57ef5585-e86b-4cbe-af71-abed480d3940"
+      },
+      {
+        "$Key": "IRenderParent",
+        "$Value": "0f071f24-a245-4bf2-a056-b8a2ce83dd2f"
+      },
+      {
+        "$Key": "BoneParentedPositionBaseComponent",
+        "$Value": "e8e33bb4-c96c-4770-8780-2e0b3d2893d7"
+      }
+    ],
+    "Components": [
+      {
+        "Key": "b5196451-5408-4b12-973c-db511894904b",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponent"
+        }
+      },
+      {
+        "Key": "4e2329b2-87c2-4070-b7f7-9e1cfbeda431",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponent"
+        }
+      },
+      {
+        "Key": "c09cf99e-1e9f-463b-a8e7-c98a1a51e466",
+        "Value": {
+          "Definition": "bb0de952-3aa0-a446-8579-7da95cf8d3b7",
+          "Type": "VRage:Keen.VRage.Game.Components.Models.ModelComponent"
+        }
+      },
+      {
+        "Key": "57ef5585-e86b-4cbe-af71-abed480d3940",
+        "Value": {
+          "Definition": null,
+          "Type": "Game2:Keen.Game2.Client.GameSystems.Render.ModelRenderComponent"
+        }
+      },
+      {
+        "Key": "e8e33bb4-c96c-4770-8780-2e0b3d2893d7",
+        "Value": {
+          "Definition": "6e288ff3-ee9a-42b4-afd9-69365c816031",
+          "Type": "Game2:Keen.Game2.Client.WorldObjects.Tools.DynamicBoneParentedPositionComponent"
+        }
+      },
+      {
+        "Key": "0f071f24-a245-4bf2-a056-b8a2ce83dd2f",
+        "Value": {
+          "Definition": null,
+          "Type": "VRage:Keen.VRage.Game.Client.Render.RootEntityRenderComponent"
+        }
+      }
+    ]
+  }
+}

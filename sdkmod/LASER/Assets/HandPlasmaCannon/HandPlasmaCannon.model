@@ -1,0 +1,131 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2610"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetData",
+  "$Value": {
+    "MaterialAssignments": [
+      {
+        "MaterialName": "Chrome",
+        "MaterialReference": "3312f76c-b118-4616-bd95-adfb9b59a996"
+      },
+      {
+        "MaterialName": "MandelbrotGlow",
+        "MaterialReference": "207f42ff-90ce-4db8-83c7-97359b96dd87"
+      },
+      {
+        "MaterialName": "PaintedMetalDarker",
+        "MaterialReference": "cb933a73-bce4-4224-a7d8-c5083935dac8"
+      },
+      {
+        "MaterialName": "PlasmaGlow",
+        "MaterialReference": "58f461d0-8eb1-2c65-870b-733776c323a0"
+      },
+      {
+        "MaterialName": "RocketLauncher",
+        "MaterialReference": "0af9445f-c783-48c6-8d05-eb73998addd6"
+      },
+      {
+        "MaterialName": "RocketLauncher_LOD",
+        "MaterialReference": "8ec87a21-7690-4f3c-9f38-34a0ae4474ed"
+      }
+    ],
+    "MaterialStateOverrides": [],
+    "GeometryAssets": [
+      {
+        "AssetReference": "{G}5b3e77e8-8e55-3109-a9aa-72f6984ab905",
+        "UsedMaterials": [
+          "Chrome",
+          "MandelbrotGlow",
+          "PaintedMetalDarker",
+          "PlasmaGlow",
+          "RocketLauncher"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}e3e6aa53-5e77-e9ad-df74-5f32dd19ce50",
+        "UsedMaterials": [
+          "Chrome",
+          "MandelbrotGlow",
+          "PaintedMetalDarker",
+          "PlasmaGlow",
+          "RocketLauncher"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}16d0ee18-672b-04a8-2a73-756af868d296",
+        "UsedMaterials": [
+          "MandelbrotGlow",
+          "PaintedMetalDarker",
+          "RocketLauncher"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      },
+      {
+        "AssetReference": "{G}37438b77-2d0b-fc05-ab0c-3a4fd3e98c3f",
+        "UsedMaterials": [
+          "RocketLauncher_LOD"
+        ],
+        "Transformations": {
+          "Translation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Rotation": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Scale": 1
+        }
+      }
+    ],
+    "SnapToGrid": false,
+    "SuggestedModelSize": null,
+    "CollisionShapesAsset": {
+      "AssetReference": "{G}bf706802-b1e3-c169-9343-87ad62fb2a59",
+      "GroupsByFracture": [],
+      "GeneratePreciseCollider": true
+    }
+  }
+}

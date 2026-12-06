@@ -1,0 +1,65 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.892"
+  },
+  "$Type": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "19095591-3dac-53fa-1811-36a5944afe58",
+    "_entity": {
+      "Definition": "70826192-06b1-b890-7ba2-1ab37f2661a6",
+      "ObjectBuilders": [
+        {
+          "Key": "7a2e0e39-77e3-411d-b764-8f828d180a81",
+          "Value": {
+            "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+            "Children": []
+          }
+        },
+        {
+          "Key": "26bc8b32-806d-4238-a1da-65331e4fe83d",
+          "Value": {
+            "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+            "TransformWithEulerHint": {
+              "Transform": {
+                "Position": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0,
+                  "W": 1
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            }
+          }
+        },
+        {
+          "Key": "bf53427e-4c0b-43e1-a0d7-e0e3c34f1b65",
+          "Value": null
+        },
+        {
+          "Key": "ea82d42e-f4dd-4a4d-8c4e-a0453aab864d",
+          "Value": null
+        },
+        {
+          "Key": "a3901834-1c96-4a75-b3ab-5d25988f9eb0",
+          "Value": null
+        },
+        {
+          "Key": "e8c95f4b-4597-4ed0-ab9c-a909141b4d84",
+          "Value": null
+        }
+      ],
+      "DebugName": "Oculus"
+    }
+  }
+}

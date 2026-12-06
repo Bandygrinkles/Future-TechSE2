@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "fd438687-cdbb-3c20-36b4-0fdb2c6d2122",
+      "UIData": {
+        "Name": "Super-Heavy Turret Lightless (Future Tech)",
+        "Icon": "{G}98eb3ca1-7655-91e7-052c-9daa6942791f"
+      },
+      "Fragility": "33a3658d-a414-83c5-28e8-af03b3b375b2",
+      "ConsumedResource": {
+        "Amount": 2900
+      },
+      "Recipe": "49e1d80d-4c0b-1b94-c0f4-c7b2c430bcdb",
+      "Density": "90cf8195-3190-d080-a835-4a0b88de3784",
+      "BlockKind": "70a97ebc-ea6b-0687-ea4d-560908428ea6",
+      "DisplaySizeOverride": 20.0,
+      "MountPointGeneratorSettings": {
+        "Directions": "Up, Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

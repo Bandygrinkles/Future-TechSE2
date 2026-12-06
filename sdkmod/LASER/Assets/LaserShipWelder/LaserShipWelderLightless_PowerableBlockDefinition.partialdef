@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1336",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1336"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "780a00af-2ee8-476b-991f-61daf0554045",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "10247309-74f1-8641-c4f7-6960f5acafaa",
+      "UIData": {
+        "Name": "Laser Welder Lightless (Future Tech)",
+        "Icon": "{G}23ea7311-4b14-f259-a75b-648f389e3fd3"
+      },
+      "Recipe": "dd48f07f-a3f3-fe6f-55b8-e1cfe3e87640",
+      "Density": "32b77748-606e-5ab6-cf19-2195cc63dd66",
+      "BlockKind": "bced6c23-7f66-693a-4ad0-afec0e60a024",
+      "ConsumedResource": {
+        "Amount": 2000
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

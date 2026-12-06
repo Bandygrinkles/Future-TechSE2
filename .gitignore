@@ -1,0 +1,32 @@
+# Build output
+release/
+__pycache__/
+*.pyc
+*.log
+bin/
+obj/
+.vs/
+tools/Compiler/out/
+.hashescache
+.referencescache
+.startupblobscache
+
+# Made from Keen's files by the forges and makes (regenerate them with your own Mod SDK, see README "Building")
+*.fbx
+*.fbx.meta
+*_200.png
+*_200.png.meta
+*_800.png
+*_800.png.meta
+*_Icon.png
+*_Icon.png.meta
+*UnpaintedDecals_ao.png
+*UnpaintedDecals_ao.png.meta
+*UnpaintedDecals_alphamask.png
+*UnpaintedDecals_alphamask.png.meta
+FMODProject/
+FMODProject.meta
+
+# The SDK project files: tools/make_project.py writes them (the editor adds its Workshop ids to the .vrgproj on upload)
+sdkmod/LASER/LASER.vrgproj
+sdkmod/LASER/Assets.meta

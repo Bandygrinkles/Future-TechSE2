@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "2.0.1.3122",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.0.1.3122"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "cb369927-350d-4a32-9e61-1b31bf69cb48",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "51442f93-7cad-ee45-873c-36f93c0ae1aa",
+      "RecipeDefinitions": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "415e40c4-a75a-3ede-b2d3-85b847e5f931",
+            "$Value": [
+              "6eb93391-f5d2-4dea-bd23-512e8f3344cb"
+            ]
+          },
+          {
+            "$Key": "1673d8c8-3b87-cf72-8b95-6b33da363416",
+            "$Value": [
+              "97670719-c53f-45f0-800a-b94f9c7ab986"
+            ]
+          },
+          {
+            "$Key": "a037f3fb-b737-bbaf-840e-e807f5137caa",
+            "$Value": [
+              "0d4cadd8-fb26-4c80-986d-1a878d68f465"
+            ]
+          },
+          {
+            "$Key": "36a3e55e-a2a1-a40b-e339-b598820ff6eb",
+            "$Value": [
+              "5a4d831d-5608-41ed-8a87-8bc54bd4e1fd"
+            ]
+          }
+        ]
+      },
+      "MaxQueueSize": 20,
+      "ConsumedResource": 2000
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Production.ItemConverters.ItemConverterDefinition",
+    "PriorityOverride": false
+  }
+}

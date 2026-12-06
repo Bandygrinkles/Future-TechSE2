@@ -1,0 +1,28 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9deaaab2-3652-58f0-25dc-dbd853424b87",
+      "UIData": {
+        "Name": "Fixed Plasma Railgun (Future Tech)",
+        "Icon": "{G}4b8bdf8f-abc3-76c6-3b26-03dbf07dc6f4"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 250
+      },
+      "Recipe": "874952ad-4dfb-f2bd-2a18-1c0b24b251ee",
+      "Density": "003e2462-31b6-9c3d-0c44-d869a461c4b4",
+      "BlockKind": "f2056e6f-c3a8-8287-829d-6be34f0656dc"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

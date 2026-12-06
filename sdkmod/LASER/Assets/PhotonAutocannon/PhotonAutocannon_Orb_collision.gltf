@@ -1,0 +1,117 @@
+{
+ "asset": {
+  "generator": "L.A.S.E.R forge_plasma_orb.py",
+  "version": "2.0"
+ },
+ "extensionsUsed": [
+  "MSFT_collision_primitives",
+  "MSFT_rigid_bodies"
+ ],
+ "extensions": {
+  "MSFT_collision_primitives": {
+   "colliders": [
+    {
+     "collisionSystems": [
+      "System_0"
+     ],
+     "collideWithSystems": [
+      "System_0"
+     ],
+     "convex": {
+      "mesh": 0
+     }
+    }
+   ]
+  },
+  "MSFT_rigid_bodies": {
+   "physicsMaterials": [
+    {
+     "staticFriction": 0.5,
+     "dynamicFriction": 0.5,
+     "restitution": 0
+    }
+   ]
+  }
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "extensions": {
+    "MSFT_rigid_bodies": {
+     "rigidBody": {
+      "inverseMass": 1
+     },
+     "collider": 0,
+     "physicsMaterial": 0
+    }
+   },
+   "mesh": 0,
+   "name": "Collision"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Collision",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0
+     },
+     "indices": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 12,
+   "type": "VEC3",
+   "min": [
+    -0.05724320188164711,
+    -0.06400000303983688,
+    -0.05444096401333809
+   ],
+   "max": [
+    0.05724320188164711,
+    0.06400000303983688,
+    0.05444096401333809
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5123,
+   "count": 60,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 144,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 120,
+   "byteOffset": 144,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 264,
+   "uri": "data:application/octet-stream;base64,AAAAAG8Sg70AAACA+q89PTB46rx50Ak9xeeQvDB46rx9/V492XdqvTB46rwAAACAxeeQvDB46rx9/V69+q89PTB46rx50Am9xeeQPDB46jx9/V49+q89vTB46jx50Ak9+q89vTB46jx50Am9xeeQPDB46jx9/V692XdqPTB46jwAAACAAAAAAG8Sgz0AAACAAAABAAIAAQAAAAUAAAACAAMAAAADAAQAAAAEAAUAAQAFAAoAAgABAAYAAwACAAcABAADAAgABQAEAAkAAQAKAAYAAgAGAAcAAwAHAAgABAAIAAkABQAJAAoABgAKAAsABwAGAAsACAAHAAsACQAIAAsACgAJAAsA"
+  }
+ ]
+}

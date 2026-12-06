@@ -1,0 +1,107 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.2534",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.2534"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "3871f250-7e1a-494a-8b47-e414e2f4e7a4",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "14e7601e-b1a0-3dae-5ae0-2e7f4a231615",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "d358358e-30b3-484a-b8b8-2e5568c7298b",
+          "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+          "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+          "d2c707a1-c39a-4b60-b234-f441324a39d5",
+          "c15b3a94-e279-4398-9490-47671522aed5",
+          "9b634a7c-aa2b-47b8-bdc6-daa1ef437f72",
+          "5d8e9fc2-4e0c-4d56-8202-864a56a6c8f7",
+          "b774c010-ea97-4adf-b6ef-9d8a9e902c28",
+          "2b7076ee-2a7c-4019-85ec-0fff5053eb61",
+          "569ce990-cb2b-47a0-abdd-19c462773bae"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "123b7003-60b6-6aed-e8c6-02df54cfa961"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "1f98e0cf-04f2-8779-8935-04c3e378fb42"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 4,
+            "Value": {
+              "Definition": "3e88044d-7ef0-67db-6557-94840b17b7ae"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "1db322b7-368e-e146-9c53-c902d262152e"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 8,
+            "Value": {
+              "Definition": "a8b408ef-6087-89ba-9542-002c1e527b27"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 9,
+            "Value": {
+              "Definition": "c73b0557-92dd-b11c-00c2-33ef9b3c2f2f"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 10,
+            "Value": {
+              "Definition": "936bce6f-3bd2-930c-0e52-7dee70320b53",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Weapons.ProjectileWeaponComponent"
+            }
+          },
+          {
+            "Kind": "Insert",
+            "Index": 11,
+            "Value": {
+              "Definition": "f293843f-beb2-0694-e859-6ba4451ae259",
+              "Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.Point.PointLightComponent"
+            }
+          }
+        ],
+        "Removed": [
+          "2b7076ee-2a7c-4019-85ec-0fff5053eb61"
+        ]
+      },
+      "TagSlots": {
+        "$DeltaEncoded": true,
+        "RemovedKeys": [],
+        "ModifiedKeys": [
+          {
+            "$Key": "LightComponent",
+            "$Value": "569ce990-cb2b-47a0-abdd-19c462773bae"
+          }
+        ]
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

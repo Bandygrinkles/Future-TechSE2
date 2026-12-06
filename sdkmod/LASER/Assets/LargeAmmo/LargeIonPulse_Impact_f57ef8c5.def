@@ -1,0 +1,16 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3019",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3019"
+  },
+  "$Type": "VRage:Keen.VRage.Game.Client.Effects.Definitions.AudioVisualEffectDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "d04f941c-989a-98eb-3919-f6feb52b3a4b",
+    "AudioEffect": "event:/LASER/BeamHit",
+    "MinimumAudioVelocity": null,
+    "ParticleEffectDefinition": "c0b2d126-504d-1845-44f3-619891a17cf6",
+    "MaxParticleEffectImpulse": 4000,
+    "ProjectileHitOrientation": "IncidentDirection"
+  }
+}

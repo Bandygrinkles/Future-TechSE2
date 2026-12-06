@@ -1,0 +1,36 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1445",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1445"
+  },
+  "$Type": "Game2:Keen.Game2.Client.WorldObjects.CubeBlocks.Effects.ConditionalSubPartsDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "74a43aff-4e72-aa5f-dcfa-a9a87ae888c6",
+    "SubParts": {
+      "62757af6-7f4f-2898-45d7-10fc789ac6a6": "4471574b-5bb7-2c6f-6631-81dd07112a28"
+    },
+    "MeshPartsToHideWhenActive": [
+      {
+        "Key": "dc790b27-1a23-b34d-f51a-baee6ca6ab33",
+        "Value": "Fracture_03-Chrome_Subpart"
+      },
+      {
+        "Key": "3928ec69-73eb-6c09-8eae-86ae76215b97",
+        "Value": "Fracture_03-MandelbrotGlow_Subpart"
+      },
+      {
+        "Key": "98d18ae1-a14f-f385-5cff-68609d19b983",
+        "Value": "Fracture_03-PaintedMetalColorable_Subpart"
+      },
+      {
+        "Key": "5ae644fc-934b-fe1e-22a4-acc1d06c5218",
+        "Value": "Fracture_03-PaintedMetalDarker_Subpart"
+      },
+      {
+        "Key": "77904b7f-4e9b-11b7-4a78-43237f2758a1",
+        "Value": "Fracture_03-WindowGlass_Subpart"
+      }
+    ]
+  }
+}

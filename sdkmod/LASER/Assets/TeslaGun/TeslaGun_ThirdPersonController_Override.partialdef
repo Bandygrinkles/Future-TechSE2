@@ -1,0 +1,1350 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3144",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3144"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "90c615ee-ede3-4711-aa3a-c9ad6897a5e6",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "Layers": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "0d8d5cdb-424e-45b7-b65a-c9664450148a",
+          "89f3577f-c2f2-49f8-9f12-c132b1d28f56",
+          "4943cb80-94de-427d-be8b-402ed7d8b76b",
+          "b8f09c56-845c-41ae-985d-082b68fb6813",
+          "d3855c33-695f-4e51-b1af-1bb7e2e27e1c",
+          "c91a5e28-2af7-45a5-bf98-b370e2290024",
+          "320e931d-404a-4d6a-b7ee-ed8bb768a32a",
+          "c4aa6373-2e11-4896-ad5e-2e262a2cde68",
+          "d2383ac2-7b6b-46a5-b084-f3662675ea5c",
+          "5e0612cb-0b0f-4208-b8e9-00cbf50ea598",
+          "c49e1491-3e5a-4397-bb58-52b66564ae3a",
+          "516d0f09-16b6-4551-a869-319897095e86",
+          "b86b2f3d-4a09-486c-bf09-c619faba8768",
+          "962c11c6-0ecc-4411-95c2-845ba64a3a6d",
+          "3cfb2a6f-5d8b-41f8-b915-57ec96a82e62",
+          "4d84719a-a4b6-473b-9d06-83805b5d7553",
+          "5b3d5fcf-d190-4ea2-82bf-e2ace6be1d6a",
+          "c6301f34-09f7-43f9-970e-7935cd130f59",
+          "afe2f6e5-a86f-4d05-8eb3-20c630cb40e1",
+          "0c43f273-7cdb-4af4-8a98-00e1a94cae2d",
+          "748b38dd-46ca-429f-ade0-fa33cea70d13",
+          "49158af5-c614-4fe4-8926-205f0e8785bb",
+          "a3025313-1211-4add-890c-a0d220c0b5c9",
+          "f414ca6a-0c2b-4563-a63e-db7bb060a020",
+          "cd7b8a13-3944-4a47-93b1-0117df398483",
+          "1db2698a-06e9-47fe-9070-96b6bef6c644",
+          "3ce595ae-0044-42b5-924e-abad139f4da2",
+          "d37387fb-b2ec-4373-a1f1-5b76edeb0d89",
+          "47d7f8b0-990a-49eb-b5d1-3718929a7871",
+          "e9e9b751-cb3f-4db5-a16e-6cf71938a285",
+          "9b2a2882-3568-4a47-af14-42a929e3508d",
+          "8b4bf142-f12c-4df6-9046-89d48c82cbde",
+          "aa5fc1a1-fdfb-44c1-abe5-763ae9105a34",
+          "ef00a649-97f2-4141-ac94-339568d41ce9",
+          "fb6b9edd-8581-4a64-90a9-92872f4b7ab4",
+          "9b30825e-2393-4363-b0b9-2da694b9fa0e",
+          "3b956277-b727-4f09-a060-183a4cfde4fa",
+          "dc1fa969-67f0-46d4-a67f-523d995caf3a",
+          "4368b761-0733-4f26-ad6b-ecd011833d30",
+          "b64eea8f-8b05-4ed5-8bce-3fe4cbda9e20",
+          "a49a0ed1-bb88-4b2c-ad98-e41e7770f7dd"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 25,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "4c8dc638-a219-4126-953b-eb7cae3b4e73",
+                  "b4174580-e492-462c-9044-78a89f1dc28a",
+                  "5d779e16-446a-44bf-8f21-fbc6e833c37c",
+                  "56213a7c-e33c-4e09-b4b5-a86730194ace",
+                  "023c6842-4458-46fd-89cb-c40b49467f72",
+                  "e68e500d-23f5-4c28-a1db-2404c9bae47e",
+                  "c6e2d11f-1e6d-48df-8db8-a1f20b6d6cd2",
+                  "86d5d281-cdb4-4980-9c55-3d0a2f44b8e5",
+                  "c6b938a2-bded-40fe-96c0-176ebd26c5b7",
+                  "d0f9a8a2-4669-4ddf-8794-092364ed09e1",
+                  "cf8733c1-73df-447d-b213-d04e879b5e49",
+                  "2cafafa6-f646-47f2-80d3-999be261fdf9",
+                  "cf8763d6-4cda-46be-8830-2cf4570f2705",
+                  "d2dc38ea-5295-452e-9fe6-fd989d14606e",
+                  "136e983e-b61a-4ad7-8e8d-4d957a845142",
+                  "3b4b36d2-b9f2-4a28-af69-2a9cbb01a9a2",
+                  "50c58a2c-12b8-4fee-b034-b9ab0ce39f77",
+                  "edb4d8f4-c18c-4e05-b507-fae603204f2c",
+                  "f729e586-9850-45ae-8585-c36aee7936c3",
+                  "1e3dcd9a-1dc0-4dc4-8c5f-9d03d3a2c973",
+                  "a98e24a5-98c8-4d6d-b7f7-00ec87442568",
+                  "d3a0a022-3264-425d-9e7e-ad5b2cddbf89",
+                  "198de2c3-816d-4bb0-ba24-5a6aa7763fc8",
+                  "50d209fd-1cc8-4c95-bf33-d389afef4b3a",
+                  "b643e948-a678-4cc1-9777-0b5012919ad9",
+                  "42551788-3484-4c44-8114-c1fd92580874",
+                  "af118701-308b-443c-a085-fdb8e77ce53b",
+                  "22048ef4-e367-4f0d-b75a-10b3c027eb4a",
+                  "5f6e0c1b-f597-444c-b5ae-d3b91734b55e",
+                  "39ce459f-d4d5-0f90-b7c6-124665d7e007",
+                  "51265a88-b76b-79e8-034d-356b819764c9",
+                  "7de2cca1-d5ca-c478-b39f-b425d8213735",
+                  "c4fe54ee-55a9-3452-c4c6-d0185bc025f4"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 8,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "46877a52-e432-4e60-b681-f1d036c94eeb",
+                          "69d21444-77dc-3c7f-1f70-7d82d9a94854"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "17966dba-05b6-909f-bd3f-af7e6ed60041",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 14,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "f2003a2a-4f05-4658-ac69-44a03f602607",
+                          "818ae4d7-469a-bf6f-35e2-f05585a8d39f"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "4843a31a-3258-1464-e0a4-3719bfc3f20c",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 17,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "423e0377-49bc-4e63-abfc-95110b3ac428",
+                          "a95f34c5-bf26-8e01-891b-22705c1c983a"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "2b5efdb3-8f40-2deb-55f9-0c2b3e467ba9",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 23,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "425b9986-33c5-4b5b-8a3b-b325cf7d06b9",
+                          "ee8dcbd9-6402-4c6e-89d4-39ac6c9aceb9",
+                          "e4be5671-b94d-1847-c552-6570d422385d"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "33adff30-ba2f-cc8e-266e-371e0c31c2ef",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 25,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "3cae86ca-4adf-47ad-b1a7-5b2a57af8f33",
+                          "23181f04-a346-266c-da47-84df76c2b264"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "31ec41a3-ef32-8358-8395-4ee85a9eb090",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 29,
+                    "Value": {
+                      "Id": "baed3491-20e1-da2f-d082-142517c146b7",
+                      "Name": "None->Equip",
+                      "TargetNodeId": "b1a4db20-008a-4c37-ae58-469bd831928a",
+                      "Conditions": [
+                        {
+                          "Key": "05ede92b-84d7-7442-c545-65dc4232d681",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "f26bbb1b-b898-d9c3-ba48-9f0121c6c0c1",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "1ddb32f5-5a14-faa8-7d15-f0c56a852b8f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "8ad0db0b-cc38-c041-ff44-1fc00ec361ac",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0f78f813-8d83-45da-adca-f6362295e21b",
+                      "Duration": 1800000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 30,
+                    "Value": {
+                      "Id": "d4ea6f28-a00b-9d5d-7daa-ae1251e3468a",
+                      "Name": "Unequip->Equip",
+                      "TargetNodeId": "b1a4db20-008a-4c37-ae58-469bd831928a",
+                      "Conditions": [
+                        {
+                          "Key": "ac587ca2-d050-4d1a-fe0d-1a7d716acef9",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9eb35fe2-d8c1-a129-ea06-d8044a0b7e9d",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "a4d8689e-b1e1-b01c-7eb1-e8658f272f12",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "706c4e15-c5ff-6bfb-9fcf-bce4b7398d24",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "44abb904-ea44-424c-8b96-d723a4fae497",
+                      "Duration": 1500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 31,
+                    "Value": {
+                      "Id": "d65e4c31-e373-cb7e-3ba2-1f9704345013",
+                      "Name": "Equip->Idle",
+                      "TargetNodeId": "1bce4116-de35-4902-a5e1-df773f5c9a16",
+                      "Conditions": [
+                        {
+                          "Key": "c7c7a271-e425-cd94-262a-40b2c3af2fe5",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "b08cf535-7567-cdce-e8d3-8973d9c98de6",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "b1a4db20-008a-4c37-ae58-469bd831928a",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 32,
+                    "Value": {
+                      "Id": "bb261425-a3e1-afbc-c281-0199e6358d60",
+                      "Name": "None->Idle",
+                      "TargetNodeId": "1bce4116-de35-4902-a5e1-df773f5c9a16",
+                      "Conditions": [
+                        {
+                          "Key": "feadb73f-553a-fb15-a649-66de276720bd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e2c719a4-7ecb-b7d1-5d53-4caa3b6b22e9",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "52f18ae6-7296-613b-7180-3604abd03652",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "b4b1e18f-1b52-ac6d-d533-655401349b69",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "538cbea1-abea-47f4-8f93-cd31607a1e04",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "bdbeaf68-a7cf-b252-3f69-14ed336a2140",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0f78f813-8d83-45da-adca-f6362295e21b",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 26,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "e1dc0329-54bb-4b71-a026-11b3e125ce73",
+                  "2698a5f0-2987-421e-8cbd-e1bded9185d9",
+                  "62e314f2-0935-4154-9fb1-1aa8ed39f8a2",
+                  "0e93873e-a551-4662-bbe7-8d658a905a4e",
+                  "38da0915-2c50-4e38-a3cd-ab1a1b592af5",
+                  "f9941662-ddae-4cac-9ced-ed674b2526bb",
+                  "1d142591-e8c8-42fe-be8a-3ac39569c2da",
+                  "c281f9a2-2547-4d3f-a790-9de9d0542195",
+                  "601db4fd-6eb5-4973-92e2-ad45e0813152",
+                  "8f27cd87-55d4-499f-9605-6d8940eb1621",
+                  "c11079a8-58e3-4619-892e-aa683d75cec8",
+                  "c8211864-866b-4851-921e-15c1d4680668",
+                  "486b62c9-eff9-4da2-b231-77d06654fb45",
+                  "3149cef1-0432-45a0-a05d-c4a3846bca7c",
+                  "ac1a81e4-a8eb-4ec3-b5bc-d0ecf5614590",
+                  "8e0e1480-5ab6-4875-a834-2df1da9e5931",
+                  "4e60ba0a-0855-4ff2-a190-78be8a1338d0",
+                  "a72f0141-82e6-4380-bca4-fb32ea7ed2d8",
+                  "99865a70-912f-4cc6-a335-baa09f39460b",
+                  "23e20db2-dea3-43ba-9729-6d8fb6ca81f3",
+                  "83a912f5-d9f5-4779-b9f4-301c6d7cdbe8",
+                  "b9fcd6ae-18b0-4731-94d2-862b15b58921",
+                  "0bb8e930-7a4c-409b-b74a-ac6dfa0e20b2",
+                  "e37968ed-e37c-4d42-a60d-316502a412cc",
+                  "7c05065a-ea0d-4bed-99da-895a0bebd2ca",
+                  "d1dfc35c-7e25-4829-9d1c-09410c6b7309",
+                  "02d298b0-4be3-4a37-bb65-c2a6fce2572f",
+                  "e0890b11-c78f-42f0-b486-2f26b0408710",
+                  "3d0b3b52-3e08-43c5-ae5b-b606831bf9cc",
+                  "6411c210-766d-0ff9-f851-ba41a1ae28f6",
+                  "afdd037b-c8fa-d2c8-4933-3280612577be",
+                  "e5d1f1f9-2b59-13cf-b6fc-c85bc3712b9c",
+                  "4f5fbb01-e2eb-a6f2-e09c-92d499f2c84f",
+                  "55061252-bdfc-7341-6583-7a28a3867c72"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 6,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "5c392d90-b7ab-4270-afe4-ed481ba7646c",
+                          "b3ea41d5-a699-4714-a6e8-c2098cae8518",
+                          "aaba7cd2-7dc4-5bdc-c1d5-f7b5854e2a0f"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "0a2ad784-3ebb-5da2-383f-4064e5d4ded4",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 9,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "e4c282b0-beec-4f43-b895-4f2ce6adabd5",
+                          "175fb36a-c5f6-7eab-9bf1-fb927e9c2ace"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "ba930c65-7cbd-3eed-9dc6-9557299d174b",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 10,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "7f109416-1c25-4114-a86c-c916540d3c01",
+                          "2037c7c5-fc28-41b2-4070-19b980c3816b"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "9f0c8772-a6c1-bf18-d405-3889a7b02632",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 25,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "c9445e5a-2b52-4d2a-bcec-70a5866597fc",
+                          "9270b62d-9fc3-4950-8e03-f72f5724d592"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "9c5026e5-0da7-8c1e-c119-9b3137d81ce5",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 29,
+                    "Value": {
+                      "Id": "b77a37d8-7825-7491-678b-f710938eaab6",
+                      "Name": "None->Equip",
+                      "TargetNodeId": "8e2605ec-2de3-4696-b2c4-f2649ad64c34",
+                      "Conditions": [
+                        {
+                          "Key": "9ac81e1a-4c29-fc43-89a7-c6a48b0ce707",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "c15f9efa-cae6-e444-ccf5-a666c3c40c85",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "25355e26-c920-01e3-527c-de54f42bc047",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "afef3b2f-93cd-5215-8cd3-c7369fb88e51",
+                            "ComparisonType": "LessThan",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0.1
+                          }
+                        },
+                        {
+                          "Key": "30ca439f-98a2-b5a5-ae8b-d6c7b900bbb5",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "1de3bd68-3abf-9e4f-a3dc-0ee003b982e3",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "002122f1-7ec1-9770-fbe1-d38c898ba31b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9d37a973-2a9f-fa72-57af-e1024523c14b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Jetpack",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "249e9cf2-d799-668c-c510-8779c8bcaf71",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "bebd10fe-a50e-5ece-b13f-22c836b63058",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Falling"
+                          }
+                        },
+                        {
+                          "Key": "ab330734-51bb-36c2-a736-87f1a8f42cca",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "dbf94952-19a4-5b99-cd04-1b9e57ef968c",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "Jumping"
+                          }
+                        },
+                        {
+                          "Key": "add64ce4-8fab-46ee-29f8-e8ba487c9817",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9f63cf43-5580-73a8-9914-640ef641b57c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "15f59f1c-5d80-4e86-9960-958be8550ecc",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 30,
+                    "Value": {
+                      "Id": "2e2b4a43-6e76-f88f-4b0c-f3667f859697",
+                      "Name": "Equip->Idle",
+                      "TargetNodeId": "53c57898-0ddb-433f-9c0d-c4d3e0d483b1",
+                      "Conditions": [
+                        {
+                          "Key": "5cf05654-e0db-b8bc-726f-eb6f316d1898",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "d8b3750e-4430-c90e-61e9-1fcde9bd43ab",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "8e2605ec-2de3-4696-b2c4-f2649ad64c34",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 31,
+                    "Value": {
+                      "Id": "19f387f8-89ad-dd67-3824-de3ae95260f3",
+                      "Name": "None->Idle",
+                      "TargetNodeId": "53c57898-0ddb-433f-9c0d-c4d3e0d483b1",
+                      "Conditions": [
+                        {
+                          "Key": "d35448d2-4207-1b78-0ef7-8b539a483f72",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "94bb6b6d-24fd-72f3-52de-272b5ab1b07e",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "f15c3418-620f-1fa2-d0e8-1999fa9e8b46",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "4222ea57-5ac4-546a-e1b1-9ce0e49d5815",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        },
+                        {
+                          "Key": "d142c4cf-d3ab-1866-8c2a-e319b96eab28",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "df100a6a-f116-c1b8-2702-b288159b8ab4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "21c22882-e3e7-b429-e73f-b61443a3e558",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "d4a2b5ce-4342-b7a8-fe56-dcc755fa9f38",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "OnGround"
+                          }
+                        },
+                        {
+                          "Key": "9263b60f-1587-1081-a58b-b673b0bcdd13",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "8352719b-5927-b843-8269-f6c0d8fb5c69",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "7c696faa-4e73-086b-ab66-a486639d493f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "e0c50020-ef4e-0e68-6e83-dc803ded7ef4",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "15f59f1c-5d80-4e86-9960-958be8550ecc",
+                      "Duration": 3000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 32,
+                    "Value": {
+                      "Id": "8cf429f5-2b6e-997b-dd92-13a3befbdd9e",
+                      "Name": "None->",
+                      "TargetNodeId": "4cbf71ef-31d0-43b9-b6da-227d83c4bfd2",
+                      "Conditions": [
+                        {
+                          "Key": "37f6976b-3f0b-a24e-a2f3-3982b0bdca5c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e4581bf2-5f59-97d5-fd5b-3fdab4ee7585",
+                            "EqualityType": "Equals",
+                            "ValueKey": "GroundMovementIntent",
+                            "TargetValue": "Idle"
+                          }
+                        },
+                        {
+                          "Key": "ea2e10d0-536d-054c-6fe6-2963cff8a9cf",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "53f21bed-d8b4-2c5e-e085-d111022ce99b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "dd6fb29c-e772-e3ce-5d34-0e8da277d5ae",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "e5601652-c5ee-10aa-179d-cbd73dd9772a",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "15f59f1c-5d80-4e86-9960-958be8550ecc",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 33,
+                    "Value": {
+                      "Id": "e987a256-3bf4-8b6d-82d1-424d3f450ec3",
+                      "Name": "None->Sprint",
+                      "TargetNodeId": "28f8351e-aa7b-4b9c-93e4-a3d5c4cd9f17",
+                      "Conditions": [
+                        {
+                          "Key": "02c37b82-d185-23b7-1749-ef7d38064312",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "dcd734d9-8dfb-fa7b-ec7b-9046c2c62e7c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "GroundMovementIntent",
+                            "TargetValue": "Sprinting"
+                          }
+                        },
+                        {
+                          "Key": "85f2a25a-3475-4ca6-5323-4596543fb1c3",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "a24e4561-1c9d-b2fb-690b-40dcd86a2d67",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "15f59f1c-5d80-4e86-9960-958be8550ecc",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 27,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "13e2e95c-b158-423f-b12d-6a8ec81b52b0",
+                  "e8fdc463-1399-4404-9111-7ceebc4f2861",
+                  "f9ce5594-94f0-9ad5-7f96-b422f617773b"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 1,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "932dd1f4-0c7c-4218-8ba3-b79b6db52f7a",
+                          "6224b672-488f-cf8c-7692-7047fd6f32ab"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "dcd94f6c-b054-bb59-7bf6-8d7e569668d6",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 2,
+                    "Value": {
+                      "Id": "dfe37a84-4995-d20d-c209-768882f909c7",
+                      "Name": "None->",
+                      "TargetNodeId": "e30c6fc4-3278-42ed-b828-fa28e7a392a0",
+                      "Conditions": [
+                        {
+                          "Key": "6a3379e7-cd4d-7627-8bde-b11d6f77c98a",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9ca47385-6bed-a7bf-249f-c35b943671f4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a3cb458f-1b6e-4650-a748-b07aeca8aeaf",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 28,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "b7683501-da87-49cf-a693-8c37945ef8ee",
+                  "aaa83b37-9b74-455b-aaf3-12fb31e1d296",
+                  "d2a1a6da-c06e-46d5-a050-eccde672ff00",
+                  "71cbc982-7194-4d5b-9161-17e578cfb614",
+                  "5d0e1176-dfac-48cd-a2d3-155ea32317e3",
+                  "d5af9245-3166-4241-b948-8644a7554c65",
+                  "d860fb72-21fa-f141-d5ff-290691a2d839"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 6,
+                    "Value": {
+                      "Id": "bbba834c-ba3c-88c1-5d0b-27a4da023c58",
+                      "Name": "None->IronSight",
+                      "TargetNodeId": "c89b37b2-46f5-4af6-b8b1-10fc3e2267ec",
+                      "Conditions": [
+                        {
+                          "Key": "240e103f-b4db-abd0-fce3-d45fee933f82",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e4c31da0-89b0-e49c-9f7e-5b6beaa23899",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "c032c755-9595-10c1-0f2a-9faab54fab5d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "deceef76-b528-d85c-a2db-b8a28e9ab6ad",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponAimingDownSights",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "7c2c54cd-7b7b-3195-f185-77702d84efdd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "610a5a4d-be53-83af-c10d-a270afb469c9",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "b4883c47-9c5e-1dd7-5b2b-aa13bb10ad8d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "cb41f0be-8e12-8cba-d1e4-4bb531bc3255",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a9c128b9-171a-4a61-b30e-3ef37384e7d6",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 34,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "bea94b08-b92b-4aac-9393-6eca4d1d49ca",
+                  "37832938-0c09-451d-9317-e10a189f5bbf",
+                  "93fd8e3f-b920-4ee1-97be-46fb8f2a1f67",
+                  "7c7d1d1f-b40a-4bc8-81b5-05bb0b22ca22",
+                  "068d743d-4d8d-372f-f250-b9b03e46c18d"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 3,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "00b979c6-e61c-4e45-b42e-2dd913fbb0cd",
+                          "7820766e-b892-4157-a315-8e5daa54edee",
+                          "6bb67f6b-b461-4448-a710-5835420b4450"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 2,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "955864bc-496c-c962-1872-258c8ffae474",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 4,
+                    "Value": {
+                      "Id": "14325a47-0539-b2fe-1b7b-103ef81f55c3",
+                      "Name": "None->",
+                      "TargetNodeId": "129f41e5-046f-4b8a-99d6-03fed5e8dd30",
+                      "Conditions": [
+                        {
+                          "Key": "2708bd76-fc40-5643-46da-983502a9c4ec",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "feeb6cb5-27df-fc82-042e-d086abdb831f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "9ddd85b1-41f8-82a9-b4eb-bea440e19a50",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "cfbfe9c1-94b8-a13d-dfec-2c21f7a3b5ad",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        },
+                        {
+                          "Key": "67e52ca8-4186-7913-8f48-aa463eadf527",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "a94c920c-939f-66ad-17b5-2c5a31de0560",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "3cc4a9a4-88e3-8528-f924-8d581495e5dc",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "35242601-c30e-3fe0-b20d-c7330f70b682",
+                            "EqualityType": "Equals",
+                            "ValueKey": "CharacterState",
+                            "TargetValue": "OnGround"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "6c94eea2-25cf-4563-aced-8c2d0f8c636e",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 36,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "d1f70bae-44ad-4c5b-b104-600050d21ca0",
+                  "416f5968-c869-452f-b514-36095becb5c3",
+                  "27cf4631-5d9c-4478-b088-bba559e87fef",
+                  "de68cc84-0473-40c4-acde-044291040706",
+                  "76df1311-37ad-4f14-8cb0-f10140d21086",
+                  "6d40b5ad-27a6-417e-9ee6-699507889308",
+                  "b6164077-8caa-4cee-8707-d710908428b5",
+                  "54b1c33e-1fa5-45cb-aac6-f026c4da9900",
+                  "67685e75-9914-4b68-abe9-6d6977a4134c",
+                  "e0e0d2ef-a890-40e5-a00b-102e5d9ef74a",
+                  "411ca5b5-1ee8-4eab-9629-6583b8af236b",
+                  "93f15b9d-20e1-4b8b-87ab-eba1eeb0fecb",
+                  "33bb0eee-2f4f-4098-848c-bf64200563b8",
+                  "458c3085-bc54-48ba-9e45-fb1acd643194",
+                  "74c63d9e-7c08-44dc-a4d0-8786ae214ae1",
+                  "a128ed6b-361d-40e5-ae21-dd7a829139e1",
+                  "0a8c4d19-58fc-45c2-9a8b-610450ac1542",
+                  "f01071be-f67d-4137-94cc-a89d5d8d64fd",
+                  "e0cbeb52-4d39-470e-848e-1ad12656f0eb",
+                  "8556ee54-d2f7-45f8-bbf8-5cd88e2fd368",
+                  "0ca2c849-54ce-40f4-8159-7beeeac29ec6",
+                  "873ab5ac-6ea8-4e46-9444-e2c16dda5851",
+                  "8439428c-2cee-482a-8a75-85eb68335515",
+                  "229bf919-dc78-44cc-ba9f-589016b86b8f",
+                  "3a941ddf-21fa-4e1c-8157-dcec76a57df0",
+                  "605fe997-b629-4241-8264-fc761005a2bd",
+                  "3f2221c9-713a-4d18-88aa-b726e2852347",
+                  "9c6d65e7-ba88-461c-8bc2-482224bc0018",
+                  "09a73992-99e1-415e-89c2-163c10b4570f",
+                  "2bc70e7b-1ccf-47ce-be63-962911550b5d",
+                  "77c32bc3-154f-48f2-8e39-c7c1094f9bf6",
+                  "81c30105-683b-4d53-be24-8d79d1dd035f",
+                  "5150403b-9722-4aae-94a9-6d08bd0d0923",
+                  "8dabed1f-978a-46f8-94dd-3d92b4cec5fc",
+                  "e8dfef06-aa53-416d-8d40-8f287363d287",
+                  "a4f7d6a2-d036-7f95-049e-bdb9635b7cb8",
+                  "3a5016f0-7aa0-cca5-e783-9efa5a4b1400",
+                  "dc70d09d-5472-a253-3f27-270a564e1694"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 35,
+                    "Value": {
+                      "Id": "1ffc1804-23c6-1b5a-f428-06d88ef6ab14",
+                      "Name": "Soft_Landing->Rifle_Idle",
+                      "TargetNodeId": "72d1912b-6a92-4864-80cc-49e5476fae80",
+                      "Conditions": [
+                        {
+                          "Key": "e077efcd-d676-c7e5-56aa-0bc3d8bbb4a7",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e2f2b198-6172-c90c-17f8-c8d273b475c6",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "897604a2-85cf-64df-3994-06aa8df99c32",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "90433e71-5b13-a558-5f89-c4e864c38167",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ea135085-77e8-4b5d-8374-732a1e2d0e8d",
+                      "Duration": 2000000,
+                      "MinTime": 5000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 36,
+                    "Value": {
+                      "Id": "6acad7ae-5359-3130-03f5-7d8abce74976",
+                      "Name": "Hard_Landing->Rifle_Idle",
+                      "TargetNodeId": "72d1912b-6a92-4864-80cc-49e5476fae80",
+                      "Conditions": [
+                        {
+                          "Key": "176b4c86-e44a-73b0-9440-6c73b9c1cf89",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "abcdf920-879c-8140-914e-7cc3d455a68c",
+                            "ComparisonType": "Equals",
+                            "ValueKey": "GroundVelocityTotal",
+                            "TargetValue": 0
+                          }
+                        },
+                        {
+                          "Key": "6d9f2281-6288-6cd4-7e8b-38609e42870f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "9dd62af8-13ab-6eef-49de-46cd91d87237",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "20620489-5e50-439c-8a72-ca3c7cb530bd",
+                      "Duration": 3000000,
+                      "MinTime": 7000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 37,
+                    "Value": {
+                      "Id": "e3eae89f-e064-34ff-222d-616a117e5da1",
+                      "Name": "None->Rifle",
+                      "TargetNodeId": "d4b59309-1de0-4f53-9df2-ade74a453927",
+                      "Conditions": [
+                        {
+                          "Key": "8d8b6678-b6af-f14f-97a4-24a66358b227",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "45c2557a-ca02-0817-4a3a-970dba9f760f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2cddc060-a43c-4754-a50c-9458054a36ba",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "AnyNodeTransitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "fda17b64-15f5-4cb6-9e62-f2a4194bc0dc",
+                  "82cf09a1-739a-4736-9538-a4a26eb0374e"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 0,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "c4e764ae-ca4d-4bab-b165-78652cceafc9",
+                          "2b9df1eb-7043-4613-8c95-fdfb40d47bf0",
+                          "cd19cc00-4aa3-48b9-8b1d-81273ebbb5be",
+                          "bb799442-a829-41e1-9a21-d352a0c699da",
+                          "f7fa7b0e-7ca8-430f-b514-4ae7262ee6e7",
+                          "17b90b73-36d1-0c62-46fc-0ecb275475d7"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 5,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "04e3cdc7-1df6-3602-945c-787ada89101d",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 38,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "514e9560-453a-498c-bedf-4ab0c8c1deb6",
+                  "81fd53ae-17a0-43aa-b063-ce727075baa7",
+                  "99e6b111-3714-4a60-a4c8-d06b6cfe9561",
+                  "a8cdba8d-7c09-44c2-8dd3-aaf9a710b89e",
+                  "61da4868-315d-4439-b05a-0459f6fed2a3",
+                  "958a8726-1952-4582-ac4f-269215f0880f",
+                  "ea3b7fc4-5b75-4a08-89ea-4c943abd5d17",
+                  "8f5173fe-05a0-490f-a974-d2d3577f5deb",
+                  "230d4645-724c-4308-92c6-2af7eba0857f",
+                  "2127b823-54a0-4064-97f7-8b7944cc30f9",
+                  "409137fc-11ac-422a-9a7b-4ef214caa700",
+                  "e94359f7-0659-48b4-bd6d-ee4c4c0a4bc4",
+                  "a50e56d5-3641-4b1d-a474-fadd9d21d9c6",
+                  "c8ed96e3-ee10-46db-9e00-6e877acaa3d1",
+                  "03b97e3e-d11f-454f-9118-8c913ca136e2",
+                  "20ffa50b-a2f6-4556-bd1d-d784b4d5f985",
+                  "787f64fc-0af7-4a46-ba32-d62635943ba4",
+                  "177d4fa3-3614-4cb6-b65b-69eba8248f3b",
+                  "f14d610b-9f3e-4b35-867d-9487c948fadd",
+                  "9fe72329-a390-413c-87d2-a156a0e8df37",
+                  "99195a25-23d6-4e63-b217-1bb408e1e128",
+                  "72f9155f-38e0-43f2-aa63-b1505851f96e",
+                  "afef3872-2556-4229-9114-6d1e6b8bf685",
+                  "3a9f5546-355f-4c77-877a-d8476a81b938",
+                  "ed9cda27-2436-4d71-b619-66fa920d7b02",
+                  "aabe8c20-3308-4611-96aa-23e0a9270bd8",
+                  "6a7031f4-7306-4a19-9471-47384e595435",
+                  "79f833af-a09f-40bf-9ab4-2e1da34cb998",
+                  "446b59f1-67e6-c185-fb46-1d1e70d94224"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 16,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "91e347c9-3625-4c36-974f-5d12abf47157",
+                          "ad4bebe2-a402-48ae-228d-21089e08108e"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "8f8154a1-0806-115e-a95b-b2379e4fde6c",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandTeslaGun"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 28,
+                    "Value": {
+                      "Id": "5b62b578-c593-0e2e-f4ba-d134b30ba72f",
+                      "Name": "None->",
+                      "TargetNodeId": "cfebe8f3-8d8e-4499-91b8-fa9a476e54f2",
+                      "Conditions": [
+                        {
+                          "Key": "c6ee4f07-2102-fd35-a1f2-88e4038f4288",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "51516f1d-e833-9813-7d6c-0f214d922cd2",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandTeslaGun"
+                          }
+                        },
+                        {
+                          "Key": "cafa5b7e-2678-160b-8990-14f86e715431",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "ed2cf905-20e6-8451-9dbc-1cc846422352",
+                            "EqualityType": "Equals",
+                            "ValueKey": "Crouching",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "02016736-b0e3-4d4a-977a-7e87dddfd222",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Animation.Client.Data.AnimationControllerDefinition",
+    "PriorityOverride": false
+  }
+}

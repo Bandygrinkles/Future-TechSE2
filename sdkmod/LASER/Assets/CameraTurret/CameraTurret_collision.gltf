@@ -1,0 +1,257 @@
+{
+  "asset": {
+    "generator": "L.A.S.E.R forge_camera_turret.py",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "MSFT_collision_primitives",
+    "MSFT_rigid_bodies"
+  ],
+  "extensions": {
+    "MSFT_collision_primitives": {
+      "colliders": [
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 0
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 1
+          }
+        },
+        {
+          "collisionSystems": [
+            "System_0"
+          ],
+          "collideWithSystems": [
+            "System_0"
+          ],
+          "convex": {
+            "mesh": 2
+          }
+        }
+      ]
+    },
+    "MSFT_rigid_bodies": {
+      "physicsMaterials": [
+        {
+          "staticFriction": 0.5,
+          "dynamicFriction": 0.5,
+          "restitution": 0
+        }
+      ]
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 0,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 0,
+      "name": "Mount"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 1,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 1,
+      "name": "Head"
+    },
+    {
+      "extensions": {
+        "MSFT_rigid_bodies": {
+          "rigidBody": {
+            "inverseMass": 1
+          },
+          "collider": 2,
+          "physicsMaterial": 0
+        }
+      },
+      "mesh": 2,
+      "name": "Mountpoints_Collider"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Mount",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Head",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2
+          },
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "Mountpoints_Collider",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4
+          },
+          "indices": 5
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.12990380823612213,
+        -0.25,
+        -0.15000000596046448
+      ],
+      "max": [
+        0.12990380823612213,
+        -0.20499999821186066,
+        0.15000000596046448
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 84,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 16,
+      "type": "VEC3",
+      "min": [
+        -0.10911919921636581,
+        -0.20499999821186066,
+        -0.12600000202655792
+      ],
+      "max": [
+        0.10911919921636581,
+        0.07500000298023224,
+        0.12600000202655792
+      ]
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 84,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3",
+      "min": [
+        -0.24,
+        -0.25,
+        -0.24
+      ],
+      "max": [
+        0.24,
+        -0.25,
+        0.24
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 192,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 168,
+      "byteOffset": 192,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 192,
+      "byteOffset": 360,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 168,
+      "byteOffset": 552,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 48,
+      "byteOffset": 720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 12,
+      "byteOffset": 768,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 780,
+      "uri": "data:application/octet-stream;base64,gQUFPgAAgL6amZm9PG4pIwAAgL6amRm+gQUFvgAAgL6amZm9gQUFvgAAgL6amZk9WSX+owAAgL6amRk+gQUFPgAAgL6amZk9gQUFPtV4ab6amZm9PG4pI9V4ab6amRm+gQUFvtV4ab6amZm9gQUFvtV4ab6amZk9WSX+o9V4ab6amRk+gQUFPtV4ab6amZk9w9AQPYXrUb7D0BC9w9AQvYXrUb7D0BC9w9AQvYXrUb7D0BA9w9AQPYXrUb7D0BA9BAAKAAkABAAJAAMACQAIAAIACQACAAMAAgABAAAAAgAAAAUAAgAFAAQAAgAEAAMABQALAAoABQAKAAQACgAOAAkADgANAAgADgAIAAkACAAHAAEACAABAAIACwAPAAoADwAOAAoAAAAGAAsAAAALAAUADwAMAA0ADwANAA4ADQAHAAgABwAGAAAABwAAAAEABgAMAA8ABgAPAAsADAAHAA0ADAAGAAcA43nfPYXrUb4lBoG9W1IOI4XrUb4lBgG+43nfvYXrUb4lBoG943nfvYXrUb4lBoE9iHvVo4XrUb4lBgE+43nfPYXrUb4lBoE943nfPc3MzLwlBoG9W1IOI83MzLwlBgG+43nfvc3MzLwlBoG943nfvc3MzLwlBoE9iHvVo83MzLwlBgE+43nfPc3MzLwlBoE9w9CQPZqZmT3D0JC9w9CQvZqZmT3D0JC9w9CQvZqZmT3D0JA9w9CQPZqZmT3D0JA9AwACAAEAAwABAAAAAwAAAAUAAwAFAAQABQALAAoABQAKAAQACgAJAAMACgADAAQACQAIAAIACQACAAMAAAAGAAsAAAALAAUACwAPAAoADwAOAAoADgAJAAoADgANAAgADgAIAAkACAAHAAEACAABAAIAAQAHAAYAAQAGAAAABgAMAA8ABgAPAAsADAANAA4ADAAOAA8ADQAHAAgABwAMAAYABwANAAwAj8J1vgAAgL6PwnU+j8J1PgAAgL6PwnU+j8J1PgAAgL6PwnW+j8J1vgAAgL6PwnW+AAACAAEAAAADAAIA"
+    }
+  ]
+}

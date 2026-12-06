@@ -1,0 +1,1297 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3144",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3144"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "5830d9d3-8984-45a0-87d4-ecdd3668bbcb",
+    "PartialDefinitionKind": "Override",
+    "Manipulator": {
+      "Layers": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "01ddad1b-8336-4828-b029-3946dcb1be5b",
+          "6f5ec7f4-e129-43b6-b650-f32d418ac734",
+          "e85e5459-f311-4c5a-a919-33a9e4ab0643",
+          "9c2f0813-c47b-4cc5-81cb-b10b89618e30",
+          "5dad6a5d-f526-44d7-8091-6eb27760c505",
+          "f636c7e5-f988-4c8a-806a-d555df5b07d8",
+          "464e76c5-6779-4583-bcad-4a00b0729ff9",
+          "398678c0-af87-4c20-80e0-4fed99b8d668",
+          "f7584b2e-0954-460a-9c0d-fc032ffc4f74",
+          "04ccc957-9264-43db-806b-45c4e06339f6",
+          "18b0fd98-1e32-428f-81c0-14b5816c12d9",
+          "afe98376-b4e4-4ef5-96d3-ecc0fa3685f8",
+          "a9999c11-1e32-411a-9afc-a78343d7a806",
+          "2e3b9295-d2e2-48c0-bfa4-d2d40097f0e5",
+          "d7ae3a58-4b0d-4cca-9c7b-012425276982",
+          "33476b45-2963-4580-9a4d-70ca7b5b92e3",
+          "cdc9a6cf-cdff-4a4d-9aa4-fc96f5ecf2e7",
+          "6779d710-641d-43db-a92e-ec61e2333848",
+          "df74857c-8bca-44ce-89f4-0971e6fd6504",
+          "6773682a-94cc-4516-9e09-f38ceea8df05",
+          "6b5f0aa9-b925-4076-8f6c-5300bc79800a",
+          "a6faaa2e-d48e-4ea1-80bf-39216d11c62f",
+          "c6096969-bae3-4f0d-bd48-cec39720e0d6",
+          "c6dc44c9-1780-48cc-8bc0-03a0051969c7",
+          "3af6257e-7ef2-467e-a836-1159cecb195d",
+          "4483a7ff-836d-46a2-b7b1-e9e649d596ff",
+          "81cf8fe2-4e06-47f3-a70e-d0b31f0a6226"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 0,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "f6804115-8ad3-4fe1-947e-1566074d0bf0",
+                  "f0f301ca-3350-4722-9702-edaf434a6b43",
+                  "3185936c-4b49-4e72-bfa3-77c0c72beb2d",
+                  "f05091db-fcf2-4b3a-9c0b-78c680f0b84a",
+                  "c29f84fc-8169-4259-90fd-3e77de2c5a53",
+                  "58c5e1f0-3a72-493d-8a59-10b6147d0de2",
+                  "ab95e00e-7c97-486d-a355-27e183e1310d",
+                  "a7642935-975f-4dfb-8afc-9af92b7337c9",
+                  "58037750-f72e-4bf9-8b44-36e7bc34d239",
+                  "ede84d79-8427-43e1-b90e-f2f271373a72",
+                  "09f3f339-46ec-4d56-b586-3a6a6c4601e6",
+                  "abcc9fce-fe42-421a-bd0d-65c181207541",
+                  "5e2eac7a-b6ab-4315-a6dd-1186cd29e678",
+                  "8bc4e274-fb04-446b-8b60-acaa25bdc874",
+                  "626e76c3-fea6-4e78-a93f-f3b31f07782f",
+                  "b6ffd24b-f137-4cad-b43e-e9c5df9db991",
+                  "491af6d5-6c53-4a56-b7e8-7dc03e926e33",
+                  "263bb752-ff2c-43f4-925d-6bddb6e3473e",
+                  "57ecc4fe-9023-46fb-a7d2-72a3afeb52c5",
+                  "c80fdbca-2189-4709-a0bb-49bf5f81694b",
+                  "e514b9ba-03fe-4fec-bca7-b9de4dac367e",
+                  "8c7b9868-adb3-49bd-897d-d9764669970c",
+                  "49d99f5d-1c67-4b1a-8182-e6877263e2e8",
+                  "d724578f-5299-49af-8b72-0b69becb79ed",
+                  "78b6cf85-d702-4116-bea7-38949f21fb13",
+                  "744e25b3-6ff2-4794-8b3f-3dd6dd2c6e4d",
+                  "5620f4aa-2fad-44a7-962f-c15a637a9821",
+                  "f9e6370a-d878-4aca-bbd2-2e49dd216d7d",
+                  "65f1a8a9-5ee4-4ba1-8159-12dc3cff8661",
+                  "e794c54b-3046-4288-917c-34b1e24aa868",
+                  "1b8987bf-ec7f-4dec-a6c6-905267efb0c8",
+                  "e7a9e30f-3fe2-4fd9-a0a1-cacc4dc37ad9",
+                  "d9e34836-fcf1-4af4-8b88-b7269701b3e5",
+                  "10b14fb7-9e40-45ba-9131-0ba8ba6b5ada",
+                  "f6ed8e7a-a63d-4312-a52d-9c4b09ddd590",
+                  "fbb3cd2e-cc8f-47b9-83d0-9afe26805c43",
+                  "2246d059-d333-45b5-b6ad-749ccbe0d9f5",
+                  "d30996c3-5464-488a-990a-5c15e45f5619",
+                  "143f9877-a8ed-40b1-bb7d-b1283014dd27",
+                  "2c8a12f5-b57c-4b50-8316-6322c8f24af5",
+                  "7aaa4c58-5ce3-470f-a627-752a3d6a314c",
+                  "13c0d318-5284-439e-aba7-43fbfcc14b65",
+                  "7aea4fd4-327b-46c9-9f12-763db8d637eb",
+                  "2dda7fac-258c-481f-9a2a-d89d93fe2667",
+                  "03a41f53-c0c7-49f6-949a-d4887752185a",
+                  "1781283b-a9c8-4874-8386-86bfd6f1cbb7",
+                  "5d165f7a-9801-4112-bd48-f5de3b68b256",
+                  "8f3d43a2-1d71-4851-90cf-683221cc43c0",
+                  "8e705ded-2338-4dda-aab0-1963ea8e2b22",
+                  "f6ac3011-b6b3-4cfc-8c5d-b364a6c382a7",
+                  "78eaccdf-0bc0-48ce-b1d6-67c260d1d896",
+                  "6fc1434c-f193-49d1-8181-ee9c7180466a",
+                  "155a32d7-a26c-422a-b47c-a3633d2658c0",
+                  "8b5d6d78-822a-48c5-9e3a-1e38530d5abc",
+                  "f46c6f28-e082-4f57-82d4-824c6b14e410",
+                  "066b4b91-9266-4d40-8a63-d875727b01d5",
+                  "646a38ae-70b4-4350-b914-2e2259905a50",
+                  "4b87222c-19a2-488c-aabd-61deca6f91ae",
+                  "0cb40abc-3f5f-4649-8de5-4e3b04019892",
+                  "e9566082-1d43-4162-88fe-467efc2a31a2",
+                  "ebc666a9-d62c-4d66-9f37-79f133bb9bfe",
+                  "d1d61bc6-a8c1-4cba-a502-2ca5cc88b8a0",
+                  "7b5d5270-6758-42d7-860f-4449d8a8ab26",
+                  "2936a32e-2374-4d47-a89a-abbbbfa990e5",
+                  "06d0e59c-8b9f-472e-9ce4-be624796a0f9",
+                  "8e8e77e3-0d72-47e9-8274-7c6e4115427c",
+                  "6267b019-66d0-4033-9476-84254eb91fcf",
+                  "5da68630-2ac9-4e2c-8a73-ce5b122c1715",
+                  "4cdac8b0-09e4-4137-a0e3-e036bf0f6500",
+                  "9ec53484-0a1d-48a2-82cb-2d58890fdf95",
+                  "e458ecbc-3c11-4459-bd27-02e3678c49c4",
+                  "267f9bd0-0709-40df-89ea-eebdb91f0cfb",
+                  "5499a938-5751-f2d4-dc65-5733c66be196",
+                  "631fab7b-3129-45a8-aed6-8970626d3c53",
+                  "8718da7b-8433-43f8-8614-ec66b2144f6d",
+                  "1214875a-ea8d-4171-9512-2c9c52806ee9",
+                  "79007038-6a86-4745-8db5-6e8a3a833055",
+                  "e629f68e-e15e-488b-91a1-12516384e4c8",
+                  "b9e8b1cd-883b-4b96-8cf0-e58c6cb73aef",
+                  "32d24d3d-8fba-412b-aaf0-3912e004bd8c"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Update",
+                    "Index": 55,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "198014fd-55e4-4b35-a8b3-ec342ac63f48",
+                          "e741f9ae-fbf2-41db-9e8a-265d62998297",
+                          "e8ff4e0d-f660-4f66-a95f-385e5a17c206",
+                          "acb262b5-64d0-462e-b344-40e7266d6ec0",
+                          "6e9d289c-3bce-4b4c-b672-c405e35946d1",
+                          "8991bc9d-8cfb-fc78-63ed-b83d40489cca"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 5,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "dff17e60-afdb-2e52-c0cf-3f2947c5b106",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 72,
+                    "Value": {
+                      "Id": "b4ef3983-a8ea-8124-5d03-5d6b9ba07473",
+                      "Name": "->R_Launcher",
+                      "TargetNodeId": "9d6d01ab-ffcc-4bd8-8103-f7b7d7cf703b",
+                      "Conditions": [
+                        {
+                          "Key": "19f38e95-543b-1eaa-b59e-5d15190f961f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "0dfea3d5-4aa7-5bbe-79f0-98290a396b5c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "e5d0d8b1-73a1-4658-9b38-63f262957b3e",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 22,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "2f08e2b7-e66a-48a9-ae89-64f085e53d2d",
+                  "5d4fcaf6-8201-4918-aac5-3e0e1348809e",
+                  "474702bb-da07-4f27-a7b2-237d56ed9797",
+                  "3626a555-b662-4e50-a50b-6ddd3802f710",
+                  "061ae56d-dc3a-448c-aacc-60f34b7850a3",
+                  "48dfdfad-8616-45cb-b759-e1513b571f89",
+                  "1bed0708-ca36-481d-afb4-42665fa3b032",
+                  "c594d9f4-d35a-4b7b-a264-297d3548f7b9",
+                  "f48184b6-9707-45a9-9ea3-6883808d99c2",
+                  "55c0acaa-53ca-a5d6-3e01-5b9ea5716fbb",
+                  "130c282a-f3ba-a7f4-f207-807cb08ba7d7"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 9,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "83ac08cd-5535-cb9d-52c4-d33afc509e40",
+                      "Name": "PlasmaShoot",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}f36597c5-86ca-c837-1c9f-086ac6f6fef8",
+                      "FPVClip": null,
+                      "RandomizationClips": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 10,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Name": "PlasmaReload",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": false,
+                        "RagdollRightArm": false
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}7b750dea-2048-915a-b84a-e9b1e7281a40",
+                      "FPVClip": null,
+                      "RandomizationClips": null
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "ccab40c4-0ef4-4123-a05c-c07f5ebbec52",
+                  "e26ad357-d4b7-a78f-ade4-9ff118ad4478",
+                  "a6628283-8240-4ede-8263-526063df7d88",
+                  "47f752e3-7c6f-3816-3d09-c0af45d8b158",
+                  "68b542c7-8e1f-4a2e-aa3b-a19ab18611d5",
+                  "3729ef02-c988-4ecd-b20e-592f7563b7c2",
+                  "0bfdff28-3bc1-4ff1-8794-ac27bf745411",
+                  "c6061b81-bde8-41fc-878a-419bf4b96bf4",
+                  "086a1623-55bb-77fb-9831-276753951406",
+                  "3715540b-55fc-4d3a-8894-dd6d2d3ae599",
+                  "f4c2e342-3c40-4f6a-866a-d7ec34261545",
+                  "7f3021f8-984a-af34-1e8c-2df573e2c10e",
+                  "0821cbdc-4607-481a-8372-2b8f6fc39b30",
+                  "5be80fcd-aff0-431d-86e7-4624fa29b5a9",
+                  "0bfab0a8-35f9-d1a6-dc9c-33060c8ad8fc",
+                  "099c0e14-afa4-4514-bdc3-64a1e4dae338",
+                  "21bd0b0d-d36c-0c8d-5f56-201290c09a3e",
+                  "ed0dd331-73e4-4c9a-b427-836c7096ae84",
+                  "3b12e5cb-158c-f8a1-a283-16f2d7c1e16a",
+                  "c2e672c0-5ce4-4163-89cf-ab8304cad48f",
+                  "eeed3425-22d8-ea84-2694-b8fe6eda4882",
+                  "5c413c22-6f33-40fe-a577-3d8d12e39401",
+                  "e7c2d398-9dd5-6c3b-bfb8-fd87b09158f9",
+                  "46af3466-cfc6-4b1a-a55e-34978bc9e852",
+                  "8dfe5429-d084-fa17-d54d-07dfe8cbdbcc",
+                  "c052d00f-8d5a-49c3-8ec7-713430e25e17",
+                  "a18c5b3c-30ff-4355-8e0c-2c9e6ee72a8f",
+                  "c6afa397-8602-7655-87c4-aad3f3b53ee3",
+                  "b075891c-e7ad-4c63-ab2e-1a074c62ae8b",
+                  "11fa5770-c90d-411a-b1fb-bf90d56c1d24",
+                  "bed0f304-7680-4a8f-8fbb-e5dcc5386fcf",
+                  "99b68710-277d-45be-ad40-6491a5902d13",
+                  "9b41154f-42c0-40e8-943c-7e6e21d923db",
+                  "507c4c07-4eaa-49dd-881e-c78386ffbb22",
+                  "302749dd-8119-4d5f-b95d-fa2bbdc71250",
+                  "2c44d824-2e49-48f5-80d2-833c7c9ba3c5",
+                  "f7faf6d5-fa2e-4111-b8aa-add69e1a1452",
+                  "cf627c12-c8fa-490d-a339-bb258517d0a8",
+                  "6e39c7fb-4cf0-4677-bfa0-0156a7768ba3"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "c9126840-a771-7e9a-ec6f-86a1b04d5f3a",
+                      "Name": "None->Equip",
+                      "TargetNodeId": "fd3fefdc-9720-459d-a4e1-0236a28deb6a",
+                      "Conditions": [
+                        {
+                          "Key": "5c4fa8f9-7028-53a7-9c26-a9ce3412cd0b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "3627e391-8236-d6e9-e6bc-eaa8435a78f4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "970cc3ed-bf26-4857-9302-a9fc5fdc5920",
+                      "Duration": 1500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 3,
+                    "Value": {
+                      "Id": "2c19a3aa-38eb-2b52-9140-76832d8a3990",
+                      "Name": "None->",
+                      "TargetNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Conditions": [
+                        {
+                          "Key": "34f25b36-1045-484e-12d3-4c34a542e595",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "052e0c47-d9f1-1d81-28a7-957c83f2e898",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        },
+                        {
+                          "Key": "5235f6ea-3e7f-9a4d-9d87-9df92ba123f0",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "8ca62544-5eab-bef1-126b-642f53822313",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": false
+                          }
+                        },
+                        {
+                          "Key": "0750ec14-5b0f-cd88-84a8-ca0819a0ba67",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "4bd47f7e-9a4d-812e-051d-b2d74ff8d195",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "970cc3ed-bf26-4857-9302-a9fc5fdc5920",
+                      "Duration": 2000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 4,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "19e2498c-79b6-4c2c-b2d5-16ea0a8ac565",
+                          "f3263965-8ad5-d387-8b54-0abf50eadea5"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "b5e4575c-9bd3-6a02-06f2-3bc47410884e",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 8,
+                    "Value": {
+                      "Id": "d6f6b4af-ecf4-2c0e-f504-a6c51564b347",
+                      "Name": "Unequip->Equip",
+                      "TargetNodeId": "fd3fefdc-9720-459d-a4e1-0236a28deb6a",
+                      "Conditions": [
+                        {
+                          "Key": "4aabc520-df6e-5687-38e2-58e3289b7b92",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "0905e55a-6e81-92d5-32b2-388f922eed7b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippingHandTool",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "9f9d1691-de7c-0e36-cd30-f830373c0bfd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "0bcb0743-bd57-7b9c-d524-e32a4ec2cb6b",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "b89aabd6-2aad-485f-9800-7c5beafec5e9",
+                      "Duration": 500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 9,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "6fc34030-4e57-43a0-8ae0-cb75f071b5de",
+                          "44feda15-64c0-4b82-3fc6-d7f2bd599e7e"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "8b44e96a-c7b4-4581-ec54-4ab558d87fa7",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 11,
+                    "Value": {
+                      "Id": "6c0c1390-a893-8082-02be-6e7f3a97f369",
+                      "Name": "Equip->",
+                      "TargetNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Conditions": [
+                        {
+                          "Key": "065ecc23-32ec-9869-c00a-b4021b72134d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "b15106aa-0df3-d8a0-a766-269c218191a5",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "fd3fefdc-9720-459d-a4e1-0236a28deb6a",
+                      "Duration": 1800000,
+                      "MinTime": -1800000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 13,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "2c16f2ee-5407-4d12-9b82-96693719ce01",
+                          "7a1a70ce-1751-f8f8-7d2f-51d139a440eb"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "c2bb7c8c-cc72-ab4d-5b61-439d7eba146a",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 14,
+                    "Value": {
+                      "Id": "16ab6e06-d6a7-d2b5-7695-27a329347ef3",
+                      "Name": "Plasma:->Reload",
+                      "TargetNodeId": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Conditions": [
+                        {
+                          "Key": "1b9ecc8f-a8c9-b676-b2dc-a68660523192",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "9346d299-5607-4572-96c4-64d47ebbfb62",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "ab969791-a826-3cee-f671-1c392cfd6e1c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "76e7f00b-a5ff-0fc4-2905-6e47fbe85145",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Duration": 500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 16,
+                    "Value": {
+                      "Id": "31c3da50-894f-3e57-d5ea-57bc849dc528",
+                      "Name": "Plasma:Reload->",
+                      "TargetNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Conditions": [
+                        {
+                          "Key": "f4b98a85-ac64-d479-c96c-72ab0acfd76c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.FloatComparisonConditionObjectBuilder",
+                            "Id": "aa862449-7310-1f4e-c517-bc1d374b8258",
+                            "ComparisonType": "LessOrEqual",
+                            "ValueKey": "VelY_driver",
+                            "TargetValue": 0.7
+                          }
+                        },
+                        {
+                          "Key": "928b2de5-41c8-4608-358d-2e1cc1a72e2d",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "b1028409-c19e-c93b-6c04-05fecd7ae10c",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Duration": 500000,
+                      "MinTime": -500000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 17,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "5f433d90-8c6a-481b-baaa-07e01bea85e4",
+                          "e718bfb7-ee9a-1a3e-c1df-bb49393d41c3"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "fa586347-412f-c219-d9fe-c4ed13ee3668",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 18,
+                    "Value": {
+                      "Id": "19ac8899-e540-c8c1-500b-dba17c219ed1",
+                      "Name": "Plasma:->Shoot",
+                      "TargetNodeId": "83ac08cd-5535-cb9d-52c4-d33afc509e40",
+                      "Conditions": [
+                        {
+                          "Key": "5202e1e7-61f2-a5d2-e8e3-9e062ffc3288",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "e7bd68f6-da98-b49c-7ab0-5df78af809ff",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponShotFired",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "94d206f2-63fb-83eb-1595-206ef346cd20",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "e15e3e1b-06cd-0283-0b0a-e3ab436a1e3d",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 20,
+                    "Value": {
+                      "Id": "652b7c75-bbdd-0324-4295-718bb0e623d2",
+                      "Name": "Plasma:Shoot->",
+                      "TargetNodeId": "a1ad2b5e-5bcb-4162-a6b9-5f22af5712ff",
+                      "Conditions": [
+                        {
+                          "Key": "1d51bb46-5942-a41d-aa5a-5df571004e1c",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "fa00f1a8-0f7c-fb14-0c70-0c57f68fe92f",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "WeaponShotFired",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "83ac08cd-5535-cb9d-52c4-d33afc509e40",
+                      "Duration": 3000000,
+                      "MinTime": -3000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 21,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "6f219928-80f9-4261-af2d-9c5e66719926",
+                          "9ad757e4-48b5-47d7-2f60-bbf95ca39be2"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "7a95eba9-90df-4ff5-a520-b6560ae5e326",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 22,
+                    "Value": {
+                      "Id": "6e75cabe-33ed-1e78-63f9-e5c806af5d10",
+                      "Name": "Plasma:Shoot->Reload",
+                      "TargetNodeId": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Conditions": [
+                        {
+                          "Key": "bac67fae-72d1-82af-7f24-f2358b055439",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "3863fddd-f16a-1c1b-9ea5-2e214db8204f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "83ac08cd-5535-cb9d-52c4-d33afc509e40",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 23,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "0e9b3ba0-cf7b-4c5c-8923-3e7453534083",
+                          "d4e6f6dd-c2b2-c4c8-b375-9feaf23dc39c"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "548b5a71-68f3-8fb7-92e0-b92b61403b4a",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 24,
+                    "Value": {
+                      "Id": "9cd72038-fdbb-60e9-85e6-0fd0e22eb20a",
+                      "Name": "Plasma:Reload->Shoot",
+                      "TargetNodeId": "83ac08cd-5535-cb9d-52c4-d33afc509e40",
+                      "Conditions": [
+                        {
+                          "Key": "32c1e028-c553-6f30-9f72-4b2ad42954cd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "44110dd1-68b5-4715-f438-a78e224432bd",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponShotFired",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Duration": 100000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 27,
+                    "Value": {
+                      "Id": "2de1db80-e294-d8d8-3bd0-06e227764692",
+                      "Name": "Plasma:Reload->Unequip",
+                      "TargetNodeId": "b89aabd6-2aad-485f-9800-7c5beafec5e9",
+                      "Conditions": [
+                        {
+                          "Key": "ab42b127-8697-e7ac-5860-f5ab053be13e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "242003e5-26f7-c17f-d663-8aa535cbe3d7",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "0e0d1a80-0576-3a10-a805-6f0c1d63e5ab",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 28,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "04cb9dba-5bf5-401d-a189-ff676b4b2ebe",
+                          "8654e5a3-7c4e-76e8-1efd-80dbd9721001"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "5e179f81-fd53-9ebc-b72b-cc476a21f690",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 23,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "663aa33f-3138-453a-9770-d42777dffb45",
+                  "0f12fdae-01aa-a5bb-a200-9820bdf01d98",
+                  "b176eb60-898d-4452-810a-a00d1b4b75a7"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "635e5ffd-c279-48e0-7518-59a1ba4bee3e",
+                      "Name": "None->",
+                      "TargetNodeId": "78796c37-bed9-4e50-993b-1806ffa6c482",
+                      "Conditions": [
+                        {
+                          "Key": "9d10c299-4e11-d090-ec8f-f32f40ecd9ef",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "7db5edb7-df56-e7e0-ab83-897d80013d19",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "d959d1c8-a45b-4676-84b1-09810f324482",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 2,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "1174d373-1804-4ddf-94af-efdf84fc8291",
+                          "18922ab8-5985-a61d-d1ee-c3d456a00530"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "de072d62-0763-6650-8979-50fb7a299ba2",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 24,
+            "Value": {
+              "Nodes": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "3fdcf5b6-1b6e-40a4-866e-4d6d81f0ec8c",
+                  "495654fa-1c0d-4b11-910d-54b01ae48dd9",
+                  "14c42e6c-e7b6-4e96-a473-29b2b0f2a911",
+                  "a678cddb-c6a8-4862-bb2a-de2a82e1c7e0",
+                  "e44fe08c-0109-46b0-966b-12e6c626bf43",
+                  "1d957be0-9f6d-06d8-1710-591abe182f21"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 5,
+                    "Value": {
+                      "$Type": "VRage:Keen.VRage.Animation.Client.Data.SingleClipNodeObjectBuilder",
+                      "Id": "2e107886-0c92-a75d-eac2-35908e1a4ba6",
+                      "Name": "PlasmaShoot",
+                      "RagdollRequests": {
+                        "RagdollLegs": null,
+                        "RagdollLeftArm": null,
+                        "RagdollRightArm": null
+                      },
+                      "Loop": false,
+                      "Speed": 1,
+                      "Clip": "{G}280a5dc4-443a-f255-5976-672670020afd",
+                      "FPVClip": null,
+                      "RandomizationClips": null
+                    }
+                  }
+                ],
+                "Removed": []
+              },
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "144e444f-1325-4b19-a34e-ef9b54a1e393",
+                  "a9ea932d-9df5-3f03-c7c0-15ac31f4903d",
+                  "de40a8d6-4f6d-465c-8da7-1c7434de49ba",
+                  "300c4ab3-157b-462c-a045-d069c7e3ce47",
+                  "7c772d65-b947-42ce-b55d-4d029d52d972",
+                  "476cf594-97e0-48c3-89dc-14e0be985c8e",
+                  "2b33a74c-c983-4be2-9e22-41aa3d82bf43",
+                  "71264ce1-b8f3-47f7-bd2b-144595dfd3aa",
+                  "2f6b980e-0f8a-bfd8-335f-e2f4fc1c816f",
+                  "7cc987f0-87db-40c1-a046-fcaa630366e4",
+                  "da2703ca-8235-41c0-5c38-611265c5d1e7",
+                  "4148af31-f387-4ead-a76d-cb32f1b92d7c",
+                  "b5e0e2f9-5fd8-20a3-4f17-150ba8e8a927"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "57776f17-b3ce-d930-f871-881e618b0b9b",
+                      "Name": "None->IronSight",
+                      "TargetNodeId": "a5933ef9-927d-4482-9684-cc219e6e8883",
+                      "Conditions": [
+                        {
+                          "Key": "d54925ab-42d9-1b86-6041-f8ed87b350a1",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "2460efa2-dcd4-01a4-0872-e8f79c72b553",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        },
+                        {
+                          "Key": "cb40a3d8-9b3b-a2dc-0af7-49cf34682afd",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "332defe1-0c2c-42d0-074c-90b63bc33176",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponAimingDownSights",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "3ed4806a-8fc6-9bf8-82fb-f7d13c7034e4",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "f65f71b7-77ae-aaa0-d40f-85b50a2211db",
+                            "EqualityType": "NotEquals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "44d31a55-601c-e79d-494c-212ca51e2eed",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "a4063981-defb-a41a-3a5c-636cc69c48ba",
+                            "EqualityType": "Equals",
+                            "ValueKey": "DequippingHandTool",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ede2cc12-9403-4caa-89d6-6286934eb38d",
+                      "Duration": 1500000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 7,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "c8de680b-224e-43a4-92ac-e43cfedf3152",
+                          "1890c093-502e-f9b2-124d-dea2ef058754"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "bcd00add-ab9d-17af-2fa9-1b8b09220a1d",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 8,
+                    "Value": {
+                      "Id": "cef10a09-1f56-3cee-63e9-220b35195201",
+                      "Name": "Plasma:IronSight->Shoot",
+                      "TargetNodeId": "2e107886-0c92-a75d-eac2-35908e1a4ba6",
+                      "Conditions": [
+                        {
+                          "Key": "bf731852-c16b-362b-f280-121061f65a0e",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "1d86f748-5f6d-806a-801a-051a54b39d06",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponShotFired",
+                            "TargetValue": true
+                          }
+                        },
+                        {
+                          "Key": "7b3dfd36-9583-b91e-ad12-4b241895eeec",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ea2317dd-2c39-8707-d516-255fca06bbef",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "a5933ef9-927d-4482-9684-cc219e6e8883",
+                      "Duration": 0,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 10,
+                    "Value": {
+                      "Id": "bc62db83-5319-ccd1-1c4e-f95ba5dc96df",
+                      "Name": "Plasma:Shoot->IronSight",
+                      "TargetNodeId": "a5933ef9-927d-4482-9684-cc219e6e8883",
+                      "Conditions": [
+                        {
+                          "Key": "48e8365e-2d6f-a58b-7ab9-cd0005a5755b",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "e4b1ad74-cdd9-9146-9fa4-96e5c02553cb",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponShotFired",
+                            "TargetValue": false
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2e107886-0c92-a75d-eac2-35908e1a4ba6",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Insert",
+                    "Index": 12,
+                    "Value": {
+                      "Id": "0689facc-f5d4-f88f-9416-9d89b887b747",
+                      "Name": "Plasma:Shoot->Reload",
+                      "TargetNodeId": "aa3fecec-e6ae-429e-9778-846d549a0db6",
+                      "Conditions": [
+                        {
+                          "Key": "df7f707a-2567-6251-9c84-210d3b971f55",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "37f6e47e-49c6-ca2e-c87a-907b3447e6f4",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponReloading",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "2e107886-0c92-a75d-eac2-35908e1a4ba6",
+                      "Duration": 1000000,
+                      "MinTime": -1000000,
+                      "MaxTime": null
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 25,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "caf3342d-558b-47fd-a9bb-addaa1eaf2ab",
+                  "601a9c29-08a3-1cb6-140e-2e6060a078e8",
+                  "10a08cab-bf9b-419d-8326-e75ec36d951d",
+                  "d354e784-4cd1-4056-ba90-6805a10840aa",
+                  "295fafb2-dd29-4d96-aed1-653ecd50cfc0"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "f573afb4-bdd9-eb8f-8f19-8d08eb49cc9a",
+                      "Name": "None->",
+                      "TargetNodeId": "5c73b00c-d6e8-487f-adab-216be536e9cf",
+                      "Conditions": [
+                        {
+                          "Key": "733c0159-935c-8418-854d-1a348aabadc5",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "ad793ac2-f442-a565-33b2-efb45a2ae2f1",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        },
+                        {
+                          "Key": "497f25cf-fec0-b1ad-be76-ef7ca5e6c4ea",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "04e52ff1-83b4-a55d-aa61-0abb153ea940",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponAimingDownSights",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "ca96b6ae-ee17-4f12-964a-b414413938f0",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 2,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "d77d1b5f-cb7d-4d06-a98e-a6ef2d291471",
+                          "587b54b9-5503-d71b-31a2-0813113fc18c"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "dfbd23de-ebab-5a40-fce5-654dc81e5600",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 26,
+            "Value": {
+              "Transitions": {
+                "$DeltaEncoded": true,
+                "Keys": [
+                  "28f7661a-a6b8-474b-88bc-1abb705bd6ba",
+                  "714b6435-c2a7-a9ca-f1fa-508b4319b928",
+                  "e34d19a3-f21a-4ad8-8716-bd9d9a1286dd",
+                  "e75e3e6f-0aa2-4fda-ba0b-26c9d9c6094e",
+                  "ee114db8-d87f-49d6-8e2c-6b9ce559a43f",
+                  "30ad90ea-94d7-4605-b507-a1136186064f",
+                  "983e2979-6386-4a1c-bcdc-ddfc30e04b98",
+                  "6ea5352e-7013-4704-86b6-ab433418777f",
+                  "a00dd375-63c1-420f-ad73-f0dfe333fe16"
+                ],
+                "Changed": [
+                  {
+                    "Kind": "Insert",
+                    "Index": 1,
+                    "Value": {
+                      "Id": "f9a3c472-a2a5-1ec0-f28a-7c5f19f84069",
+                      "Name": "None->",
+                      "TargetNodeId": "3887b1a7-0dba-46a3-8a0f-f0dfdc581454",
+                      "Conditions": [
+                        {
+                          "Key": "fdac89b8-900d-e1ea-9b16-7613f91e209f",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                            "Id": "b33407fd-3dd5-0eca-21b0-37660a64ad2c",
+                            "EqualityType": "Equals",
+                            "ValueKey": "EquippedHandTool",
+                            "TargetValue": "HandPlasmaCannon"
+                          }
+                        },
+                        {
+                          "Key": "202ca2ce-5fd1-17d5-a974-ce07edd5df71",
+                          "Value": {
+                            "$Type": "VRage:Keen.VRage.Animation.Client.Data.BoolComparisonConditionObjectBuilder",
+                            "Id": "414d61fb-d2ca-4e3d-7fc8-25e51860f81f",
+                            "EqualityType": "Equals",
+                            "ValueKey": "WeaponAimingDownSights",
+                            "TargetValue": true
+                          }
+                        }
+                      ],
+                      "SourceNodeId": "4c08aeb9-6014-432a-a576-49aa6c8571b9",
+                      "Duration": 1000000,
+                      "MinTime": 0,
+                      "MaxTime": null
+                    }
+                  },
+                  {
+                    "Kind": "Update",
+                    "Index": 2,
+                    "Value": {
+                      "Conditions": {
+                        "$DeltaEncoded": true,
+                        "Keys": [
+                          "1676b5df-e35c-432c-9235-2d15fac13d95",
+                          "a87d3ae4-502a-e420-e567-067b34595b4b"
+                        ],
+                        "Changed": [
+                          {
+                            "Kind": "Insert",
+                            "Index": 1,
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Animation.Client.Data.StringComparisonConditionObjectBuilder",
+                              "Id": "21390bb0-69f3-0b46-fbe6-cbdc4cfde397",
+                              "EqualityType": "NotEquals",
+                              "ValueKey": "EquippedHandTool",
+                              "TargetValue": "HandPlasmaCannon"
+                            }
+                          }
+                        ],
+                        "Removed": []
+                      }
+                    }
+                  }
+                ],
+                "Removed": []
+              }
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Animation.Client.Data.AnimationControllerDefinition",
+    "PriorityOverride": false
+  }
+}

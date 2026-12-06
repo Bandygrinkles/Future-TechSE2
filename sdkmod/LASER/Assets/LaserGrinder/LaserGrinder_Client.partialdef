@@ -1,0 +1,155 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1735"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "5cea3dcd-6b7a-41df-bbc7-199083e214c9",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "cc89aafd-804c-a708-6dbd-4eb6594137da",
+      "_entity": {
+        "Definition": "5cbb9e84-9e99-983c-2207-3b9268bdc8a2",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+            "5151e5fe-b622-40c5-b803-a4da31dea311",
+            "94c96e33-a11e-47ac-8ef0-37bd6e086983",
+            "27680c0e-4e33-4aab-8f2d-d24829e20b32",
+            "bd976f34-697f-41b6-9f6f-19e4bf42b65b",
+            "47a1e869-9b07-4224-a31c-0c597d3456fc",
+            "87d5ddf3-257a-425a-89e7-0f23b63dc3c2",
+            "1693e3c3-32f0-4720-89db-b71b0a989a89",
+            "85191662-140a-42e5-9730-897bc808b284",
+            "81b27ff9-97c2-4b66-be51-6970992ac056",
+            "8a9f4258-6012-4fab-9c25-f7c0adfbaa0b",
+            "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+            "87746556-e2ce-4a42-aa5a-137ebef7e36a",
+            "3e8e9a92-3b85-43be-945e-94c9a90ce45e",
+            "3e9da10d-b550-40ff-b86c-1e5130ba68d8",
+            "ec7e2370-4a51-4237-b2d5-f74b227d8c55",
+            "1007fe3c-f37d-4dbd-a7fb-30a66670d1bb",
+            "d470838d-55dd-47c8-a5ea-327a18b78ce0",
+            "4b9d3831-1a23-4891-9210-342aa45e6da1",
+            "c584911b-2444-5d03-7cc5-0b826fb97e27",
+            "f2728b3f-a6d0-645d-a6a4-930d979b73a7",
+            "a09d273d-4a6c-1cd6-fa3c-e4b3da005a5d"
+          ],
+          "Changed": [
+            {
+              "Kind": "Update",
+              "Index": 1,
+              "Value": {
+                "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                "Children": {
+                  "$DeltaEncoded": true,
+                  "Keys": [
+                    "d68a59e2-3eb4-40ec-894b-7b50852ef6d0",
+                    "52652336-42f5-0a89-3f72-837340e067ba"
+                  ],
+                  "Changed": [
+                    {
+                      "Kind": "Update",
+                      "Index": 0,
+                      "Value": {
+                        "$ObjectId": 0,
+                        "Definition": "f77dd24a-5469-df0f-d7b5-310732dfeeb0"
+                      }
+                    },
+                    {
+                      "Kind": "Insert",
+                      "Index": 1,
+                      "Value": {
+                        "$ObjectId": 1,
+                        "Definition": "0dc3762f-928c-23ae-7926-ef6b972aef09",
+                        "ObjectBuilders": [
+                          {
+                            "Key": "3a66a290-5ae9-444b-bfa2-139738f3565e",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.HierarchyComponentObjectBuilder",
+                              "Children": []
+                            }
+                          },
+                          {
+                            "Key": "afb5b63c-1754-4ef3-a65a-2fd3d476068d",
+                            "Value": {
+                              "$Type": "VRage:Keen.VRage.Core.Game.Components.ChildTransformComponentObjectBuilder",
+                              "TransformWithEulerHint": {
+                                "Transform": {
+                                  "Position": {
+                                    "X": 0.78352,
+                                    "Y": 0.0210135,
+                                    "Z": 0.002741027
+                                  },
+                                  "Orientation": {
+                                    "X": 0,
+                                    "Y": 0,
+                                    "Z": 0,
+                                    "W": 1
+                                  }
+                                },
+                                "EulerHint": {
+                                  "X": 0,
+                                  "Y": 0,
+                                  "Z": 0
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "Key": "a28a7d99-ae29-4c02-acdc-ba996ec9ce14",
+                            "Value": null
+                          },
+                          {
+                            "Key": "046761cf-47fa-43e5-ba3a-dde5ee53be82",
+                            "Value": null
+                          },
+                          {
+                            "Key": "d983a512-1b1a-482b-ad9e-66e1f05847a2",
+                            "Value": null
+                          },
+                          {
+                            "Key": "9f7f9970-973e-4940-b1ab-6e169eef0562",
+                            "Value": null
+                          },
+                          {
+                            "Key": "a097dfdd-3973-4884-820d-eeae873744d7",
+                            "Value": null
+                          }
+                        ],
+                        "DebugName": "Oculus"
+                      }
+                    }
+                  ],
+                  "Removed": []
+                }
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 21,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 22,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 23,
+              "Value": null
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

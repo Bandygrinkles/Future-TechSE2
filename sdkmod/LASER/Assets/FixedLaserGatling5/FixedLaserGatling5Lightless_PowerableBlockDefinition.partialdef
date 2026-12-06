@@ -1,0 +1,29 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2321",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2321"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "21c1461d-fd2d-48ad-8e6f-055296b3f54c",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "13577e7b-5a8e-e279-1a4d-142ea2d19dbc",
+      "UIData": {
+        "Name": "Fixed Laser Gatling Lightless (Future Tech)",
+        "Icon": "{G}ae600937-cece-0eaf-6104-fcddacd6c7e7"
+      },
+      "Fragility": "b5697343-01a5-28f9-aea2-b6f572d2151a",
+      "ConsumedResource": {
+        "Amount": 500
+      },
+      "Recipe": "ca671567-b906-0b63-4fb7-1dd7e42776b3",
+      "Density": "fdeded71-6681-d601-4fb0-38b7ba0c728c",
+      "BlockKind": "de91808d-5b2c-a142-57d1-cc6cf75fab35",
+      "PCU": 300
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

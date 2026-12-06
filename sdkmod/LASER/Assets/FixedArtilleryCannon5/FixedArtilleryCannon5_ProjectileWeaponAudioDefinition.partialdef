@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "2.2.0.1443",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.1443"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "b3769b73-1829-4dcf-8749-3c6e91319d3a",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "9f3d453c-cc22-4018-a9ed-5464293c90e6",
+      "OnFireAudio": "event:/LASER/ArtilleryCannon5Fire",
+      "FireAudioIsLooped": false,
+      "OnReloadAudio": "event:/SFX/Weapons/RocketLauncherBlock/RocketLauncherBlockReload",
+      "OnShootingAudio": "event:/LASER/TriggerPress",
+      "OnOutOfAmmoAudio": "event:/SFX/Weapons/RocketLauncherBlock/RocketLauncherBlockShotDry"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Client.WorldObjects.Weapons.ProjectileWeaponAudioDefinition",
+    "PriorityOverride": false
+  }
+}

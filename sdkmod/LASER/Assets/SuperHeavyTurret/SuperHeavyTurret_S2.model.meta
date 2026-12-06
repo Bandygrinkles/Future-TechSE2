@@ -1,0 +1,73 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.3169",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.3169"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Metafiles.MetaData",
+  "$Value": {
+    "AssetID": "98d874a1-6369-a367-5957-67821fd51a58",
+    "InternalItems": [
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.ProcessorSettingsMetadataItem",
+        "Settings": {
+          "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings": {
+            "$Type": "VRage:Keen.VRage.ContentPipeline.Models.ModelAssetSettings",
+            "UnlockLOD0TriangleLimits": true,
+            "UnlockAllLODTriangleLimits": true,
+            "UnlockHigherLODMaterialLimits": false,
+            "UnlockMaterialLimits": true,
+            "UnlockMeshPartLimits": false,
+            "UnlockColliderLimits": false,
+            "UnlockFracturesLimits": false,
+            "UnlockLODCountLimits": true
+          }
+        }
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Structure.FileInfoMetaDataItem",
+        "FileHash": "EzPqCb5+30tge0boPK4SMw=="
+      },
+      {
+        "$Type": "VRage:Keen.VRage.ContentPipeline.Project.Features.AssetProcessing.AssetProcessingMetaDataItem",
+        "ProcessorInfo": {
+          "Version": 40,
+          "Identifier": "P_MODEL"
+        },
+        "ContentFiles": {
+          "MainOutput": {
+            "FileHash": "VTvGMQeZkcXGI+vWBW5Z1Q==",
+            "FileName": "SuperHeavyTurret_S2.vrm"
+          },
+          "AdditionalOutputs": []
+        },
+        "Problems": [],
+        "DependenciesHashes": [
+          {
+            "Guid": "103eb126-ce3b-559e-92a1-448ff8fb0062",
+            "Hash": "bdtPjpc6nGrEhv7bqSNHjg=="
+          },
+          {
+            "Guid": "15b539ff-a0a9-f642-4590-e5493513f43c",
+            "Hash": "0846TJz9DPcgCBSGIDRGbg=="
+          },
+          {
+            "Guid": "351a8fa9-5a8d-91bc-0fe4-a8abf703e35c",
+            "Hash": "QichfKhbambB4od3Bj/0hQ=="
+          },
+          {
+            "Guid": "5efcb40c-5460-a9da-2c1e-891e5b082df0",
+            "Hash": "Wo2zFBoP/uPf2q9RAw6TeA=="
+          },
+          {
+            "Guid": "deed412a-6a2d-b630-0ea1-bf2c2c3a70e4",
+            "Hash": "lb52ynaBzdhhTA2EDg3Klg=="
+          }
+        ],
+        "AssetHash": "EzPqCb5+30tge0boPK4SMw==",
+        "OverrideDetachedState": false,
+        "IgnoredErrors": "None"
+      }
+    ]
+  }
+}

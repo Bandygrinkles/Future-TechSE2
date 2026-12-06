@@ -1,0 +1,22 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.1731",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.1731"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Weapons.DirectControlConvergeTargetingDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7de3d567-a2da-9b9a-b090-af70589e8699",
+    "MaxConvergenceAngle": 10,
+    "CameraModel": "b5cfdcb8-cae2-f7cb-a0f8-b178aaf66804",
+    "CameraDummyType": "6fc9829d-3ee4-4735-b229-e00157f67a42",
+    "CameraAdditionalOffset": {
+      "X": 0.125,
+      "Y": 0.1,
+      "Z": 0.125
+    },
+    "MinConvergenceDistance": 10,
+    "MaxConvergenceDistance": 100,
+    "ConvergenceSmoothStepDistance": 5
+  }
+}

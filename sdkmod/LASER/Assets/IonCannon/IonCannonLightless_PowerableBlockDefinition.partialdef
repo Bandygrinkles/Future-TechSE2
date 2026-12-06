@@ -1,0 +1,32 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2318",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2318"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "d02a7a07-42d0-47b6-ad18-7e3af48f4952",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "73d7f952-8c04-1e01-ec59-c1e7e3da769f",
+      "UIData": {
+        "Name": "Ion Cannon Lightless (Future Tech)",
+        "Icon": "{G}15fed2fe-c6e7-92cf-c95d-edc43aa3fe8b"
+      },
+      "Fragility": "bddfcba6-9f25-4b6f-8cd8-d5329d13a3c0",
+      "ConsumedResource": {
+        "Amount": 400
+      },
+      "Recipe": "4ae712fb-112a-d8f5-6853-5299d5f436ff",
+      "Density": "2199d7f2-9ffc-6e1d-2ba0-5b8d96c71d9f",
+      "BlockKind": "5f7d17eb-167a-0bad-29f9-cc78246dae67",
+      "DisplaySizeOverride": 2.5,
+      "MountPointGeneratorSettings": {
+        "Directions": "Down"
+      }
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

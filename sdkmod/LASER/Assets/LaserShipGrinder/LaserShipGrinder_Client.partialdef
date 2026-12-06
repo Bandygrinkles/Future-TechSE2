@@ -1,0 +1,95 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.2.0.892",
+    "Game2": "2.2.0.892"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "ebe8cf07-e10d-4137-9299-9d1e3d5c5031",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "39b2a71b-1779-644d-39d1-5dd0f4334ac1",
+      "_entity": {
+        "Definition": "26c20efe-9bc5-6de0-0289-0f00ac65cf09",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "a1687822-b4c2-4bcb-961e-3e44fae3221d",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "72e2ef60-d699-48a2-9959-4e246eecdacc",
+            "24f8dfe2-6b3f-4764-a9db-6e4383dcae5d",
+            "edf05368-ff4f-4b26-9f0c-8b9b50c90694",
+            "d7aa0a4a-2b36-4a92-990b-193eb7d33738",
+            "9a962462-3bd7-43b1-aabf-2042a8bc5998",
+            "49df6714-c498-4775-ad63-914decd1a870",
+            "0f1c1ce1-3652-40f7-a484-f0cf74a15156",
+            "fcfc749f-fe71-461c-8075-3987d3534af7",
+            "8ec0c705-af1d-4464-aa7e-6661ece2e41a",
+            "d285524c-5f7b-4ea0-8393-2a97c8023bca",
+            "569ce990-cb2b-47a0-abdd-19c462773bae",
+            "1bb0bc9a-352f-434f-85bb-8f141bb14bf0"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 10,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 11,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 12,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 13,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 14,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 15,
+              "Value": null
+            },
+            {
+              "Kind": "Insert",
+              "Index": 16,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 40.0,
+                "LightColor": {
+                  "X": 0.156,
+                  "Y": 0.352,
+                  "Z": 1.0,
+                  "W": 1
+                }
+              }
+            },
+            {
+              "Kind": "Insert",
+              "Index": 17,
+              "Value": null
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}

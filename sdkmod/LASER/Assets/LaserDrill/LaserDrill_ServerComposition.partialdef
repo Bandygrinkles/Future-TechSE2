@@ -1,0 +1,62 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1735",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1735"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "4e3f018f-8ce7-45f9-a695-53edd92fe3b8",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "5bb76626-af54-099a-5e68-714f524623d1",
+      "Components": {
+        "$DeltaEncoded": true,
+        "Keys": [
+          "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+          "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+          "be2b328c-0a5a-4484-bf0d-49412e9bd6f7",
+          "5151e5fe-b622-40c5-b803-a4da31dea311",
+          "8ac86cbe-53fa-43f0-8a04-aba95940294c",
+          "37fc5734-9cba-430b-8aea-544cde921096",
+          "da8aa7c3-eb63-4ba7-aece-a18ff0a2135e",
+          "512b8b46-d9c1-43ca-b7e1-322cf7a6ae16",
+          "85191662-140a-42e5-9730-897bc808b284",
+          "81b27ff9-97c2-4b66-be51-6970992ac056",
+          "2e5f582e-fb98-4ad1-a9f8-1ce571fb855d",
+          "5fee2ec0-0f38-42c2-a2ec-3ac0a333fd48",
+          "8d8e6b69-205c-4612-a0c6-1b0a38d74fca",
+          "81651738-6f12-4f7e-9150-8e0041e1cafe",
+          "a6a8ca6c-3a95-4364-a413-edd1f922fe92",
+          "f5d60e3e-6cff-4c95-a86f-a93565738293"
+        ],
+        "Changed": [
+          {
+            "Kind": "Update",
+            "Index": 2,
+            "Value": {
+              "Definition": "93cabf58-7267-9bed-d2e4-df929ff590b8"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 3,
+            "Value": {
+              "Definition": "955fcc77-6f9b-5f90-4cc0-1581597906c1"
+            }
+          },
+          {
+            "Kind": "Update",
+            "Index": 5,
+            "Value": {
+              "Definition": "b99388d0-f23e-0d4e-eeb5-61f9cf69cecf"
+            }
+          }
+        ],
+        "Removed": []
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.DCS.Definitions.EntityCompositeDefinition",
+    "PriorityOverride": false
+  }
+}

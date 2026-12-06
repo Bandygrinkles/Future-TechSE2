@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.967",
+    "Game2": "2.3.0.967"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "49c1283c-3a24-4fad-a3c5-6ec756b59220",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "f0c58450-32cf-6763-c726-ed1f1c19e5c6",
+      "_entity": {
+        "Definition": "23c0f52b-1174-f519-0685-f4ed80468fc2",
+        "ObjectBuilders": {
+          "$DeltaEncoded": true,
+          "Keys": [
+            "b7bf405c-71aa-46a1-a5ec-4c690f2ab7e3",
+            "e58b8f69-45da-40d4-82b0-f1a82564a53a",
+            "d358358e-30b3-484a-b8b8-2e5568c7298b",
+            "bc5652a0-1296-4040-adc3-a2b9c35d5afc",
+            "4f2bc5f9-6a6d-4347-a1eb-5937cbce6727",
+            "556cecbf-3169-41ad-bff0-372e93e1ba76",
+            "569ce990-cb2b-47a0-abdd-19c462773bae"
+          ],
+          "Changed": [
+            {
+              "Kind": "Insert",
+              "Index": 6,
+              "Value": {
+                "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.Shared.Visuals.Lights.LightObjectBuilder",
+                "LightBrightness": 40.0,
+                "LightColor": {
+                  "X": 0.03,
+                  "Y": 1.0,
+                  "Z": 0.08,
+                  "W": 1
+                }
+              }
+            }
+          ],
+          "Removed": []
+        }
+      }
+    },
+    "DefinitionType": "VRage:Keen.VRage.Core.Game.Definitions.PrefabDefinition",
+    "PriorityOverride": false
+  }
+}
